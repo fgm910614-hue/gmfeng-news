@@ -22,7 +22,7 @@ assert.equal(buildEvents([sample('Turkey steel factory blast kills at least 17 p
 assert.ok(!locate({title:'Ethiopian Airlines and Air India',title_zh:'埃塞俄比亚航空与印度航空'}).regions.includes('欧洲'));
 for(const n of events){assert.ok(n.score>=0&&n.score<=10);assert.equal(Math.round(n.dimensions.reduce((s,d)=>s+d.value,0)*10)/10,n.score);}
 const html=await fs.readFile('site/index.html','utf8');
-for(const path of [...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map(x=>'site'+x[1]))assert.ok((await fs.stat(path)).size>0);
+for(const path of [...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map(x=>'site'+new URL(x[1], 'https://news.gmfeng.com').pathname))assert.ok((await fs.stat(path)).size>0);
 const ui=await fs.readFile('web/reader.tsx','utf8');
 assert.ok(ui.includes("fetch('/data/news.json"));assert.ok(!ui.includes('私有版'));assert.ok(!ui.includes('仅限所有者访问'));
 // Pages image boundary: only configured HTTPS publisher hosts may be fetched.

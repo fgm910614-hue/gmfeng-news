@@ -11,9 +11,25 @@ function parseURL():Filter{const p=new URLSearchParams(location.search);return {
 function stamp(s:string,full=false){if(!s)return '—';const d=new Date(s);if(!Number.isFinite(+d))return '时间待确认';return new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',...(full?{year:'numeric'}:{}),hour12:false}).format(d).replaceAll('/','.');}
 const initialEvents:Event[]=[];
 const regionEn:Record<string,string>={'全球':'THE WORLD','中国':'CHINA','亚洲':'ASIA','欧洲':'EUROPE','美洲':'AMERICAS','中东与非洲':'MIDDLE EAST & AFRICA','大洋洲':'OCEANIA','跨地区':'CROSS-REGION'};
-function Photo({event,hero=false,onFailure}:{event:Event;hero?:boolean;onFailure?:()=>void}){const [bad,setBad]=useState(false);useEffect(()=>setBad(false),[event.image]);return <div className={'photo '+(hero?'hero-photo':'')}>
-{event.image&&!bad?<img src={event.image.startsWith('/images/')?event.image:'/api/image?url='+encodeURIComponent(event.image)} alt={event.title} loading={hero?'eager':'lazy'} decoding="async" referrerPolicy="no-referrer" onError={()=>{setBad(true);onFailure?.()}}/>:<div className="photo-fallback" role="img" aria-label={event.topic+' · 暂无可用新闻图片'}><Globe2 strokeWidth={.65}/><span>{event.topic}</span><small>GMFENG / NEWS</small></div>}
-{hero&&<div className="image-label"><span>{event.image&&!bad?'原报道配图':'主题占位图'}</span><span>{(event.imageSource||event.sources[0].name).replace(' English','')}</span></div>}</div>}
+function Photo({event,hero=false,onFailure}:{event:Event;hero?:boolean;onFailure?:()=>void}){
+  const [failed,setFailed]=useState('');
+  const [verified,setVerified]=useState('');
+  const show=!!event.image && failed!==event.image;
+  const reject=()=>{setFailed(event.image);onFailure?.()};
+  return <div className={'photo '+(hero?'hero-photo':'')}>
+    {show ? <img src={event.image.startsWith('/images/')?event.image:'/api/image?url='+encodeURIComponent(event.image)}
+      alt={event.title} loading={hero?'eager':'lazy'} decoding="async" referrerPolicy="no-referrer"
+      style={hero && verified!==event.image ? {visibility:'hidden'} : undefined}
+      onLoad={e=>{
+        if(!hero)return;
+        const {naturalWidth,naturalHeight}=e.currentTarget;
+        if(naturalWidth<960 || naturalHeight<480){reject();return}
+        setVerified(event.image);
+      }} onError={reject}/> :
+      <div className="photo-fallback" role="img" aria-label={event.topic+' · 暂无可用新闻图片'}><Globe2 strokeWidth={.65}/><span>{event.topic}</span><small>GMFENG / NEWS</small></div>}
+    {hero && (!show || verified===event.image) && <div className="image-label"><span>{show?'原报道配图':'主题占位图'}</span><span>{(event.imageSource||event.sources[0].name).replace(' English','')}</span></div>}
+  </div>
+}
 export default function Home(){const [events,setEvents]=useState<Event[]>(initialEvents),[meta,setMeta]=useState<Meta>(emptyMeta),[loading,setLoading]=useState(true),[loadError,setLoadError]=useState('');const [filter,setFilter]=useState<Filter>(defaults),[ready,setReady]=useState(false),[saved,setSaved]=useState<Record<string,Event>>({}),[read,setRead]=useState<string[]>([]),[dark,setDark]=useState(false),[menu,setMenu]=useState(false),[moreFilters,setMoreFilters]=useState(false),[detail,setDetail]=useState<Event|null>(null),[info,setInfo]=useState(false),[toast,setToast]=useState('');const searchRef=useRef<HTMLInputElement>(null),closeRef=useRef<HTMLButtonElement>(null),lastFocus=useRef<HTMLElement|null>(null),modalRef=useRef<HTMLDivElement>(null);
 async function load(){setLoading(true);setLoadError('');try{const r=await fetch('/data/news.json?_='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const raw=await r.json() as {items:Raw[];last_refresh:string;source_count:number;feed_errors?:unknown[]};if(!Array.isArray(raw.items)||!raw.items.length||!raw.last_refresh)throw Error();const news=buildEvents(raw.items);const metadata:Meta={lastRefresh:raw.last_refresh,checkedAt:new Date().toISOString(),mode:'live',error:'',reportCount:raw.items.length,eventCount:news.length,sourceCount:new Set(raw.items.map(n=>n.source)).size,feedErrors:raw.feed_errors?.length||0,mergedCount:raw.items.length-news.length,titleReviewed:news.filter(n=>n.reviewed).length};setEvents(news);setMeta(metadata);saveLocal('gmfeng-v2-last-batch',{events:news,meta:metadata});
 // Migrate bookmarks saved by the original public reader; never discard its data.

@@ -510,6 +510,81 @@
       "name": "端传媒",
       "category": "全球",
       "url": "https://theinitium.com/zh-hans/rss/"
+    },
+    {
+      "name": "Global News Canada",
+      "category": "美洲",
+      "url": "https://globalnews.ca/canada/feed/"
+    },
+    {
+      "name": "The Kyiv Independent",
+      "category": "欧洲",
+      "url": "https://kyivindependent.com/news-archive/rss/"
+    },
+    {
+      "name": "The Rio Times",
+      "category": "美洲",
+      "url": "https://www.riotimesonline.com/feed/"
+    },
+    {
+      "name": "Jamaica Observer",
+      "category": "美洲",
+      "url": "https://www.jamaicaobserver.com/feed/"
+    },
+    {
+      "name": "The National UAE",
+      "category": "中东非洲",
+      "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "name": "Doha News",
+      "category": "中东非洲",
+      "url": "https://dohanews.co/feed/"
+    },
+    {
+      "name": "FBC News Fiji",
+      "category": "大洋洲",
+      "url": "https://www.fbcnews.com.fj/feed/"
+    },
+    {
+      "name": "Islands Business",
+      "category": "大洋洲",
+      "url": "https://islandsbusiness.com/feed/"
+    },
+    {
+      "name": "Channels Television Nigeria",
+      "category": "中东非洲",
+      "url": "https://www.channelstv.com/feed/"
+    },
+    {
+      "name": "The New Arab",
+      "category": "中东非洲",
+      "url": "https://www.newarab.com/rss.xml"
+    },
+    {
+      "name": "Buenos Aires Times",
+      "category": "美洲",
+      "url": "https://www.batimes.com.ar/feed"
+    },
+    {
+      "name": "The Tico Times",
+      "category": "美洲",
+      "url": "https://ticotimes.net/feed"
+    },
+    {
+      "name": "The Irish Times",
+      "category": "欧洲",
+      "url": "https://www.irishtimes.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "name": "The Local Europe",
+      "category": "欧洲",
+      "url": "https://www.thelocal.com/feeds/rss.php"
+    },
+    {
+      "name": "The Conversation Canada",
+      "category": "美洲",
+      "url": "https://theconversation.com/ca/articles.atom"
     }
   ]
 }

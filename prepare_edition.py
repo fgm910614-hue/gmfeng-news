@@ -3,6 +3,7 @@ import hashlib
 import io
 import re
 import urllib.request
+from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -33,6 +34,40 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+class SharePhoto(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.url = ""
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "meta":
+            values = dict(attrs)
+            if values.get("property") == "og:image":
+                self.url = values.get("content") or ""
+
+
+def guardian_photo(article, thumbnail):
+    """Use the publisher's signed share image only when it shows the same photograph."""
+    try:
+        page = urlsplit(article)
+        small = urlsplit(thumbnail)
+        if (page.scheme != "https" or page.netloc != "www.theguardian.com"
+                or small.netloc != "i.guim.co.uk"):
+            return None
+        request = urllib.request.Request(article, headers={"User-Agent": "GMFENG News/1.0"})
+        with urllib.request.build_opener(NoRedirect()).open(request, timeout=8) as response:
+            parser = SharePhoto()
+            parser.feed(response.read(400_000).decode("utf-8", errors="replace"))
+        large = urlsplit(parser.url)
+        photo_id = re.match(r"^/img/media/[0-9a-f]{40}/", small.path)
+        if (photo_id and large.scheme == "https" and large.netloc == small.netloc
+                and large.path.startswith(photo_id.group())):
+            return parser.url
+    except (OSError, ValueError):
+        pass
+    return None
+
+
 def cache_photo(url, directory, day):
     try:
         parsed = urlsplit(url)
@@ -48,9 +83,9 @@ def cache_photo(url, directory, day):
             if min(original.size) < 120 or original.width * original.height > 24_000_000:
                 return None
             picture = ImageOps.exif_transpose(original).convert("RGB")
-            picture.thumbnail((1100, 800))
+            picture.thumbnail((1600, 1200))
             output = io.BytesIO()
-            picture.save(output, "WEBP", quality=78)
+            picture.save(output, "WEBP", quality=85)
         content = output.getvalue()
         name = day + "-" + hashlib.sha256(content).hexdigest()[:16] + ".webp"
         (directory / name).write_bytes(content)
@@ -63,6 +98,7 @@ def prepare_edition(items, site, day):
     directory = site / "images" / "daily"
     directory.mkdir(parents=True, exist_ok=True)
     urls = []
+    guardian_articles = {}
     for item in items:
         if item["title"] in HEADLINES:
             item["title_zh"] = HEADLINES[item["title"]]
@@ -71,10 +107,23 @@ def prepare_edition(items, site, day):
                 value = re.sub(r"Jensen\\s+Huang|黃仁勳|詹森\\s*黄先生", "黄仁勋", item[key], flags=re.I)
                 item[key] = re.sub(r"NVIDIA|恩维迪亚|輝達|英偉達", "英伟达", value, flags=re.I)
         url = item.get("image")
+        if url and url.startswith("https://i.guim.co.uk/") and len(guardian_articles) < 8:
+            guardian_articles[url] = item["url"]
         if url and url not in urls and len(urls) < 8 and url.startswith("https://"):
             urls.append(url)
+    urls = list(dict.fromkeys([*urls, *guardian_articles]))
+
+    def cache_candidate(url):
+        if url in guardian_articles:
+            large = guardian_photo(guardian_articles[url], url)
+            if large:
+                photo = cache_photo(large, directory, day)
+                if photo:
+                    return photo
+        return cache_photo(url, directory, day)
+
     with ThreadPoolExecutor(max_workers=4) as pool:
-        cached = dict(zip(urls, pool.map(lambda url: cache_photo(url, directory, day), urls)))
+        cached = dict(zip(urls, pool.map(cache_candidate, urls)))
     for item in items:
         if cached.get(item.get("image")):
             item["image_original"] = item["image"]
