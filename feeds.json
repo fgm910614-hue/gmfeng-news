@@ -585,6 +585,16 @@
       "name": "The Conversation Canada",
       "category": "美洲",
       "url": "https://theconversation.com/ca/articles.atom"
+    },
+    {
+      "name": "Guardian Business",
+      "category": "商业经济",
+      "url": "https://www.theguardian.com/business/rss"
+    },
+    {
+      "name": "Fortune",
+      "category": "商业经济",
+      "url": "https://fortune.com/feed/"
     }
   ]
 }

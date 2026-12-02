@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "1c75602da9e4bc27df2c",
+      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+      "summary": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for over 50 years, died ‘peacefully’, son Howard says Warren Buffett, the famed investor and philanthropist, died Tuesday aged 96, Berkshire Hathaway announced in a statement. He died “peacefully”, the statement said. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+      "source": "Guardian Business",
+      "category": "商业经济",
+      "published": "2026-12-02T00:06:02+00:00",
+      "image": "/images/daily/2026-12-02-7634146d58ec5eb7.webp",
+      "title_zh": "巴菲特去世，享年96岁；伯克希尔发布公告",
+      "summary_zh": "伯克希尔·哈撒韦宣布，沃伦·巴菲特于当地时间12月1日平静离世，享年96岁。他担任公司荣誉董事长，此前已将管理职责交接给继任团队。",
+      "region": "美洲",
+      "topic": "商业",
+      "score": 8.5,
+      "reason": "重要公共或商业人物逝世报道；规则优先级估计，非事实可信度评级",
+      "image_original": "https://i.guim.co.uk/img/media/0d36b8cfa143239a52335a0f1b8340eea65082eb/0_15_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=ec04e09bc993836021862f47be24c96a"
+    },
+    {
       "id": "fa72ec5286f923f2f0bf",
       "title": "Our reporters look back at the war in Ukraine – FRANCE 24's 20th anniversary",
       "summary": "“When Vladimir Putin gave that speech, I realised he was going to attack. \" On February 24, 2022, Russia launched a full-scale invasion of Ukraine. Since then, #FRANCE24 teams have covered the war on the ground, from the cities targeted by the bombing raids to the front lines. How to work under constant shelling? How to tell the story of a war that drags on? As the channel celebrates its 20th anniversary, our journalists share their experience.",
@@ -839,23 +856,6 @@
       "region": "其他",
       "title_zh": "\" 皮特 \" , \" 阿博特小学 \" , \" 熊 \" 和 \" 更多电视剧 \" 吸引工作、家庭和照顾者 \"。",
       "summary_zh": "观众希望看到他们自己的经历被描绘在屏幕上,特别是当他们揭开照顾现实的幕后,新的研究显示. 最近,这个现象随着周六夜现场的 \" 姐妹 \" 草图的传播而暴露出来。 这三分钟的喜剧草图 点燃了女人如何承担家庭责任的乐趣... ..."
-    },
-    {
-      "id": "17b6253f686cbbc52dfe",
-      "title": "‘The Take’ Trailer: Robert Pattinson, Daisy Edgar-Jones and Denzel Washington Star in Netflix’s Unconventional Heist Thriller",
-      "summary": "Netflix has released the first trailer for “The Take,” a new heist thriller starring Robert Pattinson, Denzel Washington and Daisy Edgar-Jones. The film will hit the streamer on Jan. 15, 2027, and be available to see in a select number of theaters. “Fresh out of the Army, former Captain Noah (Pattinson) is trying to find […]",
-      "url": "https://variety.com/2026/film/news/the-take-trailer-robert-pattinson-daisy-edgar-jones-netflix-1236961682/",
-      "source": "Variety",
-      "category": "娱乐",
-      "published": "2026-12-01T14:00:00+00:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/AAAAQUQSxlThQnNB5bPsWpqfFzu7fxZBnnZSlx1Y5AuITygBO12lLm0Eyls2LsX_jPw3pINlj1e8yK6PSlAFNzIa_YhGnrfREL1VTVNV4WIzgtCVAfi2iwd1irKTiZUziFn_MzDLPFi3sOqBOupZ0UOLOmoeEhs.jpg",
-      "score": 5.0,
-      "reason": "常规新闻；规则优先级估计，非事实可信度评级",
-      "topic": "娱乐",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲",
-      "title_zh": "网友网:罗伯特·帕丁森、黛西·埃德加-琼斯和丹泽尔·华盛顿之星",
-      "summary_zh": "Netflix发布了首部预告片\"The Take\", 由罗伯特·帕廷森(Robert Pattinson),丹泽尔·华盛顿(Denzel Washington)和黛西·埃德加-琼斯(Daisy Edgar-Jones)主演的一部新的抢劫惊悚片. 影片将在2027年1月15日冲击流媒体,并可供选取数个剧场观看. “退伍前队长Noah(Pattinson)试图找到[......]。"
     }
   ],
   "last_refresh": "2026-12-01T14:04:28.723041+00:00",
@@ -866,7 +866,7 @@
   "translated_count": 50,
   "translation_characters": 17705,
   "translation_errors": [],
-  "source_count": 35,
+  "source_count": 36,
   "region_counts": {
     "中国": 10,
     "亚洲": 10,
@@ -893,5 +893,7 @@
     "The New Arab: HTTPError: HTTP Error 403: Forbidden"
   ],
   "configured_feeds": 117,
-  "successful_feeds": 112
+  "successful_feeds": 112,
+  "editorial_updated_at": "2026-12-02T03:08:16.029626+00:00",
+  "editorial_update_note": "经伯克希尔官方公告核对，补入巴菲特去世报道。last_refresh 为最近全量采集时间。"
 }

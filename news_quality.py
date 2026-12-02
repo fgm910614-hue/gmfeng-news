@@ -64,6 +64,14 @@ def topic_for(item):
  if category=='科学环境':return '科学'
  return '综合'
 
+def major_obituary(title):
+ """Recognize direct death reports about prominent public or business figures."""
+ return bool(
+  re.search(r"\b(?:dies|died|dead|passes away|passed away)\b|去世|逝世|辞世", title, re.I)
+  and re.search(r"\b(?:Warren Buffett|Berkshire Hathaway|president|prime minister|pope|Nobel|legendary investor|chairman|founder)\b|巴菲特|总统|总理|教皇|诺贝尔|创始人|董事长", title, re.I)
+  and not re.search(r"\b(?:rumou?r|hoax|false|if|anniversary|years? ago)\b|谣言|假消息|网传|若|周年|辟谣|去世后", title, re.I)
+ )
+
 def editorial_score(item,now=None):
  """Conservative 0-10 editorial priority score, with explainable reasons."""
  title=str(item.get('title') or '')
@@ -79,6 +87,8 @@ def editorial_score(item,now=None):
      and re.search(r'resign|steps? down|ousted|interim|辞任|辞职|辭任|卸任|接任', title, re.I)
      and not re.search(r'could|might|if |rumou?r|传闻|傳聞|若|可能', title, re.I)):
   score+=2.3;reasons.append('公司管理层重大变动')
+ if major_obituary(title):
+  score=max(score,8.5);reasons.append('重要公共或商业人物逝世报道')
  if len(title)<14:score-=0.3
  if not summary:score-=0.3
  if re.search(r'(?i)\b(?:opinion|editorial|review|horoscope|celebrity gossip|live blog)\b|星座|娱乐八卦|评论文章',title):score-=1.1;reasons.append('观点或轻资讯降权')
@@ -92,6 +102,11 @@ def duplicate_reason(a,b):
  if u and u==v:return 'same_url'
  ta,tb=str(a.get('title') or ''),str(b.get('title') or '')
  if not ta or not tb:return None
+ if (major_obituary(ta) and major_obituary(tb)
+     and re.search(r'Warren Buffett|巴菲特',ta,re.I)
+     and re.search(r'Warren Buffett|巴菲特',tb,re.I)):
+  return 'same_buffett_obituary'
+
  na=re.sub(r'[^\w]+','',unicodedata.normalize('NFKC',ta).lower())
  nb=re.sub(r'[^\w]+','',unicodedata.normalize('NFKC',tb).lower())
  if na==nb:return 'same_title'
