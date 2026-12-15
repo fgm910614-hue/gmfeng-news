@@ -595,6 +595,111 @@
       "name": "Fortune",
       "category": "商业经济",
       "url": "https://fortune.com/feed/"
+    },
+    {
+      "name": "MIT News AI",
+      "category": "科技AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
+    {
+      "name": "OpenAI News",
+      "category": "科技AI",
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "name": "Mongabay",
+      "category": "科学环境",
+      "url": "https://news.mongabay.com/feed/"
+    },
+    {
+      "name": "Carbon Brief",
+      "category": "科学环境",
+      "url": "https://www.carbonbrief.org/feed/"
+    },
+    {
+      "name": "The Diplomat",
+      "category": "亚洲",
+      "url": "https://thediplomat.com/feed/"
+    },
+    {
+      "name": "Asia Times",
+      "category": "亚洲",
+      "url": "https://asiatimes.com/feed/"
+    },
+    {
+      "name": "China Digital Times 中文",
+      "category": "中国",
+      "url": "https://chinadigitaltimes.net/chinese/feed"
+    },
+    {
+      "name": "The Moscow Times",
+      "category": "欧洲",
+      "url": "https://www.themoscowtimes.com/rss/news"
+    },
+    {
+      "name": "The Haitian Times",
+      "category": "美洲",
+      "url": "https://haitiantimes.com/feed/"
+    },
+    {
+      "name": "Middle East Monitor",
+      "category": "中东非洲",
+      "url": "https://www.middleeastmonitor.com/feed/"
+    },
+    {
+      "name": "Deadline Hollywood",
+      "category": "娱乐",
+      "url": "https://deadline.com/feed/"
+    },
+    {
+      "name": "The Hollywood Reporter",
+      "category": "娱乐",
+      "url": "https://www.hollywoodreporter.com/feed/"
+    },
+    {
+      "name": "Ghana Business News",
+      "category": "商业经济",
+      "url": "https://www.ghanabusinessnews.com/feed/"
+    },
+    {
+      "name": "Euractiv",
+      "category": "欧洲",
+      "url": "https://www.euractiv.com/feed/"
+    },
+    {
+      "name": "Politico Europe",
+      "category": "欧洲",
+      "url": "https://www.politico.eu/feed/"
+    },
+    {
+      "name": "NASA News",
+      "category": "科学环境",
+      "url": "https://www.nasa.gov/feed/"
+    },
+    {
+      "name": "Science News",
+      "category": "科学环境",
+      "url": "https://www.sciencenews.org/feed"
+    },
+    {
+      "name": "CNBC World",
+      "category": "商业经济",
+      "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html"
+    },
+    {
+      "name": "中国新闻网·国际",
+      "category": "全球",
+      "url": "https://www.chinanews.com.cn/rss/world.xml"
+    },
+    {
+      "name": "中国新闻网·财经",
+      "category": "商业经济",
+      "url": "https://www.chinanews.com.cn/rss/finance.xml"
+    },
+    {
+      "name": "Colombia Reports",
+      "category": "美洲",
+      "url": "https://colombiareports.com/feed/"
     }
   ]
 }
