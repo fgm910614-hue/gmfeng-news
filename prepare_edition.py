@@ -58,7 +58,7 @@ IMAGE_HOSTS.update([
     "www.aljazeera.com",
     "images.theconversation.com",
     "cassette.sphdigital.com.sg",
-    "static.euronews.com",
+    "static.euronews.com", "images.euronews.com", "newsstatic.rthk.hk",
     "assets3.cbsnewsstatic.com",
     "media.rnztools.nz"
 ])
@@ -71,9 +71,9 @@ def article_thumbnail(article, directory, day):
         if page.scheme != "https" or page.netloc not in ARTICLE_HOSTS:
             return None
         request = urllib.request.Request(article, headers={"User-Agent": "GMFENG News/1.0"})
-        with urllib.request.build_opener(NoRedirect()).open(request, timeout=5) as response:
+        with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
             parser = SharePhoto()
-            parser.feed(response.read(400_000).decode("utf-8", errors="replace"))
+            parser.feed(response.read(800_000).decode("utf-8", errors="replace"))
         if parser.url:
             return cache_photo(urljoin(article, parser.url), directory, day, thumbnail=True)
     except Exception as exc:
@@ -107,7 +107,7 @@ class SharePhoto(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag == "meta":
             values = dict(attrs)
-            if values.get("property") == "og:image":
+            if (values.get("property") == "og:image" or (not self.url and values.get("name") in ("twitter:image","twitter:image:src"))):
                 self.url = values.get("content") or ""
 
 
@@ -120,9 +120,9 @@ def guardian_photo(article, thumbnail):
                 or small.netloc != "i.guim.co.uk"):
             return None
         request = urllib.request.Request(article, headers={"User-Agent": "GMFENG News/1.0"})
-        with urllib.request.build_opener(NoRedirect()).open(request, timeout=8) as response:
+        with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
             parser = SharePhoto()
-            parser.feed(response.read(400_000).decode("utf-8", errors="replace"))
+            parser.feed(response.read(800_000).decode("utf-8", errors="replace"))
         large = urlsplit(parser.url)
         photo_id = re.match(r"^/img/media/[0-9a-f]{40}/", small.path)
         if (photo_id and large.scheme == "https" and large.netloc == small.netloc
@@ -140,7 +140,7 @@ def cache_photo(url, directory, day, thumbnail=False):
                 or parsed.username or parsed.password or parsed.port):
             return None
         request = urllib.request.Request(url, headers={"User-Agent": "GMFENG News/1.0"})
-        with urllib.request.build_opener(NoRedirect()).open(request, timeout=8) as response:
+        with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
             data = response.read(5_000_001)
         if len(data) > 5_000_000:
             return None
@@ -195,7 +195,7 @@ def prepare_edition(items, site, day):
         if cached.get(item.get("image")):
             item["image_original"] = item["image"]
             item["image"] = cached[item["image"]]
-    missing = [item for item in items if not item.get("image")][:50]
+    missing = [item for item in items if not (item.get("image") or "").startswith("/images/")][:50]
     with ThreadPoolExecutor(max_workers=4) as pool:
         photos = pool.map(lambda row: article_thumbnail(row.get("url", ""), directory, day), missing)
         for item, photo in zip(missing, photos):
