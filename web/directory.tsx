@@ -27,6 +27,6 @@ export function Directory({events}:{events:Event[]}){
     {all&&<select aria-label="信息源分类" value={category} onChange={e=>{choose(e.target.value);go(0)}}><option value="">全部分类</option>{[...new Set(feeds.map(s=>s.category))].map(c=><option key={c}>{c}</option>)}</select>}
     <input type="search" aria-label="搜索媒体或域名" placeholder="搜索媒体或域名" value={query} onChange={e=>{search(e.target.value);go(0)}}/></div>
     <div className="press-grid">{list.slice(current*8,current*8+8).map(s=><a key={s.url+s.name} href={s.url} target="_blank" rel="noopener noreferrer"><Mark source={s}/><div>{s.name}<small>{s.category}{all?' · RSS':''} ↗</small></div></a>)}</div>
-    <div className="press-tools"><span aria-live="polite">{list.length?current+1+' / '+pages:'没有匹配的信息源'}</span><button disabled={!current} onClick={()=>go(current-1)}>上一页</button><button disabled={current+1>=pages} onClick={()=>go(current+1)}>下一页</button></div>
+    <div className="press-tools"><a href="https://www.perplexity.ai/discover" target="_blank" rel="noopener noreferrer" style={{color:"var(--accent)",fontWeight:600}}>Perplexity 热点 ↗</a><span aria-live="polite">{list.length?current+1+' / '+pages:'没有匹配的信息源'}</span><button disabled={!current} onClick={()=>go(current-1)}>上一页</button><button disabled={current+1>=pages} onClick={()=>go(current+1)}>下一页</button></div>
   </details>
 }

@@ -17,6 +17,7 @@ import tempfile
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
+from perplexity_news import discover
 from prepare_edition import prepare_edition
 from collector_core import FEEDS, fetch_feed, score as fallback_score
 from translate_news import translate_items
@@ -317,6 +318,13 @@ def main():
             "Too few successful RSS feeds. "
             "Previous site data preserved."
         )
+
+    seen_urls = {canonical_url(row["url"]) for row in all_items if row.get("url")}
+    for row in discover():
+        link = canonical_url(row["url"])
+        if link and link not in seen_urls:
+            all_items.append(row)
+            seen_urls.add(link)
 
     # 2. 过滤无效及过期新闻
     candidates = []

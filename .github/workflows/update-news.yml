@@ -39,6 +39,7 @@ jobs:
       - name: Collect news and translate to Chinese
         timeout-minutes: 25
         env:
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
           TRANSLATION_MAX_CHARS: "18000"
         run: |
           python collect.py
