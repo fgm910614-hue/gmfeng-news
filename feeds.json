@@ -700,6 +700,116 @@
       "name": "Colombia Reports",
       "category": "美洲",
       "url": "https://colombiareports.com/feed/"
+    },
+    {
+      "name": "香港政府新闻",
+      "category": "中国",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml"
+    },
+    {
+      "name": "中新网·社会",
+      "category": "中国",
+      "url": "https://www.chinanews.com.cn/rss/society.xml"
+    },
+    {
+      "name": "中新网·文化",
+      "category": "中国",
+      "url": "https://www.chinanews.com.cn/rss/culture.xml"
+    },
+    {
+      "name": "中新网·教育",
+      "category": "中国",
+      "url": "https://www.chinanews.com.cn/rss/edu.xml"
+    },
+    {
+      "name": "新西兰广播电台·商业",
+      "category": "商业经济",
+      "url": "https://www.rnz.co.nz/rss/business.xml"
+    },
+    {
+      "name": "The Guardian · 环境",
+      "category": "科学环境",
+      "url": "https://www.theguardian.com/environment/rss"
+    },
+    {
+      "name": "The Guardian · 文化",
+      "category": "娱乐",
+      "url": "https://www.theguardian.com/culture/rss"
+    },
+    {
+      "name": "The Verge",
+      "category": "科技AI",
+      "url": "https://www.theverge.com/rss/index.xml"
+    },
+    {
+      "name": "MIT Technology Review",
+      "category": "科技AI",
+      "url": "https://www.technologyreview.com/feed/"
+    },
+    {
+      "name": "Quanta Magazine",
+      "category": "科学环境",
+      "url": "https://www.quantamagazine.org/feed/"
+    },
+    {
+      "name": "TechCabal",
+      "category": "科技AI",
+      "url": "https://techcabal.com/feed/"
+    },
+    {
+      "name": "巴西国家通讯社",
+      "category": "美洲",
+      "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+    },
+    {
+      "name": "拉美通讯社",
+      "category": "美洲",
+      "url": "https://www.plenglish.com/feed/"
+    },
+    {
+      "name": "African Business",
+      "category": "商业经济",
+      "url": "https://african.business/feed"
+    },
+    {
+      "name": "The Conversation Global",
+      "category": "全球",
+      "url": "https://theconversation.com/global/articles.atom"
+    },
+    {
+      "name": "PBS NewsHour · 科学",
+      "category": "科学环境",
+      "url": "https://www.pbs.org/newshour/feeds/rss/science"
+    },
+    {
+      "name": "印度快报·商业",
+      "category": "商业经济",
+      "url": "https://indianexpress.com/section/business/feed/"
+    },
+    {
+      "name": "Billboard 音乐",
+      "category": "娱乐",
+      "url": "https://www.billboard.com/feed/"
+    },
+    {
+      "name": "Al-Monitor",
+      "category": "中东非洲",
+      "url": "https://www.al-monitor.com/rss"
+    },
+    {
+      "name": "埃及独立报",
+      "category": "中东非洲",
+      "url": "https://www.egyptindependent.com/feed/"
+    },
+    {
+      "name": "中东之眼",
+      "category": "中东非洲",
+      "url": "https://www.middleeasteye.net/rss"
+    },
+    {
+      "name": "iThome 台湾",
+      "category": "科技AI",
+      "url": "https://www.ithome.com.tw/rss"
     }
   ]
 }
