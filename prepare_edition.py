@@ -6,7 +6,7 @@ import urllib.request
 from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin
 
 from PIL import Image, ImageOps
 
@@ -15,6 +15,71 @@ IMAGE_HOSTS = {
     "cdn.i-scmp.com", "cdn.arstechnica.net", "dam.mediacorp.sg",
     "live-production.wcms.abc-cdn.net.au", "www.aljazeera.com",
 }
+
+ARTICLE_HOSTS = set([
+    "theconversation.com",
+    "www.straitstimes.com",
+    "www.rnz.co.nz",
+    "www.riotimesonline.com",
+    "www.euronews.com",
+    "www.cbsnews.com",
+    "economynext.com",
+    "news.rthk.hk",
+    "www.dailymaverick.co.za",
+    "timesca.com",
+    "www.aljazeera.com"
+])
+IMAGE_HOSTS.update([
+    "s.abcnews.com",
+    "assets.kyivindependent.com",
+    "www.tbsnews.net",
+    "www.thenationalnews.com",
+    "cdn.dailymaverick.co.za",
+    "i0.wp.com",
+    "images.gmanews.tv",
+    "www.irishtimes.com",
+    "www.malaymail.com",
+    "www.jamaicaobserver.com",
+    "newsimg.koreatimes.co.kr",
+    "img.antaranews.com",
+    "www.japantimes.co.jp",
+    "worldimg.kbs.co.kr",
+    "variety.com",
+    "theconversation.com",
+    "www.straitstimes.com",
+    "www.rnz.co.nz",
+    "www.riotimesonline.com",
+    "www.euronews.com",
+    "www.cbsnews.com",
+    "economynext.com",
+    "news.rthk.hk",
+    "www.dailymaverick.co.za",
+    "timesca.com",
+    "www.aljazeera.com",
+    "images.theconversation.com",
+    "cassette.sphdigital.com.sg",
+    "static.euronews.com",
+    "assets3.cbsnewsstatic.com",
+    "media.rnztools.nz"
+])
+
+
+def article_thumbnail(article, directory, day):
+    """Only request share metadata from known publishers, without redirects."""
+    try:
+        page = urlsplit(article)
+        if page.scheme != "https" or page.netloc not in ARTICLE_HOSTS:
+            return None
+        request = urllib.request.Request(article, headers={"User-Agent": "GMFENG News/1.0"})
+        with urllib.request.build_opener(NoRedirect()).open(request, timeout=5) as response:
+            parser = SharePhoto()
+            parser.feed(response.read(400_000).decode("utf-8", errors="replace"))
+        if parser.url:
+            return cache_photo(urljoin(article, parser.url), directory, day, thumbnail=True)
+    except Exception as exc:
+        print("Share image unavailable:", type(exc).__name__)
+    return None
+
 
 HEADLINES = {
     "Jensen Huang resigns as Nvidia CEO after mounting scandals": "黄仁勋辞任英伟达首席执行官",
@@ -68,7 +133,7 @@ def guardian_photo(article, thumbnail):
     return None
 
 
-def cache_photo(url, directory, day):
+def cache_photo(url, directory, day, thumbnail=False):
     try:
         parsed = urlsplit(url)
         if (parsed.scheme != "https" or parsed.hostname not in IMAGE_HOSTS
@@ -83,7 +148,7 @@ def cache_photo(url, directory, day):
             if min(original.size) < 120 or original.width * original.height > 24_000_000:
                 return None
             picture = ImageOps.exif_transpose(original).convert("RGB")
-            picture.thumbnail((1600, 1200))
+            picture.thumbnail((480, 360) if thumbnail else (1600, 1200))
             output = io.BytesIO()
             picture.save(output, "WEBP", quality=85)
         content = output.getvalue()
@@ -107,9 +172,11 @@ def prepare_edition(items, site, day):
                 value = re.sub(r"Jensen\\s+Huang|黃仁勳|詹森\\s*黄先生", "黄仁勋", item[key], flags=re.I)
                 item[key] = re.sub(r"NVIDIA|恩维迪亚|輝達|英偉達", "英伟达", value, flags=re.I)
         url = item.get("image")
+        if url and re.search(r"^https?://counter\.|/(?:count|pixel|tracking)\.gif(?:[?#]|$)", url, re.I):
+            item["image"] = url = ""
         if url and url.startswith("https://i.guim.co.uk/") and len(guardian_articles) < 8:
             guardian_articles[url] = item["url"]
-        if url and url not in urls and len(urls) < 8 and url.startswith("https://"):
+        if url and url not in urls and len(urls) < 50 and url.startswith("https://"):
             urls.append(url)
     urls = list(dict.fromkeys([*urls, *guardian_articles]))
 
@@ -120,7 +187,7 @@ def prepare_edition(items, site, day):
                 photo = cache_photo(large, directory, day)
                 if photo:
                     return photo
-        return cache_photo(url, directory, day)
+        return cache_photo(url, directory, day, thumbnail=url not in urls[:8])
 
     with ThreadPoolExecutor(max_workers=4) as pool:
         cached = dict(zip(urls, pool.map(cache_candidate, urls)))
@@ -128,8 +195,14 @@ def prepare_edition(items, site, day):
         if cached.get(item.get("image")):
             item["image_original"] = item["image"]
             item["image"] = cached[item["image"]]
+    missing = [item for item in items if not item.get("image")][:50]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        photos = pool.map(lambda row: article_thumbnail(row.get("url", ""), directory, day), missing)
+        for item, photo in zip(missing, photos):
+            if photo:
+                item["image"] = photo
     keep = {Path(item["image"]).name for item in items if (item.get("image") or "").startswith("/images/daily/")}
     for photo in sorted(directory.glob("*.webp"), reverse=True)[64:]:
         if photo.name not in keep:
             photo.unlink()
-    print("Cached edition photos:", sum(bool(value) for value in cached.values()))
+    print("Cached edition photos:", sum((row.get("image") or "").startswith("/images/daily/") for row in items))
