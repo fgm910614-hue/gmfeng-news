@@ -810,6 +810,258 @@
       "name": "iThome 台湾",
       "category": "科技AI",
       "url": "https://www.ithome.com.tw/rss"
+    },
+    {
+      "name": "ProPublica",
+      "category": "美洲",
+      "url": "https://feeds.propublica.org/propublica/main",
+      "lens": "调查报道"
+    },
+    {
+      "name": "The Marshall Project",
+      "category": "美洲",
+      "url": "https://www.themarshallproject.org/rss/recent",
+      "lens": "调查报道"
+    },
+    {
+      "name": "CalMatters",
+      "category": "美洲",
+      "url": "https://calmatters.org/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The 19th",
+      "category": "美洲",
+      "url": "https://19thnews.org/feed/",
+      "lens": "调查报道"
+    },
+    {
+      "name": "The Narwhal",
+      "category": "美洲",
+      "url": "https://thenarwhal.ca/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The Tyee",
+      "category": "美洲",
+      "url": "https://thetyee.ca/rss2.xml",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "404 Media",
+      "category": "科技AI",
+      "url": "https://www.404media.co/rss/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "The Register",
+      "category": "科技AI",
+      "url": "https://www.theregister.com/headlines.atom",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Grist",
+      "category": "科学环境",
+      "url": "https://grist.org/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Bellingcat",
+      "category": "全球",
+      "url": "https://www.bellingcat.com/feed/",
+      "lens": "调查报道"
+    },
+    {
+      "name": "Balkan Insight",
+      "category": "欧洲",
+      "url": "https://balkaninsight.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "OC Media",
+      "category": "欧洲",
+      "url": "https://oc-media.org/rss/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Meduza",
+      "category": "欧洲",
+      "url": "https://meduza.io/rss/en/all",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The Local Sweden",
+      "category": "欧洲",
+      "url": "https://feeds.thelocal.com/rss/se",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The Namibian",
+      "category": "中东非洲",
+      "url": "https://www.namibian.com.na/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The Independent Uganda",
+      "category": "中东非洲",
+      "url": "https://www.independent.co.ug/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "+972 Magazine",
+      "category": "中东非洲",
+      "url": "https://www.972mag.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Amwaj.media",
+      "category": "中东非洲",
+      "url": "https://amwaj.media/feed",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Global Voices",
+      "category": "全球",
+      "url": "https://globalvoices.org/feed/",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "報導者",
+      "category": "中国",
+      "url": "https://www.twreporter.org/a/rss2.xml",
+      "lens": "调查报道"
+    },
+    {
+      "name": "香港獨立媒體",
+      "category": "中国",
+      "url": "https://www.inmediahk.net/rss.xml",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "少数派",
+      "category": "科技AI",
+      "url": "https://sspai.com/feed",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "爱范儿",
+      "category": "科技AI",
+      "url": "https://www.ifanr.com/feed",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "China Dialogue · 环境",
+      "category": "科学环境",
+      "url": "https://dialogue.earth/zh/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Scroll.in",
+      "category": "亚洲",
+      "url": "https://feeds.feedburner.com/ScrollinArticles.rss",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The Japan News",
+      "category": "亚洲",
+      "url": "https://japannews.yomiuri.co.jp/feed/",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "Newsroom NZ",
+      "category": "大洋洲",
+      "url": "https://newsroom.co.nz/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "PNG Post-Courier",
+      "category": "大洋洲",
+      "url": "https://www.postcourier.com.pg/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Latin America Reports",
+      "category": "美洲",
+      "url": "https://latinamericareports.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Dialogue Earth",
+      "category": "科学环境",
+      "url": "https://dialogue.earth/en/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "InSight Crime",
+      "category": "美洲",
+      "url": "https://insightcrime.org/feed/",
+      "lens": "调查报道"
+    },
+    {
+      "name": "NZ Herald",
+      "category": "大洋洲",
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/nz/?outputType=xml",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The Conversation · 澳洲",
+      "category": "大洋洲",
+      "url": "https://theconversation.com/au/articles.atom",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Financial Times · 非洲",
+      "category": "中东非洲",
+      "url": "https://www.ft.com/africa?format=rss",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "PBS NewsHour 国际",
+      "category": "全球",
+      "url": "https://www.pbs.org/newshour/feeds/rss/world",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "PBS NewsHour · 政治",
+      "category": "美洲",
+      "url": "https://www.pbs.org/newshour/feeds/rss/politics",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "DW 国际",
+      "category": "全球",
+      "url": "https://rss.dw.com/xml/rss-en-world",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "Nieman Lab",
+      "category": "全球",
+      "url": "https://www.niemanlab.org/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "RFI 中文",
+      "category": "全球",
+      "url": "https://www.rfi.fr/cn/rss",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "ICIJ",
+      "category": "全球",
+      "url": "https://www.icij.org/feed/",
+      "lens": "调查报道"
+    },
+    {
+      "name": "Daily News Tanzania",
+      "category": "中东非洲",
+      "url": "https://dailynews.co.tz/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The Conversation Indonesia",
+      "category": "亚洲",
+      "url": "https://theconversation.com/id/articles.atom",
+      "lens": "专业媒体"
     }
   ]
 }

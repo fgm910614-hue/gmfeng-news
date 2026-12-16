@@ -239,25 +239,37 @@ def balanced_pick(items, limit):
         pools[region].append(item)
     # Reserve a few places for major developments before filling regional targets.
     chosen = list(items[:min(5, limit)])
-    # Include up to three entertainment stories within the existing edition limit.
-    entertainment_slots = max(0, 3 - sum(item.get("topic") == "娱乐" for item in chosen))
-    entertainment = (item for item in items if item.get("topic") == "娱乐" and item not in chosen)
-    chosen.extend(list(entertainment)[:min(entertainment_slots, limit - len(chosen))])
+    from collections import Counter
+
+    def publisher(item):
+        domain = (urlsplit(item["url"]).hostname or "").removeprefix("www.")
+        for brand in ("bbc.co.uk", "bbc.com", "chinanews.com.cn", "chinanews.com",
+                      "theguardian.com", "pbs.org", "abcnews.go.com", "abcnews.com"):
+            if domain == brand or domain.endswith("." + brand):
+                return brand.split(".")[0]
+        return domain or item["source"]
+
+    counts = Counter(map(publisher, chosen))
     used = {id(item) for item in chosen}
+
+    def fill(pool, slots):
+        # Prefer another newsroom for comparable stories; never discard a major lead.
+        remaining = [x for x in pool if id(x) not in used]
+        for _ in range(min(slots, limit - len(chosen), len(remaining))):
+            def priority(x):
+                repeats = counts[publisher(x)]
+                return (x["score"] - min(1.5, 0.65 * repeats), -repeats, x["published"])
+            story = max(remaining, key=priority)
+            remaining.remove(story)
+            counts[publisher(story)] += 1
+            chosen.append(story)
+            used.add(id(story))
+
+    fill([x for x in items if x.get("topic") == "娱乐"],
+         3 - sum(x.get("topic") == "娱乐" for x in chosen))
     for region, target in REGION_TARGETS.items():
-        remaining = max(0, target - sum(item["region"] == region for item in chosen))
-        eligible = (item for item in pools[region] if id(item) not in used)
-        for item in list(eligible)[:remaining]:
-            if len(chosen) >= limit:
-                break
-            chosen.append(item)
-            used.add(id(item))
-    for item in items:
-        if len(chosen) >= limit:
-            break
-        if id(item) not in used:
-            chosen.append(item)
-            used.add(id(item))
+        fill(pools[region], target - sum(x["region"] == region for x in chosen))
+    fill(items, limit - len(chosen))
     # 页面仍按评分和时间展示，不按地区分块。
     chosen.sort(key=lambda item: (item["score"], item["published"]), reverse=True)
     return chosen
@@ -278,31 +290,22 @@ def main():
     successful_feeds = 0
 
     # 1. 采集 RSS
-    for name, category, feed_url in FEEDS:
-        try:
-            results = fetch_feed(
-                name, category, feed_url
-            )
-
-            if not isinstance(results, list):
-                results = list(results or [])
-
-            all_items.extend(results)
-            successful_feeds += 1
-
-            print(
-                "OK:", name,
-                "items:", len(results),
-                flush=True
-            )
-
-        except Exception as exc:
-            message = f"{name}: {type(exc).__name__}: {exc}"
-            errors.append(message[:250])
-            print(
-                "WARNING:", message[:250],
-                flush=True
-            )
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        jobs = [(name, pool.submit(fetch_feed, name, category, url))
+                for name, category, url in FEEDS]
+        for name, job in jobs:
+            try:
+                results = list(job.result() or [])
+                if not results:
+                    raise ValueError("No usable articles")
+                all_items.extend(results)
+                successful_feeds += 1
+                print("OK:", name, "items:", len(results), flush=True)
+            except Exception as exc:
+                message = f"{name}: {type(exc).__name__}: {exc}"
+                errors.append(message[:250])
+                print("WARNING:", message[:250], flush=True)
 
     print(
         "RSS collection:",
