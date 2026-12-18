@@ -20,7 +20,7 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from perplexity_news import discover
 from prepare_edition import prepare_edition
 from collector_core import FEEDS, fetch_feed, score as fallback_score
-from translate_news import translate_items
+from translate_news import translate_items, ready
 from news_quality import editorial_score, region_for, topic_for, deduplicate
 
 
@@ -416,6 +416,11 @@ def main():
     print("Translation chars submitted:", translation_chars, flush=True)
     for message in translation_errors:
         print("WARNING:", message, flush=True)
+
+    final_items = [x for x in final_items if ready(x)]
+    if len(final_items) < 30:
+        raise RuntimeError("Too few Chinese articles; preserving previous edition")
+    region_counts = {r:sum(x["region"]==r for x in final_items) for r in [*REGION_TARGETS,"其他"]}
 
     # 6. 输出网站数据
     sources = {

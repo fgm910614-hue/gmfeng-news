@@ -1,8 +1,8 @@
-"""Offline English-to-Chinese translation with Argos Translate.
-
-No cloud API, account or billing. GitHub Actions downloads the open-source
-model at run time. Source text is retained, and errors never stop publishing.
-"""
+"""Translate public RSS titles and snippets; reuse cached translations."""
+import json
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlencode
+from urllib.request import urlopen
 import os
 import re
 from news_quality import polish_zh_title
@@ -34,7 +34,7 @@ def _load_translator():
     return english.get_translation(chinese)
 
 
-def translate_items(items, previous=None):
+def offline_items(items, previous=None):
     """Translate selected items in place. Returns (count, errors, characters).
 
     Previously translated records are reused when URL and source text match.
@@ -92,3 +92,42 @@ def translate_items(items, previous=None):
                 errors.append('Too many translation errors; remaining articles keep originals')
                 break
     return count, errors, used
+
+def chinese(text):
+    return bool(CJK.search(text or ''))
+
+def translate_public(text):
+    if not text or chinese(text) and len(CJK.findall(text)) >= len(text)*.25:
+        return text
+    query = urlencode(dict(client='gtx', sl='auto', tl='zh-CN', dt='t', q=text[:900]))
+    with urlopen('https://translate.googleapis.com/translate_a/single?' + query, timeout=9) as r:
+        return ''.join(x[0] for x in json.load(r)[0] if x and x[0]).strip()
+
+def ready(x):
+    return chinese(x.get('title_zh')) and (not x.get('summary') or chinese(x.get('summary_zh')))
+
+def translate_items(items, previous=None):
+    old = {(x['url'],x['title'],x.get('summary')):x for x in (previous or {}).get('items',[]) if ready(x)}
+    def convert(x):
+        cached = old.get((x['url'],x['title'],x.get('summary')))
+        if cached:
+            x.update(title_zh=cached['title_zh'],summary_zh=cached.get('summary_zh',''))
+            return 0
+        title=x['title'].strip()
+        summary=(x.get('summary') or '').strip().removeprefix(title).strip()
+        try:
+            t=translate_public(title)
+            if chinese(t):
+                x['title_zh']=t
+                x['summary_zh']=translate_public(summary) if summary else t
+        except Exception as exc:
+            print('Translation retry:',type(exc).__name__)
+        return len(title)+len(summary)
+    with ThreadPoolExecutor(4) as pool:
+        used=sum(pool.map(convert,items))
+    failed=[x for x in items if not ready(x)]
+    errors=[]
+    if failed:
+        _,errors,extra=offline_items(failed)
+        used+=extra
+    return sum(map(ready,items)),errors,used

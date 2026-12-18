@@ -31,7 +31,7 @@ export function normalizeNames(text:string) {
   return text.replace(/Jensen\s+Huang|Jen-Hsun\s+Huang|黃仁勳/gi,'黄仁勋')
     .replace(/NVIDIA|輝達|辉达|英偉達/gi,'英伟达');
 }
-export function polishTitle(n:Raw){let zh=clean(n.title_zh);const broken=/[,，:：]$/.test(zh)||zh.length<8;const sentence=clean(n.summary_zh).split(/[。！？]/)[0];if(broken&&sentence.length>=12&&sentence.length<=65)zh=sentence;else if(broken)zh=n.title;return normalizeNames(clean(zh||n.title)).replace(/黄詹森|黄延生/g,'黄仁勋').replace(/恩维迪亚/g,'英伟达').replace(/\s*([，。！？：；])\s*/g,'$1').replace(/[,，。；;]+$/,'');}
+export function polishTitle(n:Raw){let zh=clean(n.title_zh);const broken=/[,，:：]$/.test(zh)||(!/[一-龥]/.test(zh)&&zh.length<8);const sentence=clean(n.summary_zh).split(/[。！？]/)[0];if(broken&&sentence.length>=12&&sentence.length<=65)zh=sentence;else if(broken)zh=n.title;return normalizeNames(clean(zh||n.title)).replace(/黄詹森|黄延生/g,'黄仁勋').replace(/恩维迪亚/g,'英伟达').replace(/\s*([，。！？：；])\s*/g,'$1').replace(/[,，。；;]+$/,'');}
 const eventRules:[string,RegExp][]=[
  ['buffett-obituary',/^(?!.*(?:rumou?r|hoax|false|anniversary|years? ago|谣言|假消息|网传|若|周年|辟谣|去世后))(?=.*(?:warren buffett|巴菲特))(?=.*(?:\bdies\b|\bdied\b|\bdead\b|passed away|去世|逝世))/i],
  ['turkey-steel-blast',/((turk|土耳其).*(steel|钢|鋼).*(blast|explosion|爆炸))|((explosion|blast).*turk)/i],

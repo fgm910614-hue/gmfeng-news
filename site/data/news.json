@@ -8,12 +8,15 @@
       "source": "Financial Times",
       "category": "商业经济",
       "published": "2026-12-17T16:47:17+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc75392cd-dcd1-47e3-9ae2-e2f30f55877b.png?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "image": "/images/daily/2026-12-18-dad4811b42af526e.webp",
       "score": 8.0,
       "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "地区未确定",
-      "region": "其他"
+      "region": "其他",
+      "title_zh": "欧洲央行将利率上调四分之一个百分点至2.75%",
+      "summary_zh": "尽管能源价格大幅下跌，央行仍上调通胀预测",
+      "image_original": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc75392cd-dcd1-47e3-9ae2-e2f30f55877b.png?source=next-home-page&dpr=2&width=580&fit=scale-down"
     },
     {
       "id": "bf7e3975020326ad78d9",
@@ -23,12 +26,14 @@
       "source": "中东之眼",
       "category": "中东非洲",
       "published": "2026-12-17T15:10:48+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-18-f00e1214e86f092b.webp",
       "score": 8.0,
       "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲"
+      "region": "中东非洲",
+      "title_zh": "伊朗战事推高能源价格，欧洲央行加息",
+      "summary_zh": "中东之眼报道，以色列和美国对伊朗的军事行动推高能源价格，加剧欧元区通胀压力。"
     },
     {
       "id": "3e4579bf69ccbd5c06a1",
@@ -38,12 +43,14 @@
       "source": "DW 国际",
       "category": "全球",
       "published": "2026-12-17T14:54:00+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-18-1200cdcafef7ff07.webp",
       "score": 8.0,
       "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲"
+      "region": "中东非洲",
+      "title_zh": "欧洲央行因伊朗战争能源通胀再次加息",
+      "summary_zh": "欧洲央行2026年第三次上调欧元区基准利率，其理由是伊朗和美国冲突爆发，引发了“从3月份开始的能源冲击”。"
     },
     {
       "id": "747cb6327b2e0cef0b1f",
@@ -53,12 +60,15 @@
       "source": "Le Monde English",
       "category": "欧洲",
       "published": "2026-12-17T14:23:31+00:00",
-      "image": "https://img.lemde.fr/2026/12/14/116/0/3258/1629/644/322/60/0/88095d9_ftp-1-atftpayipayp-2026-12-14t170655z-521736986-rc2s7pavvic3-rtrmadp-3-ecb-policy-banknote.JPG",
+      "image": "/images/daily/2026-12-18-f1701b07719128db.webp",
       "score": 8.0,
       "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "欧洲"
+      "region": "欧洲",
+      "title_zh": "欧洲央行在“持续”的能源冲击中再次加息",
+      "summary_zh": "周四，欧洲央行将基准利率提高至 2.75%，这是今年第三次采取此类举措，理由是伊朗战争引发的能源冲击持续时间长于预期。央行还将21个使用欧元货币的国家的2027年通胀预期上调0.4个百分点至3.1%。",
+      "image_original": "https://img.lemde.fr/2026/12/14/116/0/3258/1629/644/322/60/0/88095d9_ftp-1-atftpayipayp-2026-12-14t170655z-521736986-rc2s7pavvic3-rtrmadp-3-ecb-policy-banknote.JPG"
     },
     {
       "id": "fa6a4a9d03ce717d6d07",
@@ -68,12 +78,15 @@
       "source": "Associated Press via Flipboard",
       "category": "全球",
       "published": "2026-12-17T13:52:18+00:00",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/d30856738a696afdb9722e2f3d438dba39e244fa/_large.jpeg",
+      "image": "/images/daily/2026-12-18-481afbd6186b3844.webp",
       "score": 8.0,
       "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲"
+      "region": "中东非洲",
+      "title_zh": "欧洲央行加息四分之一个百分点以遏制伊朗战争加剧的通胀",
+      "summary_zh": "德国法兰克福（美联社）——欧洲央行周四将基准利率提高了四分之一个百分点，试图冷却伊朗战争导致能源价格大幅上涨后加剧的通胀。该决定可能是当前一系列加息中的最后一个决定，……",
+      "image_original": "https://ic-cdn.flipboard.com/apnews.com/d30856738a696afdb9722e2f3d438dba39e244fa/_large.jpeg"
     },
     {
       "id": "1498cc8d13f76346f2ec",
@@ -88,7 +101,9 @@
       "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "欧洲"
+      "region": "欧洲",
+      "title_zh": "欧洲央行将利率上调至2.75%",
+      "summary_zh": "欧洲央行还上调通胀预测，警告“更持久”的能源冲击"
     },
     {
       "id": "e240d183978698abade8",
@@ -103,7 +118,9 @@
       "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "大洋洲"
+      "region": "大洋洲",
+      "title_zh": "汤加干旱紧急状态延长至一月",
+      "summary_zh": "汤加总理表示，厄尔尼诺干旱正在影响该国的人民、水源、农业、畜牧业和公共卫生。"
     },
     {
       "id": "5b7c3c65a3bfb2f7952b",
@@ -119,7 +136,9 @@
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "美洲",
-      "image_original": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/04/7d5addf5b595409cfb74607f30b7d14a-1024x683.jpg"
+      "image_original": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/04/7d5addf5b595409cfb74607f30b7d14a-1024x683.jpg",
+      "title_zh": "在金斯敦紧急降落的飞机离开牙买加",
+      "summary_zh": "牙买加金斯敦——周三在金斯敦诺曼曼利国际机场紧急降落的飞机已离开牙买加前往预定目的地。外交和外贸部在一份新闻稿中表示，政府机构和机场当局协调了向机组人员提供的技术援助，以便完成必要的维修。阅读：飞机在 NMIA 紧急降落——警方"
     },
     {
       "id": "e620f19f30261d31c572",
@@ -135,7 +154,9 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "image_original": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309607094_20261217-210524_20261217-210557.jpg"
+      "image_original": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309607094_20261217-210524_20261217-210557.jpg",
+      "title_zh": "泽连斯基：和平谈判不应推迟到明年四月",
+      "summary_zh": "总统泽连斯基表示：“俄罗斯还没有准备好真正降级或持久停火，这意味着它还没有准备好在春季之前进行认真、持续的谈判。”"
     },
     {
       "id": "f64b8b17355ade827762",
@@ -145,12 +166,15 @@
       "source": "Associated Press via Flipboard",
       "category": "全球",
       "published": "2026-12-17T19:12:01+00:00",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/a0c6b6eb760b72bfa23d2667001d936e536c5b52/_large.jpeg",
+      "image": "/images/daily/2026-12-18-cad716870d2c1175.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲"
+      "region": "美洲",
+      "title_zh": "卡尼表示网络攻击可能会切断城市的联系，加拿大敦促公民做好准备",
+      "summary_zh": "多伦多（美联社）——加拿大总理马克·卡尼周四表示，随着人工智能威胁的加剧，网络攻击可能会暂时切断城市的网络，并解释了为什么加拿大政府本周敦促加拿大人保留手头的紧急现金、纸质地图和印刷记录。卡尼表示，加拿大已经……",
+      "image_original": "https://ic-cdn.flipboard.com/apnews.com/a0c6b6eb760b72bfa23d2667001d936e536c5b52/_large.jpeg"
     },
     {
       "id": "d7c6771e673738c2903b",
@@ -160,12 +184,15 @@
       "source": "Meduza",
       "category": "欧洲",
       "published": "2026-12-17T18:17:02+00:00",
-      "image": "https://meduza.io/image/attachments/images/013/114/772/small/Yf34gCz2yXq_WppWgLMa_w",
+      "image": "/images/daily/2026-12-18-b90a6ea7f6f7efb5.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲"
+      "region": "欧洲",
+      "title_zh": "俄乌大规模交换战俘，家属手持失踪亲人照片等候",
+      "summary_zh": "12月15日至16日，俄罗斯和乌克兰进行了俄罗斯全面入侵乌克兰以来最大规模的战俘交换。两天来，双方各有1002人回国。交流发生在白俄罗斯与乌克兰边境的新古塔过境点。白俄罗斯、乌克兰和俄罗斯官员以及美国总统特使聚集在那里。边境另一边，在乌克兰的切尔尼戈夫地区，家庭",
+      "image_original": "https://meduza.io/image/attachments/images/013/114/772/small/Yf34gCz2yXq_WppWgLMa_w"
     },
     {
       "id": "8d6640c84d75cdcd99b7",
@@ -175,12 +202,15 @@
       "source": "Middle East Monitor",
       "category": "中东非洲",
       "published": "2026-12-17T17:43:22+00:00",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43241671-43241656-HEAVY_RAINFALL_FLOODS_TENTS_SHELTERING_DISPLACED_PALESTINIANS_IN_GAZA-1.jpg",
+      "image": "/images/daily/2026-12-18-1c1ba36ed6abe71f.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲"
+      "region": "中东非洲",
+      "title_zh": "加沙风暴造成至少18名巴勒斯坦人死亡，影响超过50万流离失所者：官员",
+      "summary_zh": "据阿纳多卢通讯社报道，政府媒体办公室周四表示，连续冬季风暴袭击加沙地带，淹没或损坏了 16 万多个帐篷，影响了超过 50 万流离失所者，造成至少 18 名巴勒斯坦人死亡。政府管理的冬季紧急委员会表示，暴雨过后，飞地内的 206 个流离失所地点受到洪水和污水溢出的影响。现场团队对大约一半的站点做出了响应，",
+      "image_original": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43241671-43241656-HEAVY_RAINFALL_FLOODS_TENTS_SHELTERING_DISPLACED_PALESTINIANS_IN_GAZA-1.jpg"
     },
     {
       "id": "19d7932753b9a95cfe4f",
@@ -195,7 +225,9 @@
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲"
+      "region": "欧洲",
+      "title_zh": "欧洲央行在英国意外维持利率不变后跟随美联储加息",
+      "summary_zh": "在最新宏观经济预测中，欧洲央行预测2026年和2027年通胀率平均为3.1%，直到2029年才会回到2%的目标。"
     },
     {
       "id": "139f2ee4fd52f108d53f",
@@ -210,7 +242,9 @@
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "亚洲"
+      "region": "亚洲",
+      "title_zh": "菲律宾央行连续第五次加息 基准利率升至5.75%",
+      "summary_zh": "中新社马尼拉12月17日电(记者 周璟)菲律宾中央银行17日宣布，将基准利率上调25个基点至5.75%，这是该行连续第五次加息，旨在遏制通胀压力。"
     },
     {
       "id": "4cdeed24462192844cef",
@@ -225,7 +259,9 @@
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中国"
+      "region": "中国",
+      "title_zh": "广西今年累计调运应急抢险救灾物资超32万件",
+      "summary_zh": "中新网南宁12月17日电(黄令妍)广西壮族自治区人民政府新闻办公室17日召开新闻发布会介绍，广西以物资保障守护安澜，今年应对“美莎克”“紫檀”等台风以及地震灾害，累计向南宁、柳州、贵港等地调运应急抢险救灾物资超32万件。物资30分钟内启动装车、2小时内首车出库，及时满足抢险救灾需要，守护人民群众生命财产安全。"
     },
     {
       "id": "5e4340a5cb4b4751e6b3",
@@ -235,12 +271,15 @@
       "source": "The Moscow Times",
       "category": "欧洲",
       "published": "2026-12-17T09:42:03+00:00",
-      "image": "https://static.themoscowtimes.com/image/og/56/ee9e393aa94c58ae9f91b5f3b52683c1.jpg",
+      "image": "/images/daily/2026-12-18-b7365320cd14a5c5.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "欧洲"
+      "region": "欧洲",
+      "title_zh": "亲战博主因欺诈案被软禁",
+      "summary_zh": "Utenkov 运营着一个拥有超过 375,000 名订阅者的 Telegram 频道，该频道是他在俄罗斯 2022 年入侵乌克兰后建立的。",
+      "image_original": "https://static.themoscowtimes.com/image/og/56/ee9e393aa94c58ae9f91b5f3b52683c1.jpg"
     },
     {
       "id": "61188513b35ee39188f2",
@@ -256,7 +295,9 @@
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中东非洲",
-      "image_original": "https://cdn.dailymaverick.co.za/i/MpmsUrUKyv2AJKRQbVWr0flbk_U=/800x0/smart/filters:strip_exif()/file/dailymaverick/wp-content/uploads/2024/12/12666872.jpg"
+      "image_original": "https://cdn.dailymaverick.co.za/i/MpmsUrUKyv2AJKRQbVWr0flbk_U=/800x0/smart/filters:strip_exif()/file/dailymaverick/wp-content/uploads/2024/12/12666872.jpg",
+      "title_zh": "韩国银行员工抗议可能的搬迁，工会威胁罢工",
+      "summary_zh": "数百名韩国央行工作人员周四举行集会，谴责他们担心政府单方面推动将央行迁出首尔，从而加剧了对总统李在明权力下放运动的反对。"
     },
     {
       "id": "7e0449b952d1c0bb2353",
@@ -266,12 +307,15 @@
       "source": "Balkan Insight",
       "category": "欧洲",
       "published": "2026-12-17T07:02:23+00:00",
-      "image": "https://balkaninsight.com/wp-content/uploads/2026/12/14095801-640x427.jpg",
+      "image": "/images/daily/2026-12-18-0b5b1359567dba8f.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "欧洲"
+      "region": "欧洲",
+      "title_zh": "世界杯晋级提振波黑民心，大选未改政治格局",
+      "summary_zh": "今年足球世界杯的参赛资格短暂地提振了这个国家的士气，但熟悉的大选结果表明政治上没有什么变化。",
+      "image_original": "https://balkaninsight.com/wp-content/uploads/2026/12/14095801-640x427.jpg"
     },
     {
       "id": "dfcc4358e4d869cbdbfd",
@@ -281,12 +325,14 @@
       "source": "CBS News World",
       "category": "全球",
       "published": "2026-12-17T00:32:31+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-18-a64a9fd04a0be8a3.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲"
+      "region": "欧洲",
+      "title_zh": "俄乌进行开战以来最大规模战俘交换",
+      "summary_zh": "在乌克兰境内，父亲、儿子和兄弟回到了家人身边，这是近五年来俄罗斯入侵期间最大规模的战俘交换。艾丹·斯特拉特就在那里。"
     },
     {
       "id": "8be1b2ca1e70136e94f4",
@@ -301,7 +347,9 @@
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲"
+      "region": "美洲",
+      "title_zh": "墨西哥作为G20主席国将主办2029年世界领导人峰会",
+      "summary_zh": "19 个国家以及欧洲和非洲联盟的领导人将齐聚墨西哥土地，参加经济体的聚会，这些经济体的 GDP 占全球的 85%。墨西哥新闻日报率先报道墨西哥作为G20主席国将主办2029年世界领导人峰会"
     },
     {
       "id": "5e8dc7e2fba711cba786",
@@ -311,12 +359,15 @@
       "source": "The Tico Times",
       "category": "美洲",
       "published": "2026-12-16T20:00:00+00:00",
-      "image": "https://ticotimes.net/wp-content/uploads/2025/12/colones-1.jpg",
+      "image": "/images/daily/2026-12-18-d78b45721efbd023.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "美洲"
+      "region": "美洲",
+      "title_zh": "哥斯达黎加反对党提七项措施，盼减缓本币升值",
+      "summary_zh": "哥斯达黎加社会基督教团结党呼吁降息、撤回135亿美元的欧洲债券法案，并推动养老金海外投资。",
+      "image_original": "https://ticotimes.net/wp-content/uploads/2025/12/colones-1.jpg"
     },
     {
       "id": "572bf8f77b2d9b95e609",
@@ -326,12 +377,15 @@
       "source": "Buenos Aires Times",
       "category": "美洲",
       "published": "2026-12-16T19:10:47+00:00",
-      "image": "https://fotos.perfil.com/2026/12/02/trim/540/304/pedestrians-walk-through-plaza-de-mayo-near-the-casa-rosada-in-buenos-aires-argentina-2371434.jpg",
+      "image": "/images/daily/2026-12-18-d32b4b92ad6ad07c.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲"
+      "region": "美洲",
+      "title_zh": "INDEC确认阿根廷经济已进入衰退",
+      "summary_zh": "政府数据显示，今年第三季度GDP萎缩1.6%，证实了分析师关于经济处于技术性衰退的预测。阅读更多",
+      "image_original": "https://fotos.perfil.com/2026/12/02/trim/540/304/pedestrians-walk-through-plaza-de-mayo-near-the-casa-rosada-in-buenos-aires-argentina-2371434.jpg"
     },
     {
       "id": "1c3bee259e54ccac2d48",
@@ -347,7 +401,9 @@
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "image_original": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/2bdaf361-13a5-4677-b1f8-593b9901e87d_1a12d442.jpg?itok=3adk3uda&v=1797414910"
+      "image_original": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/2bdaf361-13a5-4677-b1f8-593b9901e87d_1a12d442.jpg?itok=3adk3uda&v=1797414910",
+      "title_zh": "高市早苗在 G20 上向习近平示好，同时团结盟友反对中国的挤压",
+      "summary_zh": "日本首相高市早苗周一与中国国家主席习近平握手，周二就甘肃抗震救灾问题进行了 90 秒的交谈，这是几个月来第二次高调示好。高市在迈阿密举行的二十国集团（G20）峰会上进行了接触，上个月在深圳举行的亚太经合组织（APEC）峰会上也遇到了类似的遭遇，当时她在这次备受瞩目的聚会间隙找到了习近平。"
     },
     {
       "id": "e8551e7c40db7bab78f9",
@@ -357,12 +413,14 @@
       "source": "Al-Monitor",
       "category": "中东非洲",
       "published": "2026-12-17T14:46:32+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-18-fd1a21c54dd8067d.webp",
       "score": 7.1,
       "reason": "重大公共事件；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲"
+      "region": "欧洲",
+      "title_zh": "资料箱-欧盟对俄罗斯第22项制裁措施包含哪些内容？",
+      "summary_zh": "路透布鲁塞尔12月17日 - 欧盟就俄罗斯全面入侵乌克兰采取了第22项制裁措施，包括扩大针对能源进口的行动、针对银行的进一步措施以及针对运动员的行动。该计划指定另外 160 多名个人和实体将面临交易和旅行禁令以及资产冻结。以下是 11 月份提出的一揽子计划的关键措施："
     },
     {
       "id": "8e8726b120c0a88b0896",
@@ -377,7 +435,9 @@
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "美洲"
+      "region": "美洲",
+      "title_zh": "索马里计划将移动支付与银行系统对接",
+      "summary_zh": "索马里中央银行希望手机钱包和银行能够建立一个共享的支付网络，但尚未确定这一链接的具体日期。索马里计划将电话货币与银行挂钩的帖子首先出现在《里约时报》上。"
     },
     {
       "id": "9757d8446a98afe640ab",
@@ -393,7 +453,9 @@
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "image_original": "https://live-production.wcms.abc-cdn.net.au/7fefe889562abea2cef44e145c843180?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
+      "image_original": "https://live-production.wcms.abc-cdn.net.au/7fefe889562abea2cef44e145c843180?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "title_zh": "加沙出生时受弹片伤害的婴儿仍处于危急状态",
+      "summary_zh": "加沙一名婴儿的母亲在当地政府所说的以色列空袭中丧生，他的母亲在加沙紧急剖腹产，目前仍在医院，情况危急，人们担心他的脑部受损。"
     },
     {
       "id": "8c188bd48750851303a6",
@@ -408,7 +470,9 @@
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲"
+      "region": "亚洲",
+      "title_zh": "加密货币监管",
+      "summary_zh": "FBR 已迈出了了解人们持有加密货币的第一步。它将修改 2002 年所得税规则，使加密资产、电子货币产品和央行数字货币纳入通用报告标准。持有这些账户的机构必须识别账户持有人和控制人的身份，并报告纳税识别号、居住地和相关详细信息。新涵盖的机构将进行注册并注册"
     },
     {
       "id": "1fff7e7171e9919d6761",
@@ -423,7 +487,9 @@
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中国"
+      "region": "中国",
+      "title_zh": "博主伪造百万捐款截图、实际仅捐0.1元，法律责任如何认定？",
+      "summary_zh": "中新网北京12月17日电(王诗尧)近日，甘肃会宁发生5.8级地震，一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，引发网络关注。然而，经核实，该博主的实际捐款金额仅为0.1元。"
     },
     {
       "id": "d55e40db1f4287c4b54c",
@@ -433,12 +499,15 @@
       "source": "UN News",
       "category": "全球",
       "published": "2026-12-17T12:00:00+00:00",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg",
+      "image": "/images/daily/2026-12-18-c707fd7ac2e46351.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲"
+      "region": "中东非洲",
+      "title_zh": "安理会直播：从戈兰高地到加沙，中东仍处于紧张状态",
+      "summary_zh": "以色列在戈兰发动空袭，造成四名联合国维和人员死亡、另有 11 人受伤，一天后，安理会于周四召开会议，讨论自 1974 年以来负责监督以色列和叙利亚停火并在指定缓冲区巡逻的联合国部队问题。随后，成员们将讨论以色列对巴勒斯坦领土的占领，加沙的家庭在被淹没的帐篷中避难，而西岸的定居者暴力仍在继续。",
+      "image_original": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg"
     },
     {
       "id": "2154b4df1676206175b5",
@@ -448,12 +517,15 @@
       "source": "China Digital Times 中文",
       "category": "中国",
       "published": "2026-12-17T11:42:57+00:00",
-      "image": "https://chinadigitaltimes.net/chinese/files/2026/12/cdt-cover-b9fe373f76b1-564x240.jpg",
+      "image": "/images/daily/2026-12-18-3bb62eb53a8edc24.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中国"
+      "region": "中国",
+      "title_zh": "猛犸工作室｜甘肃会宁5.8级地震：土房受损、道路结冰、叠加降雪，救援面临考验",
+      "summary_zh": "甘肃省会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。地震发生前，会宁刚刚经历一轮降雪过程。",
+      "image_original": "https://chinadigitaltimes.net/chinese/files/2026/12/cdt-cover-b9fe373f76b1-564x240.jpg"
     },
     {
       "id": "b10c88b2d603c44682da",
@@ -463,12 +535,14 @@
       "source": "中央社",
       "category": "全球",
       "published": "2026-12-17T10:33:32+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-18-0aadd39c37b0247a.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "亚洲"
+      "region": "亚洲",
+      "title_zh": "BTS新加坡開唱帶動經濟效應 魚尾獅亮紅燈應援",
+      "summary_zh": "（中央社記者吳昇鴻新加坡17日專電）韓國人氣男團BTS今天起在新加坡舉行4場演唱會，魚尾獅也在夜間亮起活動主題紅光，呼應韓流熱潮。調查顯示，包含BTS在內的多場大型演出，今年預計為新加坡GDP貢獻約新台幣55億元，帶動演唱會經濟效應。"
     },
     {
       "id": "c8dc14e27b2bc92fc374",
@@ -484,7 +558,9 @@
       "topic": "科学",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "image_original": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/cde5cf55-f949-40ad-b701-aa03dc15e106_abb60ed2.jpg?itok=ttkkBMiM&v=1797494864"
+      "image_original": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/cde5cf55-f949-40ad-b701-aa03dc15e106_abb60ed2.jpg?itok=ttkkBMiM&v=1797494864",
+      "title_zh": "中国设立航天中心，追踪太空碎片并防范在轨碰撞",
+      "summary_zh": "随着卫星发射数量的猛增，碰撞风险不断上升，中国设立了两个国家中心来监测太空物体并应对航天器紧急情况。国家电视台中央电视台周四报道称，国家航天安全应急响应控制中心将监督中国设备在太空运行的安全，并协调应对航天安全事件。国家空间物体监视C"
     },
     {
       "id": "55e17cac58ed89fc039e",
@@ -500,7 +576,9 @@
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
-      "image_original": "https://www.malaymail.com/malaymail/uploads/images/2026/12/17/380203.webp"
+      "image_original": "https://www.malaymail.com/malaymail/uploads/images/2026/12/17/380203.webp",
+      "title_zh": "马来西亚话望生医院急诊患者等候最长三天，院方启用帆布床",
+      "summary_zh": "吉隆坡，12月17日——吉兰丹州话望生医院的一些病人被迫等待三天。"
     },
     {
       "id": "be452241a2220ba394c4",
@@ -510,12 +588,14 @@
       "source": "Buenos Aires Herald",
       "category": "美洲",
       "published": "2026-12-16T21:23:58+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-18-6076a0081e170a72.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "美洲"
+      "region": "美洲",
+      "title_zh": "经济衰退现已正式到来：第三季度GDP下降1.6%",
+      "summary_zh": "正如《布宜诺斯艾利斯先驱报》之前公布的月度经济活动估算表 (EMAE) 所显示的那样，经济连续两个季度出现萎缩，经济衰退现已正式公布：第三季度 GDP 下降 1.6%。"
     },
     {
       "id": "f440a8f731ded5134176",
@@ -531,7 +611,9 @@
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "image_original": "https://www.thenationalnews.com/resizer/v2/IM4AYCRBRXFDOYPNQPUAWYTU6Q.jpg?auth=d6a228404010f6f4489960d36b24ed72e8af15c2b18bd0386368259ef8c05bcb&smart=true&width=3765&height=2510"
+      "image_original": "https://www.thenationalnews.com/resizer/v2/IM4AYCRBRXFDOYPNQPUAWYTU6Q.jpg?auth=d6a228404010f6f4489960d36b24ed72e8af15c2b18bd0386368259ef8c05bcb&smart=true&width=3765&height=2510",
+      "title_zh": "能源部长表示，美国考虑将石油运往中国进行炼制",
+      "summary_zh": "能源部长克里斯赖特周四表示，美国正在初步讨论将石油运往中国进行炼油，并补充说任何协议都只会涉及私营公司。唐纳德·特朗普总统在本周的 G20 峰会上表示，他正在制定一项涉及将石油运往中国进行炼制的协议。特朗普周一表示，这样的协议将“对两国来说都是一项巨大的协议”。赖特先生表示，这些协议将是“商业"
     },
     {
       "id": "8860def2fa82459152ef",
@@ -546,7 +628,9 @@
       "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "科技",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中国"
+      "region": "中国",
+      "title_zh": "陳健波冀建立醫護與病人互相尊重文化",
+      "summary_zh": "新任醫管局主席陳健波表示，願景包括希望建立醫護與病人互相尊重文化，鼓勵醫護利用人工智能提升服務，並建構公道職場文化。他又說，重視市民意見，會認真處理，盡快改善。 陳健波說，大力支持員工運用創意提升服務，會撥出更多資源予員工研發對病人有益的「民間智慧」；如有合適研發，甚至可以申請專利，輸出到世界各地醫院，將來可能增加收入。 他亦提到，世界各地醫院會將病人資料庫出售予藥廠或大學做研究；又說如果香港要做這件事，必定要符合私隱條例，有大學曾跟他表示願意付款取得有關資料。 陳健波指出，2025/26年度醫管局收入為1047億元，比支多約8億元，但認為有指醫管局有盈餘的說法不準確，因為其中約2億元需預留予醫院擴建，另外約6億元與醫療收費改革有關，亦證明改革有初步成效，逐步增加回本比例。 至於醫管局壞帳問題，陳健波說，部分壞帳主要涉及棄嬰、逾期居留人士、無家可歸者、無親無故病人等，佔約2600萬元；另外約600萬元涉及外國遊客、約300萬元與內地人有關。他說，明白市民關心公帑運用，會嚴格管理資源，將研究如何解決，包括考慮"
     },
     {
       "id": "bb29fb46d150a7a539b9",
@@ -556,12 +640,14 @@
       "source": "NPR Technology",
       "category": "科技AI",
       "published": "2026-12-17T09:20:14+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-18-aa7991a03ea4631c.webp",
       "score": 6.4,
       "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲"
+      "region": "美洲",
+      "title_zh": "前美国贸易官员讨论卢特尼克在英伟达和出口管制中的角色",
+      "summary_zh": "NPR 的米歇尔·马丁 (Michel Martin) 与美国前贸易代表副助理艾米丽·基尔克里斯 (Emily Kilcrease) 谈论了商务部长霍华德·卢特尼克 (Howard Lutnick) 和最终进入中国的英伟达 (Nvidia) 人工智能芯片。"
     },
     {
       "id": "2511855e0915716aeb5f",
@@ -577,7 +663,9 @@
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "image_original": "https://img.antaranews.com/cache/255x170/2026/12/17/1000047675.jpg"
+      "image_original": "https://img.antaranews.com/cache/255x170/2026/12/17/1000047675.jpg",
+      "title_zh": "印尼副总统：普拉博沃希望加强与中国的合作",
+      "summary_zh": "印尼副总统表示，总统普拉博沃希望在贸易等多个领域加强与中国的合作。"
     },
     {
       "id": "81f5df895e8364b3f46d",
@@ -593,7 +681,9 @@
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
-      "image_original": "https://worldimg.kbs.co.kr/src/images/news/202612/261217024348_81_k.jpg"
+      "image_original": "https://worldimg.kbs.co.kr/src/images/news/202612/261217024348_81_k.jpg",
+      "title_zh": "政府将注资866亿韩元支持企业制造量子计算机",
+      "summary_zh": "[科学]：政府将在2027年至2029年间向国家资金注入866亿韩元（约合6400万美元），以支持三星电子和LG电子等公司在国内开发和生产量子计算机。该决定是在副总理周四宣布的...... [更多...]"
     },
     {
       "id": "24eec284871f5bfeef33",
@@ -603,12 +693,15 @@
       "source": "Yonhap News Agency",
       "category": "亚洲",
       "published": "2026-12-17T07:31:46+00:00",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719320001300_P2.jpg",
+      "image": "/images/daily/2026-12-18-d5a8f6be4afc6cf5.webp",
       "score": 6.4,
       "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲"
+      "region": "亚洲",
+      "title_zh": "人工智能交易热度回升，首尔股市涨逾2%",
+      "summary_zh": "首尔，12月17日（韩联社）——首尔股市周四大幅收高...",
+      "image_original": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719320001300_P2.jpg"
     },
     {
       "id": "8077f8d5d4387bc31b4b",
@@ -618,12 +711,15 @@
       "source": "Hong Kong Free Press",
       "category": "中国",
       "published": "2026-12-17T04:42:17+00:00",
-      "image": "https://hongkongfp.com/wp-content/uploads/2026/12/wang-yi-1024x576.jpg",
+      "image": "/images/daily/2026-12-18-9d689d621f46708f.webp",
       "score": 6.4,
       "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "中国"
+      "region": "中国",
+      "title_zh": "中方称二十国集团峰会后中美关系取得进展",
+      "summary_zh": "中方表示，中美关系取得重要进展，但两国在贸易和关键技术问题上仍存分歧。",
+      "image_original": "https://hongkongfp.com/wp-content/uploads/2026/12/wang-yi-1024x576.jpg"
     },
     {
       "id": "3b8839eb6e3034f8ee8c",
@@ -639,7 +735,9 @@
       "topic": "科技",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "image_original": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579641.jpg"
+      "image_original": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579641.jpg",
+      "title_zh": "谷歌支付 10 亿美元，让美国学校限制人工智能搜索",
+      "summary_zh": "美国联邦贸易委员会表示，谷歌去年推出人工智能工具之前未能向家长和学校提供充分的通知。"
     },
     {
       "id": "11143029ee01eca95fdf",
@@ -654,7 +752,9 @@
       "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中国"
+      "region": "中国",
+      "title_zh": "陳文宜及社聯倡非現金捐贈扣稅、檢討35％扣稅上限",
+      "summary_zh": "內容: 政經 自由標籤: 獨媒報導 陳文宜 社聯 社福 慈善機構 譚穎茜 （獨媒報導） 人口老化、社福開支日增，加上政府財赤，社福界有何出路？立法會社福界議員、 社聯行政總裁 陳文宜，與社聯昨日（12月16日）公布《慈善公益與影響力投資政策意向調查》研究報告，指現金捐贈仍是社會融資最普遍的模式。他們倡政府將非現金捐贈納入《稅務條例》第88條下認可慈善機構的稅務扣除範圍，鼓勵民間更多資源至社福界。除此之外，他們亦倡將專才義工服務納入扣稅範圍、容許捐贈額跨年結轉至未來數個課稅年度，以及檢討並逐步提高目前35%的扣稅上限等，陳文宜計劃明年在立法會提出議員議案討論。 陳文宜 調查於今年7月至11月進行，包括收回125份有效問卷（57%為受惠方、43%為資助方）、四場聚焦小組及四次深入訪談，共接觸逾170名來自慈善機構、社企、企業、基金會、家族辦公室及影響力投資平台的持份者。 調查提到，資助方及受惠方均期望透過政策措施，推動多元社會融資模式，該模式包括現金捐贈、非現金捐贈、過橋貸款、擔保／信貸增級、按效果付費／社會債"
     },
     {
       "id": "71c3e9e157f7ec902ec3",
@@ -664,12 +764,15 @@
       "source": "The Wall Street Journal World",
       "category": "全球",
       "published": "2026-12-16T17:29:00+00:00",
-      "image": "https://images.wsj.net/im-63656216",
+      "image": "/images/daily/2026-12-18-6710681896da827e.webp",
       "score": 6.4,
       "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "亚洲"
+      "region": "亚洲",
+      "title_zh": "欧盟与印度签署“一切协议之母”以促进贸易",
+      "summary_zh": "该贸易协议仍需获得欧洲议会的同意，将降低或取消两个地区之间运输的绝大多数产品的关税。",
+      "image_original": "https://images.wsj.net/im-63656216"
     },
     {
       "id": "54a46c762b1d74416e3d",
@@ -679,12 +782,15 @@
       "source": "Nepali Times",
       "category": "亚洲",
       "published": "2026-12-17T09:12:54+00:00",
-      "image": "https://media.nepalitimes.com/cover/IMF.jpeg",
+      "image": "/images/daily/2026-12-18-7db7089182ec7682.webp",
       "score": 6.3,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲"
+      "region": "亚洲",
+      "title_zh": "国际货币基金组织批准向尼泊尔提供紧急资金",
+      "summary_zh": "继 8 月 26 日的大规模洪水之后，国际货币基金组织 (IMF) 董事会批准了 1.05 亿美元的紧急融资……",
+      "image_original": "https://media.nepalitimes.com/cover/IMF.jpeg"
     },
     {
       "id": "475d5f991e4faab2f0f7",
@@ -700,7 +806,9 @@
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "亚洲",
-      "image_original": "https://newsimg.koreatimes.co.kr/2026/12/18/4837df6f-d8b8-4964-ac7e-8197dc3a4e6b.jpg"
+      "image_original": "https://newsimg.koreatimes.co.kr/2026/12/18/4837df6f-d8b8-4964-ac7e-8197dc3a4e6b.jpg",
+      "title_zh": "第一夫人在秘鲁韩国演讲比赛中强调文化的力量",
+      "summary_zh": "利马——周四（当地时间），第一夫人金熙京在利马举行的韩国演讲比赛中强调了文化超越语言障碍和国界的力量。金正恩陪同李在明总统对秘鲁进行为期两天的正式访问，他表示希望此次比赛能够进一步加深两国之间的友谊。 “韩国和秘鲁虽然相隔浩瀚的太平洋，但两国人民有着共同的命运。"
     },
     {
       "id": "fe87da15464548f045fb",
@@ -716,7 +824,9 @@
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
-      "image_original": "https://images.gmanews.tv/webpics/2026/12/interview_with_Kitty_Duterte_at_the_hague_2026_12_18_03_42_46.jpg"
+      "image_original": "https://images.gmanews.tv/webpics/2026/12/interview_with_Kitty_Duterte_at_the_hague_2026_12_18_03_42_46.jpg",
+      "title_zh": "基蒂·杜特尔特表示，罗德里戈·杜特尔特在萨拉被弹劾定罪后“感到担忧”",
+      "summary_zh": "据前总统罗德里戈·杜特尔特的女儿维罗妮卡·“基蒂”·杜特尔特说，在得知萨拉·杜特尔特被弹劾定罪后，他感到“担忧”。"
     },
     {
       "id": "4aaed8eb8a9ab407aceb",
@@ -732,7 +842,9 @@
       "topic": "娱乐",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "image_original": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cfe/live/92e6e860-f4aa-11f1-8a37-6ddfb44ce7fc.jpg"
+      "image_original": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cfe/live/92e6e860-f4aa-11f1-8a37-6ddfb44ce7fc.jpg",
+      "title_zh": "基思·理查兹就伊拉克战争致托尼·布莱尔的信在解密文件中公布",
+      "summary_zh": "新发布的文件还显示，前威尔士议员安·克卢伊德（Ann Clwyd）在帮助论证战争理由方面发挥了关键作用。"
     },
     {
       "id": "dfd4d13caef92edfd232",
@@ -748,7 +860,9 @@
       "topic": "娱乐",
       "region_confidence": "地区未确定",
       "region": "其他",
-      "image_original": "https://i.guim.co.uk/img/media/f2c3aa0a85c6e9b4335f2fa26d4ab4ff700edaca/78_0_1342_1074/master/1342.jpg?width=140&quality=85&auto=format&fit=max&s=2ca28278d5a8ba8e73475768b6857634"
+      "image_original": "https://i.guim.co.uk/img/media/f2c3aa0a85c6e9b4335f2fa26d4ab4ff700edaca/78_0_1342_1074/master/1342.jpg?width=140&quality=85&auto=format&fit=max&s=2ca28278d5a8ba8e73475768b6857634",
+      "title_zh": "赛斯·迈耶斯 (Seth Meyers) 谈海湖庄园 G20：“特朗普主义的腐败暴露无遗”",
+      "summary_zh": "当总统在爱泼斯坦文件法案上犹豫不决时，深夜主持人讨论了峰会上的特朗普品牌产品和金像。深夜主持人嘲笑唐纳德·特朗普在 G20 峰会上的表现，以及他拒绝通过与杰弗里·爱泼斯坦相关文件的两党透明度法。继续阅读..."
     },
     {
       "id": "d5852265eba6e413ecab",
@@ -764,7 +878,9 @@
       "topic": "娱乐",
       "region_confidence": "地区未确定",
       "region": "其他",
-      "image_original": "https://i.guim.co.uk/img/media/c5fe55c10e9da0c76467aa89bcec10ee4cb195a6/611_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6dbce1a1bd96bb2f42b809218ca72af3"
+      "image_original": "https://i.guim.co.uk/img/media/c5fe55c10e9da0c76467aa89bcec10ee4cb195a6/611_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6dbce1a1bd96bb2f42b809218ca72af3",
+      "title_zh": "2026 年美国最佳电影：第二名——《人工》",
+      "summary_zh": "卢卡·瓜达格尼诺 (Luca Guadagnino) 回归，在安德鲁·加菲尔德 (Andrew Garfield) 执导的 OpenAI 创始人萨姆·奥尔特曼 (Sam Altman) 的油滑演绎中，人工智能引发的末日感觉比以往任何时候都更近。 美国 2026 年最佳电影 更多关于 2026 年最佳文化的信息 对于人工智能的无情前进，正确的反应是什么：泪水还是笑声？你是否对每一个险恶的发展感到恐惧——从乐于助人的小人物"
     }
   ],
   "last_refresh": "2026-12-17T22:02:01.762268+00:00",
@@ -772,16 +888,9 @@
   "total_candidates": 4257,
   "deduplicated_candidates": 2600,
   "published_count": 50,
-  "translated_count": 0,
-  "translation_characters": 0,
-  "translation_errors": [
-    "Offline translation error: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1",
-    "Offline translation error: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1",
-    "Offline translation error: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1",
-    "Offline translation error: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1",
-    "Offline translation error: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1",
-    "Too many translation errors; remaining articles keep originals"
-  ],
+  "translated_count": 50,
+  "translation_characters": 14445,
+  "translation_errors": [],
   "source_count": 46,
   "region_counts": {
     "中国": 10,

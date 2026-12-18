@@ -64,6 +64,22 @@ IMAGE_HOSTS.update([
 ])
 
 
+ARTICLE_HOSTS.update({
+    "www.middleeasteye.net","hongkongfp.com","www.dw.com","www.cnbc.com",
+    "www.cna.com.tw","www.al-monitor.com","www.npr.org","buenosairesherald.com",
+    "mexiconewsdaily.com","www.dawn.com","www.chinanews.com.cn","www.inmediahk.net",
+    "www.rapporteur.com","www.ft.com","www.lemonde.fr","www.yna.co.kr"
+})
+IMAGE_HOSTS.update(ARTICLE_HOSTS)
+IMAGE_HOSTS.update({
+    "images.ft.com","ic-cdn.flipboard.com","static.dw.com","img.lemde.fr","meduza.io",
+    "www.middleeastmonitor.com","static.themoscowtimes.com","fotos.perfil.com",
+    "balkaninsight.com","ticotimes.net","chinadigitaltimes.net","global.unitednations.entermediadb.net",
+    "media.nepalitimes.com","images.wsj.net","media.npr.org","imgcdn.cna.com.tw",
+    "assets1.cbsnewsstatic.com","img4.yna.co.kr","img.yna.co.kr","image.cnbcfm.com",
+    "i2.chinanews.com.cn","i.dawn.com","i1.wp.com","i2.wp.com"
+})
+
 def article_thumbnail(article, directory, day):
     """Only request share metadata from known publishers, without redirects."""
     try:
