@@ -72,6 +72,18 @@ ARTICLE_HOSTS.update({
 })
 ARTICLE_HOSTS.update(['fortune.com', 'www.carbonbrief.org', 'hongkongfp.com', 'www.washingtonpost.com', 'www.plenglish.com', 'www.news.gov.hk', 'www.billboard.com', 'deadline.com', 'globalnews.ca'])
 IMAGE_HOSTS.update(['fortune.com', 'www.carbonbrief.org', 'hongkongfp.com', 'www.washingtonpost.com', 'www.plenglish.com', 'www.news.gov.hk', 'www.billboard.com', 'deadline.com', 'globalnews.ca', 's.rfi.fr', 'assets.maestronewsroom.com', 'imgs.mongabay.com', 'images.english.elpais.com', 'images.thediplomat.com', 'www.rapporteur.com'])
+ARTICLE_HOSTS.update({
+    'asiapacificreport.nz','egyptianstreets.com','english.khabarhub.com','insideclimatenews.org',
+    'japantoday.com','kffhealthnews.org','news.err.ee','news.sky.com','newsroompanama.com',
+    'notesfrompoland.com','reason.com','responsiblestatecraft.org','thebulrushes.com',
+    'themarkup.org','undark.org','www.canarymedia.com','www.caribbeanlife.com',
+    'www.chemistryworld.com','www.courthousenews.com','www.csmonitor.com','www.dabangasudan.org',
+    'www.foreignaffairs.com','www.hcn.org','www.ipsnews.net','www.lowyinstitute.org',
+    'www.nasaspaceflight.com','www.nationalobserver.com','www.occrp.org','www.poynter.org',
+    'www.sarawakreport.org','www.scientificamerican.com','www.sixthtone.com','www.smithsonianmag.com',
+    'www.spiegel.de','www.statnews.com','www.theeastafrican.co.ke','www.theelephant.info',
+    'www.thehindu.com','www.thejournal.ie','www.vox.com','www.wired.com',
+})
 IMAGE_HOSTS.update(ARTICLE_HOSTS)
 IMAGE_HOSTS.update({
     "images.ft.com","ic-cdn.flipboard.com","static.dw.com","img.lemde.fr","meduza.io",

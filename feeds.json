@@ -1062,6 +1062,288 @@
       "category": "亚洲",
       "url": "https://theconversation.com/id/articles.atom",
       "lens": "专业媒体"
+    },
+    {
+      "name": "Sky News · 商业",
+      "category": "商业经济",
+      "url": "https://feeds.skynews.com/feeds/rss/business.xml",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "明镜周刊 DER SPIEGEL",
+      "category": "欧洲",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "WIRED 连线",
+      "category": "科技AI",
+      "url": "https://www.wired.com/feed/rss",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "基督教科学箴言报",
+      "category": "全球",
+      "url": "https://www.csmonitor.com/rss/world",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "The Markup",
+      "category": "科技AI",
+      "url": "https://themarkup.org/feeds/rss.xml",
+      "lens": "调查报道"
+    },
+    {
+      "name": "STAT 医药",
+      "category": "科学环境",
+      "url": "https://www.statnews.com/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "KFF Health News",
+      "category": "美洲",
+      "url": "https://kffhealthnews.org/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Inside Climate News",
+      "category": "科学环境",
+      "url": "https://insideclimatenews.org/feed/",
+      "lens": "调查报道"
+    },
+    {
+      "name": "Undark",
+      "category": "科学环境",
+      "url": "https://undark.org/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Notes from Poland",
+      "category": "欧洲",
+      "url": "https://notesfrompoland.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "爱沙尼亚公共广播 ERR",
+      "category": "欧洲",
+      "url": "https://news.err.ee/rss",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "爱尔兰 The Journal",
+      "category": "欧洲",
+      "url": "https://www.thejournal.ie/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The Conversation · 英国",
+      "category": "欧洲",
+      "url": "https://theconversation.com/uk/articles.atom",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "印度教徒报 · 国际",
+      "category": "全球",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "尼泊尔 Khabarhub",
+      "category": "亚洲",
+      "url": "https://english.khabarhub.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "洛伊研究所 The Interpreter",
+      "category": "大洋洲",
+      "url": "https://www.lowyinstitute.org/the-interpreter/rss.xml",
+      "lens": "政策评论"
+    },
+    {
+      "name": "Asia Pacific Report",
+      "category": "大洋洲",
+      "url": "https://asiapacificreport.nz/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "砂拉越报告 Sarawak Report",
+      "category": "亚洲",
+      "url": "https://www.sarawakreport.org/feed/",
+      "lens": "调查报道"
+    },
+    {
+      "name": "Sixth Tone 第六声",
+      "category": "中国",
+      "url": "https://www.sixthtone.com/rss",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "China Digital Times 英文",
+      "category": "中国",
+      "url": "https://chinadigitaltimes.net/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "The EastAfrican",
+      "category": "中东非洲",
+      "url": "https://www.theeastafrican.co.ke/tea/rss.xml",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "肯尼亚 The Elephant",
+      "category": "中东非洲",
+      "url": "https://www.theelephant.info/feed/",
+      "lens": "政策评论"
+    },
+    {
+      "name": "Egyptian Streets",
+      "category": "中东非洲",
+      "url": "https://www.egyptianstreets.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "RNZ 毛利事务",
+      "category": "大洋洲",
+      "url": "https://www.rnz.co.nz/rss/te-manu-korihi.xml",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "NASASpaceflight",
+      "category": "科学环境",
+      "url": "https://www.nasaspaceflight.com/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Chemistry World",
+      "category": "科学环境",
+      "url": "https://www.chemistryworld.com/413.rss",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Reason",
+      "category": "美洲",
+      "url": "https://reason.com/feed/",
+      "lens": "政策评论"
+    },
+    {
+      "name": "Responsible Statecraft",
+      "category": "全球",
+      "url": "https://responsiblestatecraft.org/feeds/feed.rss",
+      "lens": "政策评论"
+    },
+    {
+      "name": "Foreign Affairs 外交事务",
+      "category": "全球",
+      "url": "https://www.foreignaffairs.com/rss.xml",
+      "lens": "政策评论"
+    },
+    {
+      "name": "Caribbean Life",
+      "category": "美洲",
+      "url": "https://www.caribbeanlife.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Newsroom Panama",
+      "category": "美洲",
+      "url": "https://newsroompanama.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Courthouse News 法律",
+      "category": "美洲",
+      "url": "https://www.courthousenews.com/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "THE CITY 纽约",
+      "category": "美洲",
+      "url": "https://www.thecity.nyc/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "IPS 国际新闻社",
+      "category": "全球",
+      "url": "https://www.ipsnews.net/feed/",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "OCCRP 跨国调查",
+      "category": "全球",
+      "url": "https://www.occrp.org/en/feed",
+      "lens": "调查报道"
+    },
+    {
+      "name": "苏丹 Radio Dabanga",
+      "category": "中东非洲",
+      "url": "https://www.dabangasudan.org/en/feed",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "南非 The Bulrushes",
+      "category": "中东非洲",
+      "url": "https://www.thebulrushes.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Japan Today",
+      "category": "亚洲",
+      "url": "https://japantoday.com/feed",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Euronews 商业",
+      "category": "商业经济",
+      "url": "https://www.euronews.com/rss?level=theme&name=business",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "NPR 综合",
+      "category": "全球",
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "Vox",
+      "category": "美洲",
+      "url": "https://www.vox.com/rss/index.xml",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "加拿大 National Observer",
+      "category": "美洲",
+      "url": "https://www.nationalobserver.com/front/rss",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Canary Media 能源",
+      "category": "科学环境",
+      "url": "https://www.canarymedia.com/rss",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "High Country News",
+      "category": "美洲",
+      "url": "https://www.hcn.org/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "Poynter 新闻业",
+      "category": "全球",
+      "url": "https://www.poynter.org/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Smithsonian Magazine",
+      "category": "科学环境",
+      "url": "https://www.smithsonianmag.com/rss/latest_articles/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "Scientific American 科学美国人",
+      "category": "科学环境",
+      "url": "https://www.scientificamerican.com/platform/syndication/rss/",
+      "lens": "专业媒体"
     }
   ]
 }

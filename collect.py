@@ -229,6 +229,10 @@ def news_region(item):
     return region_for(item)[0]
 
 
+SOURCE_LENS = {f['name']: f.get('lens') for f in json.loads(
+    (ROOT / 'feeds.json').read_text(encoding='utf8'))['feeds']}
+DIVERSITY_TARGETS = {'地方与区域': 6, '调查报道': 3, '专业媒体': 4}
+
 def balanced_pick(items, limit):
     """先按地区软目标择优，再以全局最高分填满剩余位置。"""
     pools = {region: [] for region in REGION_TARGETS}
@@ -250,6 +254,7 @@ def balanced_pick(items, limit):
         return domain or item["source"]
 
     counts = Counter(map(publisher, chosen))
+    lenses = Counter(SOURCE_LENS.get(x['source']) for x in chosen)
     used = {id(item) for item in chosen}
 
     def fill(pool, slots):
@@ -258,10 +263,14 @@ def balanced_pick(items, limit):
         for _ in range(min(slots, limit - len(chosen), len(remaining))):
             def priority(x):
                 repeats = counts[publisher(x)]
-                return (x["score"] - min(1.5, 0.65 * repeats), -repeats, x["published"])
+                lens = SOURCE_LENS.get(x['source'])
+                # Only break close contests; never change the displayed score.
+                bonus = 0.45 if not repeats and lenses[lens] < DIVERSITY_TARGETS.get(lens, 0) else 0
+                return (x["score"] + bonus - min(2, 0.85 * repeats), -repeats, x["published"])
             story = max(remaining, key=priority)
             remaining.remove(story)
             counts[publisher(story)] += 1
+            lenses[SOURCE_LENS.get(story['source'])] += 1
             chosen.append(story)
             used.add(id(story))
 

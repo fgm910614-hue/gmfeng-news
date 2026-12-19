@@ -2,6 +2,9 @@
 name: Update news
 
 on:
+  push:
+    branches: [main]
+    paths: ['feeds.json']
   workflow_dispatch:
   schedule:
     # 每三小时更新，避开整点；GitHub 调度可能延迟。
