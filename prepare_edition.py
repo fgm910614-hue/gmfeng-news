@@ -95,7 +95,7 @@ IMAGE_HOSTS.update({
 })
 
 def article_thumbnail(article, directory, day):
-    """Only request share metadata from known publishers, without redirects."""
+    """Try share metadata, then article photos and video posters from known publishers, without redirects."""
     try:
         page = urlsplit(article)
         if page.scheme != "https" or page.netloc not in ARTICLE_HOSTS:
@@ -104,8 +104,20 @@ def article_thumbnail(article, directory, day):
         with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
             parser = SharePhoto()
             parser.feed(response.read(800_000).decode("utf-8", errors="replace"))
-        if parser.url:
-            return cache_photo(urljoin(article, parser.url), directory, day, thumbnail=True)
+        seen = set()
+        for src in [parser.url, *parser.photos, *parser.posters]:
+            if not src:
+                continue
+            try:
+                url = urljoin(article, re.sub("^http:", "https:", src.strip(), flags=re.I))
+                if url in seen or urlsplit(url).hostname not in IMAGE_HOSTS:
+                    continue
+            except ValueError:
+                continue
+            seen.add(url)
+            photo = cache_photo(url, directory, day, thumbnail=True)
+            if photo or len(seen) >= 4:
+                return photo
     except Exception as exc:
         print("Share image unavailable:", type(exc).__name__)
     return None
@@ -134,9 +146,36 @@ class SharePhoto(HTMLParser):
         super().__init__()
         self.url = ""
 
+        self.photos = []
+        self.posters = []
+        self.stack = []
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                del self.stack[i:]
+                break
+
     def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        label = " ".join(values.get(k) or "" for k in ("class", "id", "itemprop")).lower()
+        body, blocked = self.stack[-1][1:] if self.stack else (False, False)
+        body = body or tag == "article" or bool(set(label.split()) & {
+            "left_zw", "articlebody", "article-body", "entry-content",
+            "post-content", "article-content", "wp-post-image"})
+        blocked = blocked or tag in ("nav", "aside", "footer", "header") or re.search(
+            r"related|recommend|promo|avatar|share|advert|banner|logo|qrcode|(?:^|[-_ ])ads?(?:$|[-_ ])", label)
+        if tag not in "area base br col embed hr img input link meta param source track wbr".split():
+            self.stack.append((tag, body, blocked))
+        if body and not blocked:
+            if tag == "img":
+                for key in ("data-original", "data-src", "data-lazy-src", "src"):
+                    src = values.get(key)
+                    if src and not re.search(r"^data:|logo|avatar|qrcode|placeholder|banner|spacer", src, re.I):
+                        self.photos.append(src)
+            elif tag == "video" and values.get("poster"):
+                self.posters.append(values["poster"])
         if tag == "meta":
-            values = dict(attrs)
             if (values.get("property") == "og:image" or (not self.url and values.get("name") in ("twitter:image","twitter:image:src"))):
                 self.url = values.get("content") or ""
 
