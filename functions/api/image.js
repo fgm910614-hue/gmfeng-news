@@ -15,6 +15,7 @@ const allowed=new Set(['i.dawn.com','cdn.arstechnica.net','s.france24.com','iche
   'worldimg.kbs.co.kr',
   'variety.com'
 ]);
+for (const host of ['fortune.com', 'www.carbonbrief.org', 'hongkongfp.com', 'www.washingtonpost.com', 'www.plenglish.com', 'www.news.gov.hk', 'www.billboard.com', 'deadline.com', 'globalnews.ca', 's.rfi.fr', 'assets.maestronewsroom.com', 'imgs.mongabay.com', 'images.english.elpais.com', 'images.thediplomat.com', 'www.rapporteur.com']) allowed.add(host);
 export async function onRequestGet(context){
   let source;
   try{source=new URL(new URL(context.request.url).searchParams.get('url')||'');}catch{return new Response(null,{status:400});}

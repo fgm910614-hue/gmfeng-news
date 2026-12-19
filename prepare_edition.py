@@ -70,6 +70,8 @@ ARTICLE_HOSTS.update({
     "mexiconewsdaily.com","www.dawn.com","www.chinanews.com.cn","www.inmediahk.net",
     "www.rapporteur.com","www.ft.com","www.lemonde.fr","www.yna.co.kr"
 })
+ARTICLE_HOSTS.update(['fortune.com', 'www.carbonbrief.org', 'hongkongfp.com', 'www.washingtonpost.com', 'www.plenglish.com', 'www.news.gov.hk', 'www.billboard.com', 'deadline.com', 'globalnews.ca'])
+IMAGE_HOSTS.update(['fortune.com', 'www.carbonbrief.org', 'hongkongfp.com', 'www.washingtonpost.com', 'www.plenglish.com', 'www.news.gov.hk', 'www.billboard.com', 'deadline.com', 'globalnews.ca', 's.rfi.fr', 'assets.maestronewsroom.com', 'imgs.mongabay.com', 'images.english.elpais.com', 'images.thediplomat.com', 'www.rapporteur.com'])
 IMAGE_HOSTS.update(ARTICLE_HOSTS)
 IMAGE_HOSTS.update({
     "images.ft.com","ic-cdn.flipboard.com","static.dw.com","img.lemde.fr","meduza.io",
@@ -155,6 +157,7 @@ def cache_photo(url, directory, day, thumbnail=False):
         if (parsed.scheme != "https" or parsed.hostname not in IMAGE_HOSTS
                 or parsed.username or parsed.password or parsed.port):
             return None
+        url = urllib.parse.quote(url, safe=":/?&=%+#@,;!$()*~")
         request = urllib.request.Request(url, headers={"User-Agent": "GMFENG News/1.0"})
         with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
             data = response.read(5_000_001)
@@ -188,7 +191,7 @@ def prepare_edition(items, site, day):
                 value = re.sub(r"Jensen\\s+Huang|黃仁勳|詹森\\s*黄先生", "黄仁勋", item[key], flags=re.I)
                 item[key] = re.sub(r"NVIDIA|恩维迪亚|輝達|英偉達", "英伟达", value, flags=re.I)
         url = item.get("image")
-        if url and re.search(r"^https?://counter\.|/(?:count|pixel|tracking)\.gif(?:[?#]|$)", url, re.I):
+        if url and re.search(r"/cb-plus-banner|^https?://counter\.|/(?:count|pixel|tracking)\.gif(?:[?#]|$)", url, re.I):
             item["image"] = url = ""
         if url and url.startswith("https://i.guim.co.uk/") and len(guardian_articles) < 8:
             guardian_articles[url] = item["url"]
