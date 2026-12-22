@@ -14,24 +14,28 @@ CJK = re.compile(r'[\u3400-\u9fff]')
 
 def _load_translator():
     import argostranslate.package as package
-    import argostranslate.translate as translate
+    import ctranslate2
 
-    installed = translate.get_installed_languages()
-    english = next((lang for lang in installed if lang.code == 'en'), None)
-    chinese = next((lang for lang in installed if lang.code == 'zh'), None)
-    if not (english and chinese):
+    def find(packages):
+        return next((p for p in packages if p.from_code=='en' and p.to_code=='zh'),None)
+
+    model=find(package.get_installed_packages())
+    if not model:
         package.update_package_index()
-        available = package.get_available_packages()
-        model = next((p for p in available if p.from_code == 'en' and p.to_code == 'zh'), None)
-        if model is None:
-            raise RuntimeError('English-to-Chinese model not found')
-        package.install_from_path(model.download())
-        installed = translate.get_installed_languages()
-        english = next((lang for lang in installed if lang.code == 'en'), None)
-        chinese = next((lang for lang in installed if lang.code == 'zh'), None)
-    if not (english and chinese):
-        raise RuntimeError('English-to-Chinese model unavailable after installation')
-    return english.get_translation(chinese)
+        package.install_from_path(find(package.get_available_packages()).download())
+        model=find(package.get_installed_packages())
+    if not model:
+        raise RuntimeError('English-to-Chinese model unavailable')
+    engine=ctranslate2.Translator(str(model.package_path / 'model'),device='cpu',compute_type='int8')
+    tokenizer=model.tokenizer
+
+    class BriefTranslator:
+        def translate(self,text):
+            # Short headlines and excerpts do not require a separate neural sentence splitter.
+            chunks=[tokenizer.encode(t) for t in re.split(r'(?<=[.!?])\s+(?=[A-Z])',text) if t.strip()]
+            results=engine.translate_batch(chunks,beam_size=3,max_decoding_length=512)
+            return ''.join(tokenizer.decode(r.hypotheses[0]) for r in results)
+    return BriefTranslator()
 
 
 def offline_items(items, previous=None):
@@ -88,7 +92,7 @@ def offline_items(items, previous=None):
             errors.append(f'Offline translation error: {type(exc).__name__}: {str(exc)[:120]}')
             if translator is None:
                 model_failed = True
-            if len(errors) >= 5:
+            if translator is None or len(errors) >= 15:
                 errors.append('Too many translation errors; remaining articles keep originals')
                 break
     return count, errors, used

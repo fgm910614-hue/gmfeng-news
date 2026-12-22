@@ -7,8 +7,8 @@ on:
     paths: ['feeds.json']
   workflow_dispatch:
   schedule:
-    # 每三小时更新，避开整点；GitHub 调度可能延迟。
-    - cron: "17 */3 * * *"
+    # 每小时更新，避开整点；GitHub 调度可能延迟。
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
@@ -43,9 +43,9 @@ jobs:
         timeout-minutes: 25
         env:
           PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
-          TRANSLATION_MAX_CHARS: "18000"
+          TRANSLATION_MAX_CHARS: "30000"
         run: |
-          python collect.py
+          python collect.py || (sleep 20 && python collect.py)
 
       - name: Commit updated news
         run: |

@@ -172,7 +172,7 @@ def fetch_feed(name,cat,url):
    iso=dt.astimezone(datetime.timezone.utc).isoformat()
   except: 
    try:iso=datetime.datetime.fromisoformat(published.replace('Z','+00:00')).isoformat()
-   except:iso=datetime.datetime.now(datetime.timezone.utc).isoformat()
+   except (TypeError,ValueError):continue
   if not title or not link.startswith('https://'):continue
   out.append(dict(id=hashlib.sha256(link.encode()).hexdigest()[:20],title=title,summary=summary,url=link,source=name,category=cat,published=iso,image='' if headlines_only else rss_image(e)))
  return out

@@ -233,6 +233,10 @@ SOURCE_LENS = {f['name']: f.get('lens') for f in json.loads(
     (ROOT / 'feeds.json').read_text(encoding='utf8'))['feeds']}
 DIVERSITY_TARGETS = {'地方与区域': 6, '调查报道': 3, '专业媒体': 4}
 
+def priority_score(item):
+    hours = max(0,(NOW-parse_date(item['published'])).total_seconds()/3600)
+    return item['score'] - max(0,hours-3)*0.12
+
 def balanced_pick(items, limit):
     """先按地区软目标择优，再以全局最高分填满剩余位置。"""
     pools = {region: [] for region in REGION_TARGETS}
@@ -266,7 +270,7 @@ def balanced_pick(items, limit):
                 lens = SOURCE_LENS.get(x['source'])
                 # Only break close contests; never change the displayed score.
                 bonus = 0.45 if not repeats and lenses[lens] < DIVERSITY_TARGETS.get(lens, 0) else 0
-                return (x["score"] + bonus - min(2, 0.85 * repeats), -repeats, x["published"])
+                return (priority_score(x) + bonus - min(2, 0.85 * repeats), -repeats, x["published"])
             story = max(remaining, key=priority)
             remaining.remove(story)
             counts[publisher(story)] += 1
@@ -280,7 +284,7 @@ def balanced_pick(items, limit):
         fill(pools[region], target - sum(x["region"] == region for x in chosen))
     fill(items, limit - len(chosen))
     # 页面仍按评分和时间展示，不按地区分块。
-    chosen.sort(key=lambda item: (item["score"], item["published"]), reverse=True)
+    chosen.sort(key=lambda item: (priority_score(item), item["published"]), reverse=True)
     return chosen
 
 
@@ -372,7 +376,7 @@ def main():
             NOW - published
         ).total_seconds() / 3600
 
-        if not -6 <= age_hours <= MAX_AGE_HOURS:
+        if not -0.08 <= age_hours <= MAX_AGE_HOURS:
             continue
 
         item["title"] = title
@@ -401,7 +405,7 @@ def main():
     )
 
     # 3. 高置信度跨媒体事件去重；保留分数最高的代表报道。
-    candidates.sort(key=lambda item: (item["score"], item["published"]), reverse=True)
+    candidates.sort(key=lambda item: (priority_score(item), item["published"]), reverse=True)
     selected, dedup_stats = deduplicate(candidates)
     print("After deduplication:", len(selected), flush=True)
     print("Deduplication reasons:", dedup_stats, flush=True)
@@ -427,6 +431,15 @@ def main():
         print("WARNING:", message, flush=True)
 
     final_items = [x for x in final_items if ready(x)]
+    if len(final_items) < 30:
+        # Keep fresh translated stories during a partial outage, without redating cached ones.
+        urls = {x['url'] for x in final_items}
+        if len(final_items) >= MIN_ITEMS:
+            for x in previous.get('items', []):
+                if len(final_items) >= 30: break
+                if x['url'] not in urls and ready(x) and 0 <= (NOW-parse_date(x['published'])).total_seconds() <= 86400:
+                    final_items.append(x)
+                    urls.add(x['url'])
     if len(final_items) < 30:
         raise RuntimeError("Too few Chinese articles; preserving previous edition")
     region_counts = {r:sum(x["region"]==r for x in final_items) for r in [*REGION_TARGETS,"其他"]}
