@@ -121,11 +121,25 @@ def duplicate_reason(a,b):
  return None
 
 def deduplicate(items):
+ # Only compare pairs that can satisfy at least one duplicate rule.
+ from collections import defaultdict
+ index=defaultdict(list)
  kept=[];stats=Counter()
  for item in items:
-  reason=next((r for old in kept if (r:=duplicate_reason(item,old))),None)
+  title=str(item.get('title') or '')
+  keys=[('url',normalize_url(item.get('url'))),
+        ('title',re.sub(r'[^\w]+','',unicodedata.normalize('NFKC',title).lower()))]
+  if major_obituary(title): keys.append(('special','obituary'))
+  candidates={n for key in keys for n in index[key]}
+  words=tokens(title)
+  overlap=Counter(n for word in words for n in index[('word',word)])
+  candidates.update(n for n,count in overlap.items() if count>=3)
+  reason=next((r for n in sorted(candidates) if (r:=duplicate_reason(item,kept[n]))),None)
   if reason:stats[reason]+=1
-  else:kept.append(item)
+  else:
+   for key in keys:index[key].append(len(kept))
+   for word in words:index[('word',word)].append(len(kept))
+   kept.append(item)
  return kept,dict(stats)
 
 # Exact substitutions only; avoid generative rewrites that might alter facts.
