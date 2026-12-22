@@ -68,6 +68,7 @@ def major_obituary(title):
  """Recognize direct death reports about prominent public or business figures."""
  return bool(
   re.search(r"\b(?:dies|died|dead|passes away|passed away)\b|去世|逝世|辞世", title, re.I)
+  and not re.search(r"\b(?:CBS|company|group|university|vice) president\b",title,re.I)
   and re.search(r"\b(?:Warren Buffett|Berkshire Hathaway|president|prime minister|pope|Nobel|legendary investor|chairman|founder)\b|巴菲特|总统|总理|教皇|诺贝尔|创始人|董事长", title, re.I)
   and not re.search(r"\b(?:rumou?r|hoax|false|if|anniversary|years? ago)\b|谣言|假消息|网传|若|周年|辟谣|去世后", title, re.I)
  )
