@@ -44,7 +44,7 @@
       "source": "科技新报",
       "category": "科技AI",
       "published": "2026-12-21T23:30:31+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-22-b4d082a0959b614e.webp",
       "score": 8.0,
       "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "安全",
@@ -79,14 +79,15 @@
       "source": "PNG Post-Courier",
       "category": "大洋洲",
       "published": "2026-12-22T03:48:51+00:00",
-      "image": "https://www.postcourier.com.pg/wp-content/uploads/2026/12/Normal-PC-Online-News-Template-2026-12-22T134418.171.png?w=800",
+      "image": "/images/daily/2026-12-22-3438f29e1dcc42be.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "大洋洲",
       "title_zh": "美国大使馆苏瓦宣布提供紧急援助,支持斐济政府抗旱.",
-      "summary_zh": "美国政府坚定地同斐济政府和人民站在一起,应对影响全国各社区的由厄尔尼诺引起的严重干旱。 在斐济宣布国家灾难状态之后,美国正在提供近500万美元的紧急援助 -- -- 通过国务院授予联合国世界粮食计划署和红十字会与红新月会国际联合会的奖项。"
+      "summary_zh": "美国政府坚定地同斐济政府和人民站在一起,应对影响全国各社区的由厄尔尼诺引起的严重干旱。 在斐济宣布国家灾难状态之后,美国正在提供近500万美元的紧急援助 -- -- 通过国务院授予联合国世界粮食计划署和红十字会与红新月会国际联合会的奖项。",
+      "image_original": "https://www.postcourier.com.pg/wp-content/uploads/2026/12/Normal-PC-Online-News-Template-2026-12-22T134418.171.png?w=800"
     },
     {
       "id": "1d37f72f3826ae042c77",
@@ -184,14 +185,15 @@
       "source": "Middle East Monitor",
       "category": "中东非洲",
       "published": "2026-12-21T19:29:33+00:00",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261221-43417014-43416990-ISRAELI_ATTACK_KILLS_3_INCLUDING_A_CHILD_IN_GAZA-1-1.jpg",
+      "image": "/images/daily/2026-12-22-7917c1a29e8ebbb8.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "在艾森科特政府执政的头10天里,以色列杀死了55名加沙人",
-      "summary_zh": "尽管加迪·艾森科特总理承诺执行美国总统唐纳德·特朗普的\"加沙和平计划\",但在总理加迪·艾森科特执政的前10天,以色列共在216起违反停火事件中杀害了55名巴勒斯坦人并打伤了181人. 据Anadolu工程处统计,以色列的侵犯行为包括91起枪击事件、81起轰炸、35起拆毁房屋、5起入侵和4起逮捕行动。 以色列平均实施约22个停火Vio"
+      "summary_zh": "尽管加迪·艾森科特总理承诺执行美国总统唐纳德·特朗普的\"加沙和平计划\",但在总理加迪·艾森科特执政的前10天,以色列共在216起违反停火事件中杀害了55名巴勒斯坦人并打伤了181人. 据Anadolu工程处统计,以色列的侵犯行为包括91起枪击事件、81起轰炸、35起拆毁房屋、5起入侵和4起逮捕行动。 以色列平均实施约22个停火Vio",
+      "image_original": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261221-43417014-43416990-ISRAELI_ATTACK_KILLS_3_INCLUDING_A_CHILD_IN_GAZA-1-1.jpg"
     },
     {
       "id": "bb9cb4148de1a2e738ad",
@@ -237,14 +239,15 @@
       "source": "Middle East Monitor",
       "category": "中东非洲",
       "published": "2026-12-21T18:12:29+00:00",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/02/AA-20260204-40459915-40459890-TURKISH_PRESIDENT_ERDOGAN_EGYPT_PRESIDENT_ELSISI_MEETING_IN_CAIRO.jpg",
+      "image": "/images/daily/2026-12-22-f59b62c4a6c6bc99.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "埃及总统敦促以色列遵守加沙停火计划,允许提供援助",
-      "summary_zh": "埃及总统阿卜杜勒·法塔赫·西西(Abdel Fattah al-Sisi)星期一在与以色列总理加迪·艾森科特(Gadi Eisenkot)通电话时呼吁全面实施美国总统特朗普的加沙停火计划, 在一份声明中,埃及主席说,西西强调必须维持停火,确保人道主义援助畅通无阻地运送,并推进早日恢复。"
+      "summary_zh": "埃及总统阿卜杜勒·法塔赫·西西(Abdel Fattah al-Sisi)星期一在与以色列总理加迪·艾森科特(Gadi Eisenkot)通电话时呼吁全面实施美国总统特朗普的加沙停火计划, 在一份声明中,埃及主席说,西西强调必须维持停火,确保人道主义援助畅通无阻地运送,并推进早日恢复。",
+      "image_original": "https://www.middleeastmonitor.com/wp-content/uploads/2026/02/AA-20260204-40459915-40459890-TURKISH_PRESIDENT_ERDOGAN_EGYPT_PRESIDENT_ELSISI_MEETING_IN_CAIRO.jpg"
     },
     {
       "id": "27ce6fc249e87f39b3f8",
@@ -254,14 +257,15 @@
       "source": "印度教徒报 · 国际",
       "category": "全球",
       "published": "2026-12-21T09:43:40+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/n0xk71/article71840596.ece/alternates/LANDSCAPE_1200/Former_Thailand_PM_28788.jpg",
+      "image": "/images/daily/2026-12-22-daac7bf71cd2ac23.webp",
       "score": 8.5,
       "reason": "公共政策或产业影响；重要公共或商业人物逝世报道；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "亚洲",
       "title_zh": "泰国前总理兼陆军参谋长差瓦立·永猜育 (Chavalit Yongchaiyudh) 去世，享年 94 岁",
-      "summary_zh": "Chavalit Yongchaiyudh，出生于1932年5月15日，周一凌晨去世，享年94岁（2026年12月21日）"
+      "summary_zh": "Chavalit Yongchaiyudh，出生于1932年5月15日，周一凌晨去世，享年94岁（2026年12月21日）",
+      "image_original": "https://th-i.thgim.com/public/incoming/n0xk71/article71840596.ece/alternates/LANDSCAPE_1200/Former_Thailand_PM_28788.jpg"
     },
     {
       "id": "216c38062c5aa6c22395",
@@ -271,7 +275,7 @@
       "source": "CBS News World",
       "category": "全球",
       "published": "2026-12-22T00:41:01+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-22-df1e0b12f73aebf8.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "安全",
@@ -323,14 +327,15 @@
       "source": "马来西亚 Free Malaysia Today",
       "category": "亚洲",
       "published": "2026-12-22T02:14:33+00:00",
-      "image": "https://media.freemalaysiatoday.com/v3/2026/12/30c60bb4-091c-4984-af79-8a47b7558fa4-Korea-market-EPA.jpg",
+      "image": "/images/daily/2026-12-22-d1cd582b7898dd98.webp",
       "score": 6.4,
       "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "科技",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
       "title_zh": "亚裔股权飘来飘去 就像美国芯片所抑制的酸味 AI的情绪",
-      "summary_zh": "美国众议院批准了针对中国获取敏感美国技术的广泛出口管制立法,之后AI贸易情绪再次变得紧张."
+      "summary_zh": "美国众议院批准了针对中国获取敏感美国技术的广泛出口管制立法,之后AI贸易情绪再次变得紧张.",
+      "image_original": "https://media.freemalaysiatoday.com/v3/2026/12/30c60bb4-091c-4984-af79-8a47b7558fa4-Korea-market-EPA.jpg"
     },
     {
       "id": "9d21de8fc6dfad2cfc4b",
@@ -464,14 +469,15 @@
       "source": "Amwaj.media",
       "category": "中东非洲",
       "published": "2026-12-22T03:47:24+00:00",
-      "image": "https://www.datocms-assets.com/36798/1797826720-gettyimages-2248309189.jpg",
+      "image": "/images/daily/2026-12-22-4f1eaac9667c60c9.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "阿联酋前指挥官在伊朗画了一幅油画 在阴影战争升级的迹象中",
-      "summary_zh": "一名前阿联酋空军总长指控伊朗在以美战争期间袭击了伊朗深处的目标, 这一说法被伊朗政治家和评论家尖锐地批评. 这是在伊朗境内恢复秘密行动的迹象中发生的。 在首都以西的一起爆炸中,有两人在接近伊斯兰革命卫队Co的媒体事件中丧生。"
+      "summary_zh": "一名前阿联酋空军总长指控伊朗在以美战争期间袭击了伊朗深处的目标, 这一说法被伊朗政治家和评论家尖锐地批评. 这是在伊朗境内恢复秘密行动的迹象中发生的。 在首都以西的一起爆炸中,有两人在接近伊斯兰革命卫队Co的媒体事件中丧生。",
+      "image_original": "https://www.datocms-assets.com/36798/1797826720-gettyimages-2248309189.jpg"
     },
     {
       "id": "2a562fd542b2a33e35fe",
@@ -481,7 +487,7 @@
       "source": "Onlinekhabar English",
       "category": "亚洲",
       "published": "2026-12-22T03:45:00+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-22-43dc67d4fd5b1cbd.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
@@ -534,7 +540,7 @@
       "source": "科技新报",
       "category": "科技AI",
       "published": "2026-12-22T03:30:12+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-22-e486d8826821d2f9.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
@@ -708,7 +714,7 @@
       "source": "The Hollywood Reporter",
       "category": "娱乐",
       "published": "2026-12-22T00:38:10+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-22-46ba4f6f979d5037.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "娱乐",
@@ -725,14 +731,15 @@
       "source": "爱尔兰 The Journal",
       "category": "欧洲",
       "published": "2026-12-21T18:47:07+00:00",
-      "image": "https://c2.thejournal.ie/media/2026/12/empty-modern-hospital-corridor-clinic-hallway-interior-background-8530cfb0-96ef-4f65-8e5c-6cb1764caf85-630x420.jpg",
+      "image": "/images/daily/2026-12-22-c4fefe9e0aab1b73.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "欧洲",
       "title_zh": "在等候区近10小时后,心脏病发作的妇女死于医院",
-      "summary_zh": "医院承认,当该名妇女在急诊部就诊时,医院人员不足。"
+      "summary_zh": "医院承认,当该名妇女在急诊部就诊时,医院人员不足。",
+      "image_original": "https://c2.thejournal.ie/media/2026/12/empty-modern-hospital-corridor-clinic-hallway-interior-background-8530cfb0-96ef-4f65-8e5c-6cb1764caf85-630x420.jpg"
     },
     {
       "id": "9e145c0bfa734704a2aa",
@@ -742,14 +749,15 @@
       "source": "Vox",
       "category": "美洲",
       "published": "2026-12-21T11:00:00+00:00",
-      "image": "https://platform.vox.com/wp-content/uploads/sites/2/2026/12/gettyimages-2277726852.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image": "/images/daily/2026-12-22-acf205150e21869c.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "美洲",
       "title_zh": "共和党的选区划分比选举结果显示的更为成功",
-      "summary_zh": "自 11 月蓝色海啸以来，传统观点认为去年的国会选区重新划分失败了。在佛罗里达州、北卡罗来纳州和德克萨斯州等七个州，共和党人重新制定了选区界限，以稀释民主党选民的比例，并通过增加更多亲共和党选民来提高民主党选民的竞争力。但这些十年中期党派不公正划分的目标，[…]"
+      "summary_zh": "自 11 月蓝色海啸以来，传统观点认为去年的国会选区重新划分失败了。在佛罗里达州、北卡罗来纳州和德克萨斯州等七个州，共和党人重新制定了选区界限，以稀释民主党选民的比例，并通过增加更多亲共和党选民来提高民主党选民的竞争力。但这些十年中期党派不公正划分的目标，[…]",
+      "image_original": "https://platform.vox.com/wp-content/uploads/sites/2/2026/12/gettyimages-2277726852.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "e84a194319fc722a550d",
@@ -827,14 +835,15 @@
       "source": "WIRED 连线",
       "category": "科技AI",
       "published": "2026-12-21T21:52:38+00:00",
-      "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+      "image": "/images/daily/2026-12-22-db7a9c684c55d9ce.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
       "title_zh": "国会刚刚发动了反中国的AI芯片战争",
-      "summary_zh": "英伟达 CEOJensen Huang的事务激起国会通过旨在减缓中国先进AI发展的全面措施。"
+      "summary_zh": "英伟达 CEOJensen Huang的事务激起国会通过旨在减缓中国先进AI发展的全面措施。",
+      "image_original": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg"
     },
     {
       "id": "5830e31fdfa79ffdeab9",
@@ -844,14 +853,15 @@
       "source": "印度 The News Minute",
       "category": "亚洲",
       "published": "2026-12-22T03:18:41+00:00",
-      "image": "https://cf-images.assettype.com/thenewsminute/2026-12-22/znratrtj/WhatsApp-Image-2026-12-22-at-8.37.27-AM.jpeg",
+      "image": "/images/daily/2026-12-22-3408790c9e50cb58.webp",
       "score": 5.5,
       "reason": "公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
       "title_zh": "TN:有人在向Villupuram的警察报告毒品销售后被所谓的Ganja团伙杀害。",
-      "summary_zh": "一名29岁的男子据称于12月21日星期一在泰米尔纳德邦的Villupuram地区被一个参与Ganja销售的团伙致命地殴打,当时他向警方通报了非法贸易,导致数人被捕。死者的身份是来自Ayinampalayan的M Kaviarasan,在Villupuram的Pillaiyar Temple公交车站附近一个未使用的市政商业建筑群被发现被谋杀。在收到有关该事件的信息后,"
+      "summary_zh": "一名29岁的男子据称于12月21日星期一在泰米尔纳德邦的Villupuram地区被一个参与Ganja销售的团伙致命地殴打,当时他向警方通报了非法贸易,导致数人被捕。死者的身份是来自Ayinampalayan的M Kaviarasan,在Villupuram的Pillaiyar Temple公交车站附近一个未使用的市政商业建筑群被发现被谋杀。在收到有关该事件的信息后,",
+      "image_original": "https://cf-images.assettype.com/thenewsminute/2026-12-22/znratrtj/WhatsApp-Image-2026-12-22-at-8.37.27-AM.jpeg"
     },
     {
       "id": "a15e15818c90fb3479be",

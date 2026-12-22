@@ -84,7 +84,16 @@ ARTICLE_HOSTS.update({
     'www.spiegel.de','www.statnews.com','www.theeastafrican.co.ke','www.theelephant.info',
     'www.thehindu.com','www.thejournal.ie','www.vox.com','www.wired.com',
 })
+ARTICLE_HOSTS.update({'amwaj.media','finance.technews.tw','technews.tw','english.onlinekhabar.com','www.hollywoodreporter.com'})
 IMAGE_HOSTS.update(ARTICLE_HOSTS)
+IMAGE_HOSTS.update({
+    'www.datocms-assets.com','media.wired.com','assets2.cbsnewsstatic.com',
+    'assets4.cbsnewsstatic.com','assets5.cbsnewsstatic.com','assets6.cbsnewsstatic.com',
+    'assets7.cbsnewsstatic.com','assets8.cbsnewsstatic.com','assets9.cbsnewsstatic.com',
+    'www.postcourier.com.pg','th-i.thgim.com','media.freemalaysiatoday.com',
+    'c2.thejournal.ie','platform.vox.com','cf-images.assettype.com','img.technews.tw',
+    'www.hollywoodreporter.com','images.onlinekhabar.com',
+})
 IMAGE_HOSTS.update({
     "images.ft.com","ic-cdn.flipboard.com","static.dw.com","img.lemde.fr","meduza.io",
     "www.middleeastmonitor.com","static.themoscowtimes.com","fotos.perfil.com",
@@ -103,7 +112,10 @@ def article_thumbnail(article, directory, day):
         request = urllib.request.Request(article, headers={"User-Agent": "GMFENG News/1.0"})
         with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
             parser = SharePhoto()
-            parser.feed(response.read(800_000).decode("utf-8", errors="replace"))
+            html = response.read(1_500_000).decode("utf-8", errors="replace")
+            parser.feed(html)
+            if page.netloc == 'www.cbsnews.com':
+                parser.posters.extend(re.findall(r'https://assets[0-9]+[.]cbsnewsstatic[.]com/[^"<> ]+?[.]jpg',html))
         seen = set()
         for src in [parser.url, *parser.photos, *parser.posters]:
             if not src:
@@ -115,7 +127,7 @@ def article_thumbnail(article, directory, day):
             except ValueError:
                 continue
             seen.add(url)
-            photo = cache_photo(url, directory, day, thumbnail=True)
+            photo = cache_photo(url, directory, day, thumbnail=False)
             if photo or len(seen) >= 4:
                 return photo
     except Exception as exc:
@@ -210,11 +222,14 @@ def cache_photo(url, directory, day, thumbnail=False):
             return None
         url = urllib.parse.quote(url, safe=":/?&=%+#@,;!$()*~")
         request = urllib.request.Request(url, headers={"User-Agent": "GMFENG News/1.0"})
-        with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
-            data = response.read(5_000_001)
-        if len(data) > 5_000_000:
+        limit = 20_000_000 if parsed.hostname == 'www.datocms-assets.com' else 5_000_000
+        with urllib.request.build_opener(NoRedirect()).open(request, timeout=18) as response:
+            data = response.read(limit+1)
+        if len(data) > limit:
             return None
         with Image.open(io.BytesIO(data)) as original:
+            if original.format == 'JPEG':
+                original.draft('RGB', (1600, 900))
             if min(original.size) < 120 or original.width * original.height > 24_000_000:
                 return None
             picture = ImageOps.exif_transpose(original).convert("RGB")
@@ -257,7 +272,7 @@ def prepare_edition(items, site, day):
                 photo = cache_photo(large, directory, day)
                 if photo:
                     return photo
-        return cache_photo(url, directory, day, thumbnail=url not in urls[:8])
+        return cache_photo(url, directory, day, thumbnail=False)
 
     with ThreadPoolExecutor(max_workers=4) as pool:
         cached = dict(zip(urls, pool.map(cache_candidate, urls)))

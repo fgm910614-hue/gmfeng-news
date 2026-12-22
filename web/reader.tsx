@@ -33,8 +33,8 @@ function Photo({event,hero=false,onFailure}:{event:Event;hero?:boolean;onFailure
         if(naturalWidth<960 || naturalHeight<480){reject();return}
         setVerified(event.image);
       }} onError={reject}/> :
-      <div className="news-art" role="img" aria-label={event.topic+'分类图标'} style={{backgroundColor:['#26483f','#89432e','#26404e','#60493f','#486047','#6a5058','#4b405e'][TOPICS.indexOf(event.topic)]||'#26483f'}}><Icon strokeWidth={1.2}/></div>}
-    {hero && (!show || verified===event.image) && <div className="image-label"><span>{show?'原报道配图':'分类图标'}</span><span>{(event.imageSource||event.sources[0].name).replace(' English','')}</span></div>}
+      hero?null:<div className="news-art" role="img" aria-label={event.topic+'分类图标'} style={{backgroundColor:['#26483f','#89432e','#26404e','#60493f','#486047','#6a5058','#4b405e'][TOPICS.indexOf(event.topic)]||'#26483f'}}><Icon strokeWidth={1.2}/></div>}
+    {hero && show && verified===event.image && <div className="image-label"><span>原报道配图</span><span>{(event.imageSource||event.sources[0].name).replace(' English','')}</span></div>}
   </div>
 }
 export default function Home(){return <MarkProvider><Reader/></MarkProvider>}
@@ -61,7 +61,8 @@ const [failedImages,setFailedImages]=useState<string[]>([]);
 const filtered=filter.region!=='全球'||filter.topic!=='全部主题'||filter.score!=='0'||!!filter.q||filter.unread;const showFront=filter.tab==='today'&&!filtered;const now=Date.now();
 const ranked=[...events].sort((a,b)=>priority(b,now)-priority(a,now)||Date.parse(b.published)-Date.parse(a.published));
 const todays=ranked.filter(n=>beijingDay(Date.parse(n.published))===beijingDay(now));
-const featured=todays[0]||ranked[0];
+const candidates=todays.length?todays:ranked;
+const featured=candidates.find(n=>n.image&&!failedImages.includes(n.image));
 const storyKey=(n:Event)=>/欧洲央行|欧洲中央银行/.test(n.title)&&/加息|上调.*利率/.test(n.title)?'ecb-rate':n.title;
 const picks=ranked.filter(n=>n.id!==featured?.id&&(!featured||storyKey(n)!==storyKey(featured))).filter((n,i,a)=>a.findIndex(v=>storyKey(v)===storyKey(n))===i).slice(0,3);const readCount=events.filter(n=>read.includes(n.id)).length;const old=meta.lastRefresh&&(Date.now()-Date.parse(meta.lastRefresh)>6*3600_000);const coverageAsia=(counts['中国']||0)+(counts['亚洲']||0)-events.filter(n=>n.regions.includes('中国')&&n.regions.includes('亚洲')).length;
 function trap(e:React.KeyboardEvent){if(e.key!=='Tab'||!modalRef.current)return;const focusable=[...modalRef.current.querySelectorAll<HTMLElement>('button,a[href],input,select,[tabindex="0"]')];const first=focusable[0],last=focusable.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}}
