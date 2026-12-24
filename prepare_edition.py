@@ -85,6 +85,8 @@ ARTICLE_HOSTS.update({
     'www.thehindu.com','www.thejournal.ie','www.vox.com','www.wired.com',
 })
 ARTICLE_HOSTS.update({'amwaj.media','finance.technews.tw','technews.tw','english.onlinekhabar.com','www.hollywoodreporter.com'})
+ARTICLE_HOSTS.update({'en.mercopress.com','www.fbcnews.com.fj','dialogue.earth','www.channelstv.com','www.pbs.org','www.cbc.ca','asiatimes.com','www.premiumtimesng.com'})
+IMAGE_HOSTS.update({'s.err.ee','i.cbc.ca','d3i6fh83elv35t.cloudfront.net','d2eehagpk5cl65.cloudfront.net'})
 IMAGE_HOSTS.update(ARTICLE_HOSTS)
 IMAGE_HOSTS.update({
     'www.datocms-assets.com','media.wired.com','assets2.cbsnewsstatic.com',

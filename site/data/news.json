@@ -131,7 +131,7 @@
       "source": "FBC News Fiji",
       "category": "大洋洲",
       "published": "2026-12-24T01:19:02+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-24-50df9b640d54690f.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "安全",
@@ -166,14 +166,15 @@
       "source": "PBS NewsHour",
       "category": "全球",
       "published": "2026-12-23T23:50:00+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ukraine-1024x683.jpg",
+      "image": "/images/daily/2026-12-24-4a8b60dc6ad91841.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
       "title_zh": "俄罗斯在圣诞节停火前轰炸乌克兰",
-      "summary_zh": "俄罗斯和乌克兰似乎已经开始短暂的圣诞节停火。但在此之前，莫斯科在数小时前发动了一系列致命袭击，其中包括在首都。无人机和弹道导弹从夜间到周三席卷整个城市。其他几个城市也成为目标。地方当局称，乌克兰各地至少有 17 人死亡。英国独立电视台新闻的乔纳森·鲁格曼报道。"
+      "summary_zh": "俄罗斯和乌克兰似乎已经开始短暂的圣诞节停火。但在此之前，莫斯科在数小时前发动了一系列致命袭击，其中包括在首都。无人机和弹道导弹从夜间到周三席卷整个城市。其他几个城市也成为目标。地方当局称，乌克兰各地至少有 17 人死亡。英国独立电视台新闻的乔纳森·鲁格曼报道。",
+      "image_original": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ukraine-1024x683.jpg"
     },
     {
       "id": "67689c49530a18cd379b",
@@ -393,7 +394,7 @@
       "source": "爱沙尼亚公共广播 ERR",
       "category": "欧洲",
       "published": "2026-12-23T12:03:00+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-24-7d1dfbad8c1d2350.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
@@ -462,14 +463,15 @@
       "source": "Middle East Monitor",
       "category": "中东非洲",
       "published": "2026-12-23T09:37:21+00:00",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/05/AA-20260513-41374354-41374350-MILITARY_MOBILITY_OF_ISRAEL_ALONG_LEBANON_BORDER.jpg",
+      "image": "/images/daily/2026-12-24-749581e9753f0545.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "以色列央行警告称，到 2035 年，军费支出可能导致公共债务占 GDP 的 93%",
-      "summary_zh": "以色列央行周二警告称，如果政府不采取额外措施，将明年的军费开支维持在总理加迪·艾森科特和国防部长阿维格多·利伯曼商定的水平可能会使公共债务到 2035 年达到国内生产总值 (GDP) 的 93%。以色列央行行长阿米尔·亚龙提出年度军事预算约为1250亿谢克尔，比Ei同意的最低水平低600亿谢克尔"
+      "summary_zh": "以色列央行周二警告称，如果政府不采取额外措施，将明年的军费开支维持在总理加迪·艾森科特和国防部长阿维格多·利伯曼商定的水平可能会使公共债务到 2035 年达到国内生产总值 (GDP) 的 93%。以色列央行行长阿米尔·亚龙提出年度军事预算约为1250亿谢克尔，比Ei同意的最低水平低600亿谢克尔",
+      "image_original": "https://www.middleeastmonitor.com/wp-content/uploads/2026/05/AA-20260513-41374354-41374350-MILITARY_MOBILITY_OF_ISRAEL_ALONG_LEBANON_BORDER.jpg"
     },
     {
       "id": "16476a014fac712f4c19",
@@ -479,14 +481,15 @@
       "source": "Dialogue Earth",
       "category": "科学环境",
       "published": "2026-12-23T18:31:41+00:00",
-      "image": "https://dialogue.earth/content/uploads/2026/12/20261104_e-cars-and-e-scooters-at-a-VinFast-charging-station_Minh-Tran.jpg",
+      "image": "/images/daily/2026-12-24-e2944bd991086701.webp",
       "score": 6.4,
       "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "亚洲",
       "title_zh": "越南电动汽车价格下跌促使政府取消汽油禁令",
-      "summary_zh": "国内汽车制造商和能源冲击使越南成为电动汽车销售领先者，但配套基础设施尚待完善 越南电动汽车价格下跌促使政府取消汽油禁令的帖子首先出现在对话地球上。"
+      "summary_zh": "国内汽车制造商和能源冲击使越南成为电动汽车销售领先者，但配套基础设施尚待完善 越南电动汽车价格下跌促使政府取消汽油禁令的帖子首先出现在对话地球上。",
+      "image_original": "https://dialogue.earth/content/uploads/2026/12/20261104_e-cars-and-e-scooters-at-a-VinFast-charging-station_Minh-Tran.jpg"
     },
     {
       "id": "d58e7949156016b1f55d",
@@ -531,14 +534,15 @@
       "source": "Asia Times",
       "category": "亚洲",
       "published": "2026-12-24T01:10:14+00:00",
-      "image": "https://i0.wp.com/asiatimes.com/wp-content/uploads/2026/12/US-Submarines.jpeg?fit=1024%2C683&ssl=1",
+      "image": "/images/daily/2026-12-24-cabcdab27c8f9184.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
       "title_zh": "美国潜艇延误与中国相撞，俄罗斯舰队激增",
-      "summary_zh": "造船厂的长期延误、导弹管能力的缩减和联盟转移的压力正在与不断扩大的中国和俄罗斯核潜艇舰队发生冲突，削弱了美国在印度-太平洋地区和战略核三位一体的水下优势。 2026 年 12 月美国政府问责办公室 (GAO) 的一份报告警告说，持续的劳动力短缺、供应瓶颈和不切实际的规划继续阻碍美国 […]"
+      "summary_zh": "造船厂的长期延误、导弹管能力的缩减和联盟转移的压力正在与不断扩大的中国和俄罗斯核潜艇舰队发生冲突，削弱了美国在印度-太平洋地区和战略核三位一体的水下优势。 2026 年 12 月美国政府问责办公室 (GAO) 的一份报告警告说，持续的劳动力短缺、供应瓶颈和不切实际的规划继续阻碍美国 […]",
+      "image_original": "https://i0.wp.com/asiatimes.com/wp-content/uploads/2026/12/US-Submarines.jpeg?fit=1024%2C683&ssl=1"
     },
     {
       "id": "4edf9d38daa412257cd2",
@@ -674,14 +678,15 @@
       "source": "Reason",
       "category": "美洲",
       "published": "2026-12-23T22:46:51+00:00",
-      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/InamavIdahoStateBdEd.jpg",
+      "image": "/images/daily/2026-12-24-01832f775a6aad0f.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "美洲",
       "title_zh": "政府可以自由限制中学墙上张贴教师海报",
-      "summary_zh": "来自 Inama 诉爱达荷州 Bd。教育部法官 David Nye（爱达荷州民主党人）昨天做出裁决：原告 Sarah Inama 是……政府自由限制中学墙上教师海报的帖子首先出现在 Reason.com 上。"
+      "summary_zh": "来自 Inama 诉爱达荷州 Bd。教育部法官 David Nye（爱达荷州民主党人）昨天做出裁决：原告 Sarah Inama 是……政府自由限制中学墙上教师海报的帖子首先出现在 Reason.com 上。",
+      "image_original": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/InamavIdahoStateBdEd.jpg"
     },
     {
       "id": "afac5c3a9e76e3fb36e3",
@@ -778,14 +783,15 @@
       "source": "Premium Times Nigeria",
       "category": "中东非洲",
       "published": "2026-12-23T20:06:43+00:00",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/pexels-speakmediauganda-34185202-scaled-e1798055803412.jpg?fit=2560%2C1442&ssl=1",
+      "image": "/images/daily/2026-12-24-a0cf143fc83c1438.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "计分卡显示，尼日利亚到 2025 年仅发放了 28% 的卫生基金拨款",
-      "summary_zh": "该记分卡是与民间社会组织、发展伙伴和其他利益相关者合作开发的，评估了 2023 年至 2025 年政府在三个关键领域的表现：治理和领导、预算分配和支付、问责制和透明度。尼日利亚仅公布了 2025 年卫生基金分配的 28%，记分卡显示，该记分卡首先出现在《尼日利亚优质时报》上。"
+      "summary_zh": "该记分卡是与民间社会组织、发展伙伴和其他利益相关者合作开发的，评估了 2023 年至 2025 年政府在三个关键领域的表现：治理和领导、预算分配和支付、问责制和透明度。尼日利亚仅公布了 2025 年卫生基金分配的 28%，记分卡显示，该记分卡首先出现在《尼日利亚优质时报》上。",
+      "image_original": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/pexels-speakmediauganda-34185202-scaled-e1798055803412.jpg?fit=2560%2C1442&ssl=1"
     },
     {
       "id": "567d0aa962455d9a2665",
