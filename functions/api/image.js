@@ -1,21 +1,5 @@
-const allowed=new Set(['i.dawn.com','cdn.arstechnica.net','s.france24.com','ichef.bbci.co.uk','i.guim.co.uk','cdn.i-scmp.com','dam.mediacorp.sg','npr.brightspotcdn.com','onecms-res.cloudinary.com','live-production.wcms.abc-cdn.net.au','www.aljazeera.com','www.abc.net.au',
-  's.abcnews.com',
-  'assets.kyivindependent.com',
-  'www.tbsnews.net',
-  'www.thenationalnews.com',
-  'cdn.dailymaverick.co.za',
-  'i0.wp.com',
-  'images.gmanews.tv',
-  'www.irishtimes.com',
-  'www.malaymail.com',
-  'www.jamaicaobserver.com',
-  'newsimg.koreatimes.co.kr',
-  'img.antaranews.com',
-  'www.japantimes.co.jp',
-  'worldimg.kbs.co.kr',
-  'variety.com'
-]);
-for (const host of ['fortune.com', 'www.carbonbrief.org', 'hongkongfp.com', 'www.washingtonpost.com', 'www.plenglish.com', 'www.news.gov.hk', 'www.billboard.com', 'deadline.com', 'globalnews.ca', 's.rfi.fr', 'assets.maestronewsroom.com', 'imgs.mongabay.com', 'images.english.elpais.com', 'images.thediplomat.com', 'www.rapporteur.com']) allowed.add(host);
+import hosts from '../../image-hosts.json' with {type:'json'};
+const allowed=new Set(hosts);
 export async function onRequestGet(context){
   let source;
   try{source=new URL(new URL(context.request.url).searchParams.get('url')||'');}catch{return new Response(null,{status:400});}

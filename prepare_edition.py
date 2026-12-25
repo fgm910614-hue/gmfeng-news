@@ -1,5 +1,6 @@
 """Polish known names and keep a bounded set of first-party lead image copies."""
 import hashlib
+import json
 import io
 import re
 import urllib.request
@@ -10,11 +11,7 @@ from urllib.parse import urlsplit, urljoin
 
 from PIL import Image, ImageOps
 
-IMAGE_HOSTS = {
-    "s.france24.com", "i.guim.co.uk", "ichef.bbci.co.uk", "i.dawn.com",
-    "cdn.i-scmp.com", "cdn.arstechnica.net", "dam.mediacorp.sg",
-    "live-production.wcms.abc-cdn.net.au", "www.aljazeera.com",
-}
+IMAGE_HOSTS = set(json.loads(Path(__file__).with_name("image-hosts.json").read_text()))
 
 ARTICLE_HOSTS = set([
     "theconversation.com",
@@ -29,39 +26,6 @@ ARTICLE_HOSTS = set([
     "timesca.com",
     "www.aljazeera.com"
 ])
-IMAGE_HOSTS.update([
-    "s.abcnews.com",
-    "assets.kyivindependent.com",
-    "www.tbsnews.net",
-    "www.thenationalnews.com",
-    "cdn.dailymaverick.co.za",
-    "i0.wp.com",
-    "images.gmanews.tv",
-    "www.irishtimes.com",
-    "www.malaymail.com",
-    "www.jamaicaobserver.com",
-    "newsimg.koreatimes.co.kr",
-    "img.antaranews.com",
-    "www.japantimes.co.jp",
-    "worldimg.kbs.co.kr",
-    "variety.com",
-    "theconversation.com",
-    "www.straitstimes.com",
-    "www.rnz.co.nz",
-    "www.riotimesonline.com",
-    "www.euronews.com",
-    "www.cbsnews.com",
-    "economynext.com",
-    "news.rthk.hk",
-    "www.dailymaverick.co.za",
-    "timesca.com",
-    "www.aljazeera.com",
-    "images.theconversation.com",
-    "cassette.sphdigital.com.sg",
-    "static.euronews.com", "images.euronews.com", "newsstatic.rthk.hk",
-    "assets3.cbsnewsstatic.com",
-    "media.rnztools.nz"
-])
 
 
 ARTICLE_HOSTS.update({
@@ -71,7 +35,6 @@ ARTICLE_HOSTS.update({
     "www.rapporteur.com","www.ft.com","www.lemonde.fr","www.yna.co.kr"
 })
 ARTICLE_HOSTS.update(['fortune.com', 'www.carbonbrief.org', 'hongkongfp.com', 'www.washingtonpost.com', 'www.plenglish.com', 'www.news.gov.hk', 'www.billboard.com', 'deadline.com', 'globalnews.ca'])
-IMAGE_HOSTS.update(['fortune.com', 'www.carbonbrief.org', 'hongkongfp.com', 'www.washingtonpost.com', 'www.plenglish.com', 'www.news.gov.hk', 'www.billboard.com', 'deadline.com', 'globalnews.ca', 's.rfi.fr', 'assets.maestronewsroom.com', 'imgs.mongabay.com', 'images.english.elpais.com', 'images.thediplomat.com', 'www.rapporteur.com'])
 ARTICLE_HOSTS.update({
     'asiapacificreport.nz','egyptianstreets.com','english.khabarhub.com','insideclimatenews.org',
     'japantoday.com','kffhealthnews.org','news.err.ee','news.sky.com','newsroompanama.com',
@@ -86,24 +49,6 @@ ARTICLE_HOSTS.update({
 })
 ARTICLE_HOSTS.update({'amwaj.media','finance.technews.tw','technews.tw','english.onlinekhabar.com','www.hollywoodreporter.com'})
 ARTICLE_HOSTS.update({'en.mercopress.com','www.fbcnews.com.fj','dialogue.earth','www.channelstv.com','www.pbs.org','www.cbc.ca','asiatimes.com','www.premiumtimesng.com'})
-IMAGE_HOSTS.update({'s.err.ee','i.cbc.ca','d3i6fh83elv35t.cloudfront.net','d2eehagpk5cl65.cloudfront.net'})
-IMAGE_HOSTS.update(ARTICLE_HOSTS)
-IMAGE_HOSTS.update({
-    'www.datocms-assets.com','media.wired.com','assets2.cbsnewsstatic.com',
-    'assets4.cbsnewsstatic.com','assets5.cbsnewsstatic.com','assets6.cbsnewsstatic.com',
-    'assets7.cbsnewsstatic.com','assets8.cbsnewsstatic.com','assets9.cbsnewsstatic.com',
-    'www.postcourier.com.pg','th-i.thgim.com','media.freemalaysiatoday.com',
-    'c2.thejournal.ie','platform.vox.com','cf-images.assettype.com','img.technews.tw',
-    'www.hollywoodreporter.com','images.onlinekhabar.com',
-})
-IMAGE_HOSTS.update({
-    "images.ft.com","ic-cdn.flipboard.com","static.dw.com","img.lemde.fr","meduza.io",
-    "www.middleeastmonitor.com","static.themoscowtimes.com","fotos.perfil.com",
-    "balkaninsight.com","ticotimes.net","chinadigitaltimes.net","global.unitednations.entermediadb.net",
-    "media.nepalitimes.com","images.wsj.net","media.npr.org","imgcdn.cna.com.tw",
-    "assets1.cbsnewsstatic.com","img4.yna.co.kr","img.yna.co.kr","image.cnbcfm.com",
-    "i2.chinanews.com.cn","i.dawn.com","i1.wp.com","i2.wp.com"
-})
 
 def article_thumbnail(article, directory, day):
     """Try share metadata, then article photos and video posters from known publishers, without redirects."""
