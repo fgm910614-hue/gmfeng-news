@@ -11,7 +11,7 @@ from urllib.parse import urlsplit, urljoin
 
 from PIL import Image, ImageOps
 
-IMAGE_HOSTS = set(json.loads(Path(__file__).with_name("image-hosts.json").read_text()))
+IMAGE_HOSTS = set(json.loads(Path(__file__).with_name("image-hosts.js").read_text().removeprefix("export default ")))
 
 ARTICLE_HOSTS = set([
     "theconversation.com",

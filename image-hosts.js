@@ -1,4 +1,4 @@
-[
+export default [
   "amwaj.media",
   "asiapacificreport.nz",
   "asiatimes.com",

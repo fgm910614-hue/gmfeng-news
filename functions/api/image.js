@@ -1,4 +1,4 @@
-import hosts from '../../image-hosts.json' with {type:'json'};
+import hosts from '../../image-hosts.js';
 const allowed=new Set(hosts);
 export async function onRequestGet(context){
   let source;
@@ -9,6 +9,18 @@ export async function onRequestGet(context){
   const direct=reason=>new Response(null,{status:302,headers:{Location:source.toString(),'Cache-Control':'no-store','X-GMFENG-Image-Mode':'direct-'+reason}});
   const cache=globalThis.caches?.default,key=new Request(context.request.url);
   try{const stored=await cache?.match(key);if(stored)return stored;}catch{/* Cache availability must not break images. */}
+  // The edition already contains validated copies of most upstream images.
+  if(context.env?.ASSETS){
+    try{
+      const asset=path=>context.env.ASSETS.fetch(new URL(path,context.request.url).href);
+      const edition=await (await asset('/data/news.json')).json();
+      const row=edition.items.find(x=>x.image_original===source.href && /^\/images\/daily\/[a-z0-9-]+\.webp$/.test(x.image));
+      if(row){
+        const copy=await asset(row.image);
+        if(copy.ok && copy.headers.get('content-type')?.startsWith('image/'))return copy;
+      }
+    }catch{/* Fall through to the publisher if the current edition is unavailable. */}
+  }
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
   try{
     const upstream=await fetch(source.toString(),{redirect:'error',signal:controller.signal,headers:{Accept:'image/avif,image/webp,image/*'}});
