@@ -158,3 +158,39 @@ main .top-picks{gap:clamp(18px,2.4vw,36px)}
 main .lead-title h2{font-size:clamp(24px,6.6vw,32px);line-height:1.38}
 main .pick-number{font-size:24px}
 }
+
+/* GMFENG / Atelier */
+:root{--display:"Futura PT",Futura,"Century Gothic","Avenir Next","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;--copy:"Futura PT",Futura,"Century Gothic","Avenir Next","Helvetica Neue",Arial,"PingFang SC Light","PingFang SC","Microsoft YaHei Light","Noto Sans SC","Microsoft YaHei",sans-serif;--sans:var(--display);--serif:var(--display)}
+:root:not([data-theme=dark]){--paper:#f7f6f0;--bg:var(--paper);--ink:#1d2822;--line:#c9cdc3;--accent:#755338;--muted:#59665b;--sub:#465147;--soft:#e1e4da;--side:var(--soft);--hover:#eceee6}
+body,button,input,select{font-family:var(--display);-webkit-font-smoothing:antialiased}
+::selection{background:#bdc8b7;color:#1d2822}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+body .site-shell{max-width:none}
+body .topbar,body main{width:92%;max-width:none;margin-inline:auto;padding-inline:0}
+body .topbar{height:92px;gap:12px}
+body .topbar-left{gap:16px}
+body :is(.brand,.mini-brand,.footer-brand){font:700 32px/1 var(--display);letter-spacing:.035em}
+body .mini-brand em,body .footer-brand i{letter-spacing:.035em;color:var(--muted);font-size:.72em}
+.topbar :is(.home-link,.search-entry){font-size:14px}
+main .edition h1,main .feed-heading h2{font-weight:500;letter-spacing:0}
+main .reading-tabs{background:none;border-block:1px solid var(--line);padding:0}
+main .reading-tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:14px 9px}
+main .reading-tabs button:is(.active,:hover){background:none;color:var(--ink);border:0;border-bottom:2px solid var(--ink)}
+main .reading-tabs button span{background:var(--soft)}
+main .lead-story .section-kicker,main .top-picks .pick{border-top:1px solid var(--line)}
+main .lead-title h2,main .pick h3,main .row-main h3,main .card-grid .row-main h3,body .modal h2{font-weight:600;letter-spacing:0;line-height:1.42}
+main .pick-number,main .row-index{font-family:var(--display);font-style:normal;font-weight:400;color:var(--muted)}
+main .top-picks{gap:2.6vw}
+main .lead-summary,main .pick p,main .row-main>p,body .detail-summary{font-family:var(--copy);font-weight:300;line-height:1.8;color:var(--sub)}
+@media(max-width:760px){
+ body .topbar,body main{width:90%}
+ body .topbar{height:76px;gap:5px}
+ body .topbar-left{gap:6px}
+ body .mini-brand{font-size:clamp(17px,4.9vw,25px)}
+ body .mini-brand em{display:inline}
+ .topbar .home-link{font-size:11px}
+ main .reading-tabs button{padding:10px 5px}
+ main .top-picks{gap:18px}
+}
+@media(max-width:360px){body .mini-brand em{display:none}}
