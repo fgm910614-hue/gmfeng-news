@@ -158,6 +158,11 @@ def fetch_feed(name,cat,url):
  with urllib.request.urlopen(req,timeout=12) as resp: raw=resp.read(2_000_000)
  root=ET.fromstring(raw)
  entries=root.findall('.//item') or root.findall('{http://www.w3.org/2005/Atom}entry')
+ if not entries:
+  entries=root.findall('{http://purl.org/rss/1.0/}item')
+  for entry in entries:
+   for field in entry:
+    field.tag=field.tag.removeprefix('{http://purl.org/rss/1.0/}')
  out=[]
  for e in entries[:40]:
   title=get_text(e,'title','{http://www.w3.org/2005/Atom}title')

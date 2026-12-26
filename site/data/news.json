@@ -31,7 +31,7 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "伊拉克卡塔布真主党声称其袭击目标是美国驻科威特基地",
+      "title_zh": "伊拉克真主旅称袭击了美军驻科威特基地",
       "summary_zh": "这是该组织自四月份以来首次声称对此次袭击负责，当时伊朗和美国在更广泛的西亚战争中达成了停火协议，但后来破裂了。",
       "image_original": "https://th-i.thgim.com/public/incoming/vellzw/article71857461.ece/alternates/LANDSCAPE_1200/2026-12-19T193424Z_2033341178_RC27BPALK3PZ_RTRMADP_3_IRAQ-SECURITY-KATAIB-PROTESTS.JPG"
     },
@@ -49,7 +49,7 @@
       "topic": "商业",
       "region_confidence": "地区未确定",
       "region": "其他",
-      "title_zh": "基辅,莫斯科贸易对违反停火行为的责任",
+      "title_zh": "基辅与莫斯科相互指责对方违反停火协议",
       "summary_zh": "美国促成的星期四圣诞休战在基辅和莫斯科之间基本维持,48小时的停火是围绕节假日计划的3个停火中的第1个,但结束战争的谈判仍然陷入僵局. 杰克·波索尔报告。",
       "image_original": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg"
     },
@@ -85,7 +85,7 @@
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "美洲",
-      "title_zh": "霍内斯敦促牙买加人在梅丽莎康复时 接受善良和圣诞精神",
+      "title_zh": "牙买加总理霍尔尼斯呼吁民众在飓风“梅丽莎”灾后重建中互助互爱",
       "summary_zh": "牙买加国王斯顿——安德鲁·霍尔内斯总理敦促牙买加人今年圣诞节接受善意、团结和个人责任,反思国家在飓风梅丽莎之后表现出的慷慨和坚韧不拔的精神。 在社交媒体上分享的圣诞日讯息中,霍尔内斯承认,虽然许多牙买加人正在庆祝这个季节,但其他人仍在艰难地重建家园、企业和生活。",
       "image_original": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/WhatsApp-Image-2026-12-24-at-8.28.52-PM-1024x804.jpeg"
     },
@@ -103,7 +103,7 @@
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "欧洲",
-      "title_zh": "乌兹别克斯坦总统向世界国际象棋冠军辛达罗夫致敬,并在年度讲话中设定430bn的国内生产总值目标。",
+      "title_zh": "乌兹别克斯坦总统表彰国际象棋世界冠军辛达罗夫，提出4300亿欧元GDP目标",
       "summary_zh": "沙夫卡特·米尔齐约耶夫总统用贾沃基尔·辛达罗夫的世界象棋头衔来突出新一代乌兹别克人的成就和教育的重要性."
     },
     {
@@ -155,7 +155,7 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "title_zh": "俄罗斯和乌克兰停火协议因违反停火协议而结束，但没有发生重大袭击",
+      "title_zh": "俄乌停火结束，双方互指对方违约，未发生大规模袭击",
       "summary_zh": "假期期间三场休战中的第一场基本上维持不变，但莫斯科拒绝延长俄罗斯和乌克兰之间的休战协议于周五晚上结束，没有发生重大袭击的报道，尽管双方都指责对方违反停火协议。俄罗斯拒绝了乌克兰和欧洲延长休战的呼吁。继续阅读...",
       "image_original": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739"
     },
@@ -350,8 +350,8 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "苏丹军队和对手无国界医生组织在埃塞俄比亚边境附近交战",
-      "summary_zh": "路透哈立德·阿卜杜勒阿齐兹 12 月 25 日 - 周五，苏丹内战中的敌对军队在与埃塞俄比亚边境附近发生冲突，此前苏丹武装部队和当地居民表示，准军事快速支援部队从埃塞俄比亚境内发动了袭击。双方均表示，他们在卡拉巴特边境口岸附近的战斗中取得了决定性胜利。路透社无法独立证实战场报道。"
+      "title_zh": "苏丹军方与快速支援部队在埃塞俄比亚边境附近交战",
+      "summary_zh": "路透社哈立德·阿卜杜勒阿齐兹 12 月 25 日 - 周五，苏丹内战中的敌对军队在与埃塞俄比亚边境附近发生冲突，此前苏丹武装部队和当地居民表示，准军事快速支援部队从埃塞俄比亚境内发动了袭击。双方均表示，他们在卡拉巴特边境口岸附近的战斗中取得了决定性胜利。路透社无法独立证实战场报道。"
     },
     {
       "id": "cc6efadc37c757a8009e",
@@ -385,7 +385,7 @@
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "米莱预测阿根廷通胀“不可避免”",
+      "title_zh": "米莱预计阿根廷通胀终将结束",
       "summary_zh": "阿根廷总统在 10 月份选举前 10 个月的圣诞致辞中做出了这一预测，他将在选举中寻求连任。",
       "image_original": "https://media.freemalaysiatoday.com/v3/2026/09/54da511f-d8fe-4d3d-97db-df1e8f940d71-EPA-Images---Javier-Milei---Argentina---09092026.webp"
     },
@@ -397,14 +397,15 @@
       "source": "Premium Times Nigeria",
       "category": "中东非洲",
       "published": "2026-12-25T21:26:02+00:00",
-      "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg?fit=1600%2C1043&ssl=1",
+      "image": "/images/daily/2026-12-26-58ae482e3a53947f.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中东非洲",
       "title_zh": "Mbah 指责政客们将圣诞节的和平带入 2027 年选举",
-      "summary_zh": "州长敦促尼日利亚人超越政治、种族和宗教分歧，拥抱和平共处和彼此相爱。姆巴指控政客们将圣诞节的和平带入 2027 年选举的帖子首先出现在《尼日利亚高级时报》上。"
+      "summary_zh": "州长敦促尼日利亚人超越政治、种族和宗教分歧，拥抱和平共处和彼此相爱。姆巴指控政客们将圣诞节的和平带入 2027 年选举的帖子首先出现在《尼日利亚高级时报》上。",
+      "image_original": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg?fit=1600%2C1043&ssl=1"
     },
     {
       "id": "16d6446ceb8bc6487b2b",
@@ -456,7 +457,7 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "亚洲",
       "title_zh": "巴基斯坦下令关闭半岛电视台伊斯兰堡分社",
-      "summary_zh": "此前，政府批评该网络报道雷科迪克采矿项目致命袭击事件。巴基斯坦已宣布半岛电视台媒体网络获得运营其……的许可。"
+      "summary_zh": "此前，政府批评该网络报道雷科迪克采矿项目致命袭击事件。巴基斯坦已宣布半岛电视台获得运营其……的许可。"
     },
     {
       "id": "b1ddadf6ee6543faa7ac",
@@ -484,14 +485,15 @@
       "source": "爱尔兰 The Journal",
       "category": "欧洲",
       "published": "2026-12-25T19:30:42+00:00",
-      "image": "https://c0.thejournal.ie/media/2026/12/london-england-uk-21st-dec-2026-an-advert-for-muse-metas-personal-ai-agent-is-displayed-on-the-piccadilly-lights-screen-in-piccadilly-circus-credit-image-vuk-valciczuma-press-wire-79cacfe6-140c-439b-b226-c24dbc7928b5-630x419.jpg",
+      "image": "/images/daily/2026-12-26-c87689765e1db71a.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "科技",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "欧洲",
       "title_zh": "请记住，您的收件箱包含其他人的秘密以及您自己的秘密",
-      "summary_zh": "人工智能代理是在简化你的生活，还是在帮助你避免这种情况？"
+      "summary_zh": "人工智能代理是在简化你的生活，还是在帮助你避免这种情况？",
+      "image_original": "https://c0.thejournal.ie/media/2026/12/london-england-uk-21st-dec-2026-an-advert-for-muse-metas-personal-ai-agent-is-displayed-on-the-piccadilly-lights-screen-in-piccadilly-circus-credit-image-vuk-valciczuma-press-wire-79cacfe6-140c-439b-b226-c24dbc7928b5-630x419.jpg"
     },
     {
       "id": "f04c883fae532babe444",
@@ -507,7 +509,7 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "title_zh": "圣诞节停火进入第二天. 俄罗斯和乌克兰相互指责对方有轻微的违反行为,但没有发生大规模罢工.",
+      "title_zh": "圣诞停火进入第二天，俄乌互指对方轻微违约，未发生大规模袭击",
       "summary_zh": "俄罗斯和乌克兰之间的圣诞节停火正在维持.双方都指责对方有轻微的违规行为,但俄罗斯和乌克兰都没有对城市进行大规模打击.",
       "image_original": "https://meduza.io/image/attachments/images/013/145/553/small/L9TtLmI5qCohl1lv3k6kmA"
     },
@@ -612,7 +614,7 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "title_zh": "俄罗斯、乌克兰相互指责圣诞节停火",
+      "title_zh": "俄乌互指对方违反圣诞停火协议",
       "summary_zh": "俄罗斯和乌克兰相互指责对方多次违反三个节日暂停战斗的第一个节日,虽然克里姆林宫星期五表示尊重停战.",
       "image_original": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B"
     },
@@ -642,14 +644,15 @@
       "source": "Middle East Monitor",
       "category": "中东非洲",
       "published": "2026-12-25T17:23:28+00:00",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261219-43406725-43406714-NETANYAHU_SUPPORTERS_RALLY_IN_TEL_AVIV_TO_PROTEST_GADI_EISENKOTS_GOVERNMENT-scaled-e1798219310694.jpg",
+      "image": "/images/daily/2026-12-26-92ca8695c28b805c.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "以色列总理警告说,在内塔尼亚胡支持的抗议活动之前,",
-      "summary_zh": "以色列总理加迪·艾森科特星期五在反对派领袖本雅明·内塔尼亚胡(Benjamin Nativa)要求的抗议活动前警告了暴力和种族主义,阿纳多卢报告.Eisenkot在美国社交媒体平台X的一篇文章中敦促示威者依法和平行使民主权利。 “记住,我们大家都有责任保持适当的言论,防止毫无根据的谎言的传播,并防止这种谎言。"
+      "title_zh": "以色列总理在内塔尼亚胡支持的抗议活动前警告勿诉诸暴力和种族主义",
+      "summary_zh": "以色列总理加迪·艾森科特星期五在反对派领袖本雅明·内塔尼亚胡要求的抗议活动前警告了暴力和种族主义,据安纳多卢通讯社报道.Eisenkot在美国社交媒体平台X的一篇文章中敦促示威者依法和平行使民主权利。 “记住,我们大家都有责任保持适当的言论,防止毫无根据的谎言的传播,并防止这种谎言。",
+      "image_original": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261219-43406725-43406714-NETANYAHU_SUPPORTERS_RALLY_IN_TEL_AVIV_TO_PROTEST_GADI_EISENKOTS_GOVERNMENT-scaled-e1798219310694.jpg"
     },
     {
       "id": "cb994fe262fa6d19d040",
@@ -665,8 +668,8 @@
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "title_zh": "中国央行旗下债券-市场风险在义尔兹滑行后",
-      "summary_zh": "中国央行强调债券市场风险,称将密切监测主要投资者的非理性交易 — — 这是拉力将收益推向创纪录低水平后日益不安的迹象."
+      "title_zh": "债券收益率下滑后，中国央行提示债市风险",
+      "summary_zh": "债券价格上涨令收益率逼近历史低位，中国央行提示债市风险，并表示将密切关注主要投资者的非理性交易。"
     },
     {
       "id": "3ea84766c03b8fbe5996",
@@ -693,14 +696,15 @@
       "source": "菲律宾 MindaNews",
       "category": "亚洲",
       "published": "2026-12-25T15:55:00+00:00",
-      "image": "https://mindanews.com/wp-content/uploads/2026/12/25saracalendar.jpeg",
+      "image": "/images/daily/2026-12-26-667eff4472404fd3.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
       "title_zh": "杜特尔特家族的“Pahalipay sa Taal”：排队数小时才能获得圣诞礼物",
-      "summary_zh": "达沃市（MindaNews/12 月 25 日）——在午夜 12 点钟声敲响迎接 12 月 25 日到来之前，50 岁的维尔玛·阿曼特 (Vilma Amante) 和她的三个兄弟姐妹已经在路边，在长期担任市长、前总统罗德里戈·罗亚·杜特尔特 (Rodrigo Roa Duterte) 的祖宅里排队参加杜特尔特家族一年一度的“Pahalipay sa Taal”活动。"
+      "summary_zh": "达沃市（MindaNews/12 月 25 日）——在午夜 12 点钟声敲响迎接 12 月 25 日到来之前，50 岁的维尔玛·阿曼特 (Vilma Amante) 和她的三个兄弟姐妹已经在路边，在长期担任市长、前总统罗德里戈·罗亚·杜特尔特 (Rodrigo Roa Duterte) 的祖宅里排队参加杜特尔特家族一年一度的“Pahalipay sa Taal”活动。",
+      "image_original": "https://mindanews.com/wp-content/uploads/2026/12/25saracalendar.jpeg"
     },
     {
       "id": "3fc52e463dd576d7daec",
@@ -871,14 +875,15 @@
       "source": "巴西国家通讯社",
       "category": "美洲",
       "published": "2026-12-25T20:24:00+00:00",
-      "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713433&o=rss",
+      "image": "/images/daily/2026-12-26-3e0e9cf2a68b7be2.webp",
       "score": 5.0,
       "reason": "常规新闻；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "美洲",
       "title_zh": "里约展览展示了帕拉州和马拉尼昂州的 quilombos 历史",
-      "summary_zh": "“Entre Mares、Rios e Florestas：帕拉州和马拉尼昂州的前逃亡者工艺品”展览为游客提供了了解和观察祖先文化历史的机会，尽管遭受了一系列威胁，但由于其代表的坚韧不拔，这些文化历史仍然为子孙后代保留下来。该展览在里约南部卡泰特的埃德森科代罗民俗博物馆的 Mestre Vitalino 画廊举行，展出视频、照片、文本、物品并提供概述"
+      "summary_zh": "“Entre Mares、Rios e Florestas：帕拉州和马拉尼昂州的前逃亡者工艺品”展览为游客提供了了解和观察祖先文化历史的机会，尽管遭受了一系列威胁，但由于其代表的坚韧不拔，这些文化历史仍然为子孙后代保留下来。该展览在里约南部卡泰特的埃德森科代罗民俗博物馆的 Mestre Vitalino 画廊举行，展出视频、照片、文本、物品并提供概述",
+      "image_original": "https://imagens.ebc.com.br/zgwGbNKEPD6pqLlCk9I3xqWYUB8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/25/whatsapp_image_2026-12-25_at_10.04.51_3.jpeg?itok=q-M5Ar-2"
     }
   ],
   "last_refresh": "2026-12-25T22:53:13.671356+00:00",

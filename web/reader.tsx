@@ -12,7 +12,7 @@ function parseURL():Filter{const p=new URLSearchParams(location.search);return {
 const beijingDay=(time:number)=>new Date(time+8*3600000).toISOString().slice(0,10);
 function priority(n:Event,now:number){
  const hours=(now-Date.parse(n.published))/3600000;
- return n.score-Math.max(0,hours-3)*0.12;
+ return n.score-Math.max(0,hours-4)*0.09;
 }
 function stamp(s:string,full=false){if(!s)return '—';const d=new Date(s);if(!Number.isFinite(+d))return '时间待确认';return new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',...(full?{year:'numeric'}:{}),hour12:false}).format(d).replaceAll('/','.');}
 const initialEvents:Event[]=[];
@@ -20,7 +20,6 @@ const regionEn:Record<string,string>={'全球':'THE WORLD','中国':'CHINA','亚
 function Photo({event,hero=false,onFailure}:{event:Event;hero?:boolean;onFailure?:()=>void}){
   const [failed,setFailed]=useState('');
   const [verified,setVerified]=useState('');
-  const Icon=[Landmark,ChartNoAxesCombined,Cpu,Users,Leaf,Palette,Clapperboard][TOPICS.indexOf(event.topic)]||Globe2;
   const show=!!event.image && failed!==event.image;
   const reject=()=>{setFailed(event.image);onFailure?.()};
   return <div className={'photo '+(hero?'hero-photo':'')}>
@@ -33,7 +32,7 @@ function Photo({event,hero=false,onFailure}:{event:Event;hero?:boolean;onFailure
         if(naturalWidth<960 || naturalHeight<480){reject();return}
         setVerified(event.image);
       }} onError={reject}/> :
-      hero||onFailure?null:<div className="news-art" role="img" aria-label={event.topic+'分类图标'} style={{backgroundColor:['#26483f','#89432e','#26404e','#60493f','#486047','#6a5058','#4b405e'][TOPICS.indexOf(event.topic)]||'#26483f'}}><Icon strokeWidth={1.2}/></div>}
+      hero||onFailure?null:<div className="publisher-tile"><Mark source={event.sources[0]}/><span>{event.sources[0].name}</span></div>}
     {hero && show && verified===event.image && <div className="image-label"><span>原报道配图</span><span>{(event.imageSource||event.sources[0].name).replace(' English','')}</span></div>}
   </div>
 }

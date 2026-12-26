@@ -1488,6 +1488,26 @@
       "category": "科学环境",
       "url": "https://e360.yale.edu/feed",
       "lens": "专业媒体"
+    },
+    {
+      "name": "东南亚 New Mandala",
+      "url": "https://www.newmandala.org/feed/",
+      "category": "全球"
+    },
+    {
+      "name": "美国公共广播 NPR · 科学",
+      "url": "https://feeds.npr.org/1007/rss.xml",
+      "category": "全球"
+    },
+    {
+      "name": "国际危机组织",
+      "url": "https://www.crisisgroup.org/rss.xml",
+      "category": "全球"
+    },
+    {
+      "name": "德国之声 · 亚洲",
+      "category": "亚洲",
+      "url": "https://rss.dw.com/rdf/rss-en-asia"
     }
   ]
 }

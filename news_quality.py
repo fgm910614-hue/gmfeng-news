@@ -90,6 +90,10 @@ def editorial_score(item,now=None):
   score+=2.3;reasons.append('公司管理层重大变动')
  if major_obituary(title):
   score=max(score,8.5);reasons.append('重要公共或商业人物逝世报道')
+ if re.search(r'export controls?|chip curbs|bond.market risks|出口管制|增量政策|芯片限制|央行降息',title,re.I):
+  score+=1.8;reasons.append('产业监管或宏观政策变化')
+ if re.search(r'holiday spirit|christmas spirit|holiday greetings|christmas message|节日问候',title,re.I):
+  score-=1.6;reasons.append('节日特写')
  if len(title)<14:score-=0.3
  if not summary:score-=0.3
  if re.search(r'(?i)\b(?:opinion|editorial|review|horoscope|celebrity gossip|live blog)\b|星座|娱乐八卦|评论文章',title):score-=1.1;reasons.append('观点或轻资讯降权')

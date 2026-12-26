@@ -50,6 +50,8 @@ ARTICLE_HOSTS.update({
 ARTICLE_HOSTS.update({'amwaj.media','finance.technews.tw','technews.tw','english.onlinekhabar.com','www.hollywoodreporter.com'})
 ARTICLE_HOSTS.update({'en.mercopress.com','www.fbcnews.com.fj','dialogue.earth','www.channelstv.com','www.pbs.org','www.cbc.ca','asiatimes.com','www.premiumtimesng.com'})
 
+ARTICLE_HOSTS.update({'agenciabrasil.ebc.com.br','mindanews.com','dohanews.co','www.bloomberg.com','www.newmandala.org','africasacountry.com','www.crisisgroup.org'})
+
 def article_thumbnail(article, directory, day):
     """Try share metadata, then article photos and video posters from known publishers, without redirects."""
     try:
@@ -83,6 +85,18 @@ def article_thumbnail(article, directory, day):
 
 
 HEADLINES = {
+    "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait": '伊拉克真主旅称袭击了美军驻科威特基地',
+    'Kyiv, Moscow trade blame over ceasefire violations': '基辅与莫斯科相互指责对方违反停火协议',
+    'Holness urges Jamaicans to embrace kindness and Christmas spirit amid Melissa recovery': '牙买加总理霍尔尼斯呼吁民众在飓风“梅丽莎”灾后重建中互助互爱',
+    "Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address": '乌兹别克斯坦总统表彰国际象棋世界冠军辛达罗夫，提出4300亿欧元GDP目标',
+    'Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes': '俄乌停火结束，双方互指对方违约，未发生大规模袭击',
+    "Sudan's military and rival RSF battle near Ethiopian border": '苏丹军方与快速支援部队在埃塞俄比亚边境附近交战',
+    'Milei predicts ‘inevitable end’ to inflation in Argentina': '米莱预计阿根廷通胀终将结束',
+    'The Christmas ceasefire enters its second day. Russia and Ukraine accuse each other of minor violations, but there have been no large-scale strikes.': '圣诞停火进入第二天，俄乌互指对方轻微违约，未发生大规模袭击',
+    'Russia, Ukraine swap accusations over Christmas ceasefire': '俄乌互指对方违反圣诞停火协议',
+    'Israeli PM warns against violence, racism ahead of Netanyahu-backed protests': '以色列总理在内塔尼亚胡支持的抗议活动前警告勿诉诸暴力和种族主义',
+    'China’s Central Bank Flags Bond-Market Risks After Yields Slide': '债券收益率下滑后，中国央行提示债市风险',
+
     "Jensen Huang resigns as Nvidia CEO after mounting scandals": "黄仁勋辞任英伟达首席执行官",
     "Jensen Huang resigns as Nvidia CEO after alleged affairs": "黄仁勋辞任英伟达首席执行官",
     "Jensen Huang steps down as Nvidia CEO after reports of extramarital affairs": "黄仁勋辞任英伟达首席执行官",
@@ -191,6 +205,20 @@ def cache_photo(url, directory, day, thumbnail=False):
         return None
 
 
+def correct_names(original, value):
+    if re.search(r'\bRSF\b',original) and re.search(r'Sudan|Darfur|Khartoum',original,re.I) and not re.search(r'MSF|Doctors Without Borders|Reporters Without Borders',original,re.I):
+        value=re.sub(r'无国界(?:医生|记者)(?:组织)?|\bRSF\b','快速支援部队',value)
+    for source,wrong,right in [
+        (r'\bReuters\b',r'Reuters|路透(?!社)','路透社'),
+        (r'\bAssociated Press\b',r'Associated Press|联合新闻社','美联社'),
+        (r'\bAl Jazeera\b',r'Al Jazeera|半岛电视台媒体网络','半岛电视台'),
+        (r'Kata[e’\x27i]+b Hezbollah',r'卡塔布真主党|卡泰布真主党|Kataeb Hezbollah','真主旅'),
+        (r'Jensen\s+Huang',r'詹森\s*黄先生|Jensen\s+Huang','黄仁勋')]:
+        if re.search(source,original,re.I):
+            value=re.sub(wrong,right,value,flags=re.I)
+    return value
+
+
 def prepare_edition(items, site, day):
     directory = site / "images" / "daily"
     directory.mkdir(parents=True, exist_ok=True)
@@ -201,10 +229,10 @@ def prepare_edition(items, site, day):
             item["title_zh"] = HEADLINES[item["title"]]
         for key in ("title_zh", "summary_zh"):
             if item.get(key):
-                value = re.sub(r"Jensen\\s+Huang|黃仁勳|詹森\\s*黄先生", "黄仁勋", item[key], flags=re.I)
+                value = re.sub(r"Jensen\\s+Huang|黃仁勳|詹森\\s*黄先生", "黄仁勋", correct_names(item.get(key[:-3],""), item[key]), flags=re.I)
                 item[key] = re.sub(r"NVIDIA|恩维迪亚|輝達|英偉達", "英伟达", value, flags=re.I)
         url = item.get("image")
-        if url and re.search(r"/cb-plus-banner|^https?://counter\.|/(?:count|pixel|tracking)\.gif(?:[?#]|$)", url, re.I):
+        if url and re.search(r"/cb-plus-banner|/ebc[.]png[?]|^https?://counter\.|/(?:count|pixel|tracking)\.gif(?:[?#]|$)", url, re.I):
             item["image"] = url = ""
         if url and url.startswith("https://i.guim.co.uk/") and len(guardian_articles) < 8:
             guardian_articles[url] = item["url"]

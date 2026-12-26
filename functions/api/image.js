@@ -23,7 +23,15 @@ export async function onRequestGet(context){
   }
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
   try{
-    const upstream=await fetch(source.toString(),{redirect:'error',signal:controller.signal,headers:{Accept:'image/avif,image/webp,image/*'}});
+    let url=source,upstream;
+    for(let hops=0;hops<=3;hops++){
+      upstream=await fetch(url.href,{redirect:'manual',signal:controller.signal,headers:{Accept:'image/avif,image/webp,image/*'}});
+      if(![301,302,303,307,308].includes(upstream.status))break;
+      const location=upstream.headers.get('location');
+      if(!location||hops===3)return new Response(null,{status:502});
+      url=new URL(location,url);
+      if(url.protocol!=='https:'||!allowed.has(url.hostname)||url.username||url.password||url.port)return new Response(null,{status:400});
+    }
     if(!upstream.ok)return direct('upstream');
     const type=upstream.headers.get('content-type')||'';
     if(!/^image\/(jpeg|png|webp|avif|gif)/.test(type))return new Response(null,{status:404});
