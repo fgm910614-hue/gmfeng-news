@@ -231,7 +231,7 @@ def news_region(item):
 
 SOURCE_LENS = {f['name']: f.get('lens') for f in json.loads(
     (ROOT / 'feeds.json').read_text(encoding='utf8'))['feeds']}
-DIVERSITY_TARGETS = {'地方与区域': 6, '调查报道': 3, '专业媒体': 4}
+DIVERSITY_TARGETS = {'地方与区域': 9, '调查报道': 4, '专业媒体': 6}
 
 def priority_score(item):
     hours = max(0,(NOW-parse_date(item['published'])).total_seconds()/3600)
@@ -250,10 +250,14 @@ def balanced_pick(items, limit):
     def cuba(row):
         return re.search(r'\bcuba(?:n)?\b|havana|la habana|古巴|哈瓦那',row['title'],re.I)
     chosen = []
+    lead_hosts = set()
     for row in items:
+        host = (urlsplit(row['url']).hostname or '').removeprefix('www.')
+        if host in lead_hosts:continue
         if len(chosen)>=min(5,limit):break
         if cuba(row) and sum(bool(cuba(x)) for x in chosen)>=2:continue
         chosen.append(row)
+        lead_hosts.add(host)
     if any(cuba(x) for x in chosen) and len(chosen)<limit:
         local=next((x for x in items if x not in chosen and cuba(x) and x['source'] in {'哈瓦那时报 Havana Times','古巴 14ymedio','古巴 Diario de Cuba'} and priority_score(x)>=5),None)
         if local:chosen.append(local)
@@ -279,9 +283,9 @@ def balanced_pick(items, limit):
                 repeats = counts[publisher(x)]
                 lens = SOURCE_LENS.get(x['source'])
                 # Only break close contests; never change the displayed score.
-                bonus = 0.45 if not repeats and lenses[lens] < DIVERSITY_TARGETS.get(lens, 0) else 0
+                bonus = 0.65 if not repeats and lenses[lens] < DIVERSITY_TARGETS.get(lens, 0) else 0
                 saturation = 5 if cuba(x) and sum(bool(cuba(y)) for y in chosen)>=6 else 0
-                return (priority_score(x) - saturation + bonus - min(2, 0.85 * repeats), -repeats, x["published"])
+                return (priority_score(x) - saturation + bonus - min(3, 1.05 * repeats), -repeats, x["published"])
             story = max(remaining, key=priority)
             remaining.remove(story)
             counts[publisher(story)] += 1
@@ -289,8 +293,10 @@ def balanced_pick(items, limit):
             chosen.append(story)
             used.add(id(story))
 
-    fill([x for x in items if x.get("topic") == "娱乐"],
-         3 - sum(x.get("topic") == "娱乐" for x in chosen))
+    # Give qualified investigations and specialist desks a chance before regional slots fill.
+    for lens in ('调查报道','专业媒体'):
+        pool = [x for x in items if SOURCE_LENS.get(x['source'])==lens and priority_score(x)>=5.5]
+        fill(pool, max(0, 2-lenses[lens]))
     for region, target in REGION_TARGETS.items():
         fill(pools[region], target - sum(x["region"] == region for x in chosen))
     fill(items, limit - len(chosen))

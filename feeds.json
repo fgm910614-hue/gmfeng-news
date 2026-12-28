@@ -1616,6 +1616,150 @@
       "url": "https://news.pts.org.tw/xml/newsfeed.xml",
       "category": "中国",
       "lens": "地方与区域"
+    },
+    {
+      "name": "拉美 · Latinoamérica21",
+      "category": "美洲",
+      "url": "https://latinoamerica21.com/en/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "巴西 · Metrópoles",
+      "category": "美洲",
+      "url": "https://www.metropoles.com/feed",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "美国非营利媒体 · MinnPost",
+      "category": "美洲",
+      "url": "https://www.minnpost.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "美国公共利益调查 · The Trace",
+      "category": "美洲",
+      "url": "https://www.thetrace.org/feed/",
+      "lens": "调查报道"
+    },
+    {
+      "name": "加勒比 · Dominica News Online",
+      "category": "美洲",
+      "url": "https://dominicanewsonline.com/news/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "尼日利亚 · Punch",
+      "category": "中东非洲",
+      "url": "https://punchng.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "尼日利亚 · Nairametrics",
+      "category": "中东非洲",
+      "url": "https://nairametrics.com/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "加纳 · MyJoyOnline",
+      "category": "中东非洲",
+      "url": "https://www.myjoyonline.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "肯尼亚 · Kenyans",
+      "category": "中东非洲",
+      "url": "https://www.kenyans.co.ke/feeds/news",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "黎巴嫩 · Beirut Today",
+      "category": "中东非洲",
+      "url": "https://beirut-today.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "印度 · The Better India",
+      "category": "亚洲",
+      "url": "https://thebetterindia.com/feed/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "东南亚 · Fulcrum",
+      "category": "亚洲",
+      "url": "https://fulcrum.sg/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "台湾科技 · Inside",
+      "category": "中国",
+      "url": "https://www.inside.com.tw/feed/rss",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "香港法庭线",
+      "category": "中国",
+      "url": "https://thewitnesshk.com/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "澳洲 · Renew Economy",
+      "category": "大洋洲",
+      "url": "https://reneweconomy.com.au/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "欧洲公共事务 · Social Europe",
+      "category": "欧洲",
+      "url": "https://www.socialeurope.eu/feed",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "法国 · Le Monde",
+      "category": "欧洲",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "西班牙 · elDiario",
+      "category": "欧洲",
+      "url": "https://www.eldiario.es/rss/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "德国 · Tagesschau",
+      "category": "欧洲",
+      "url": "https://www.tagesschau.de/xml/rss2/",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "独立媒体 · Kyiv Post",
+      "category": "欧洲",
+      "url": "https://www.kyivpost.com/feed",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "太空政策 · SpaceNews",
+      "category": "全球",
+      "url": "https://spacenews.com/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "公共卫生 · Health Policy Watch",
+      "category": "全球",
+      "url": "https://healthpolicy-watch.news/feed/",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "能源 · Oilprice",
+      "category": "全球",
+      "url": "https://oilprice.com/rss/main",
+      "lens": "专业媒体"
+    },
+    {
+      "name": "科技政策 · EFF",
+      "category": "全球",
+      "url": "https://www.eff.org/rss/updates.xml",
+      "lens": "专业媒体"
     }
   ]
 }
