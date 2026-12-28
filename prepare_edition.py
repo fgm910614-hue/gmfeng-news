@@ -1,5 +1,6 @@
 """Polish known names and keep a bounded set of first-party lead image copies."""
 import hashlib
+import gzip
 import json
 import io
 import re
@@ -52,16 +53,21 @@ ARTICLE_HOSTS.update({'en.mercopress.com','www.fbcnews.com.fj','dialogue.earth',
 
 ARTICLE_HOSTS.update({'agenciabrasil.ebc.com.br','mindanews.com','dohanews.co','www.bloomberg.com','www.newmandala.org','africasacountry.com','www.crisisgroup.org'})
 
+ARTICLE_HOSTS.update({'www.bangkokpost.com','scroll.in','dailynews.co.tz'})
+
 def article_thumbnail(article, directory, day):
     """Try share metadata, then article photos and video posters from known publishers, without redirects."""
     try:
         page = urlsplit(article)
         if page.scheme != "https" or page.netloc not in ARTICLE_HOSTS:
             return None
-        request = urllib.request.Request(article, headers={"User-Agent": "GMFENG News/1.0"})
+        request = urllib.request.Request(urllib.parse.quote(article, safe=":/?&=%+#@,;!$()*~"), headers={"User-Agent": "GMFENG News/1.0"})
         with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
             parser = SharePhoto()
-            html = response.read(1_500_000).decode("utf-8", errors="replace")
+            raw = response.read(1_500_000)
+            if raw.startswith(b"\x1f\x8b"):
+                raw = gzip.GzipFile(fileobj=io.BytesIO(raw)).read(1_500_000)
+            html = raw.decode("utf-8", errors="replace")
             parser.feed(html)
             if page.netloc == 'www.cbsnews.com':
                 parser.posters.extend(re.findall(r'https://assets[0-9]+[.]cbsnewsstatic[.]com/[^"<> ]+?[.]jpg',html))
@@ -161,7 +167,7 @@ def guardian_photo(article, thumbnail):
         if (page.scheme != "https" or page.netloc != "www.theguardian.com"
                 or small.netloc != "i.guim.co.uk"):
             return None
-        request = urllib.request.Request(article, headers={"User-Agent": "GMFENG News/1.0"})
+        request = urllib.request.Request(urllib.parse.quote(article, safe=":/?&=%+#@,;!$()*~"), headers={"User-Agent": "GMFENG News/1.0"})
         with urllib.request.build_opener(NoRedirect()).open(request, timeout=12) as response:
             parser = SharePhoto()
             parser.feed(response.read(800_000).decode("utf-8", errors="replace"))

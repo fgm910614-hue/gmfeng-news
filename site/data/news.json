@@ -167,14 +167,15 @@
       "source": "DW China",
       "category": "中国",
       "published": "2026-12-28T05:19:00+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-29-1017cb445a9ab725.webp",
       "score": 6.8,
       "reason": "产业监管或宏观政策变化；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中国",
       "title_zh": "川普批出口管制新法破壞美中關係 稱晶片來自「中國（台灣！）」",
-      "summary_zh": "美國國會上週無異議通過出口管制新法，川普24日曾說會簽署，27日改口表示不簽，如此一來法案將自動生效。川普並以「中國（台灣！）」描述晶片來源；據美媒消息，他甚至認為新法案會導致中國攻台「無法避免」。"
+      "summary_zh": "美國國會上週無異議通過出口管制新法，川普24日曾說會簽署，27日改口表示不簽，如此一來法案將自動生效。川普並以「中國（台灣！）」描述晶片來源；據美媒消息，他甚至認為新法案會導致中國攻台「無法避免」。",
+      "image_original": "https://static.dw.com/image/80293765_6.jpg"
     },
     {
       "id": "b2fee6cc9cfacb1c1861",
@@ -322,14 +323,15 @@
       "source": "Middle East Monitor",
       "category": "中东非洲",
       "published": "2026-12-27T17:41:31+00:00",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2023/12/GettyImages-1806078832.jpg",
+      "image": "/images/daily/2026-12-29-1e13a9a081e47431.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "以色列央行行长辞职",
-      "summary_zh": "据阿纳多卢通讯社报道，以色列央行行长阿米尔·亚龙周日决定在任职八年后辞职，距离他的第二任期结束还有近两年，他透露战争成本已接近 5000 亿谢克尔（1511 亿美元）。亚龙政府上任 17 天后，在致总理加迪·艾森科特的信中宣布了他的决定。在该银行发表的一份声明中，亚龙表示，如有必要，他愿意继续留任"
+      "summary_zh": "据阿纳多卢通讯社报道，以色列央行行长阿米尔·亚龙周日决定在任职八年后辞职，距离他的第二任期结束还有近两年，他透露战争成本已接近 5000 亿谢克尔（1511 亿美元）。亚龙政府上任 17 天后，在致总理加迪·艾森科特的信中宣布了他的决定。在该银行发表的一份声明中，亚龙表示，如有必要，他愿意继续留任",
+      "image_original": "https://www.middleeastmonitor.com/wp-content/uploads/2023/12/GettyImages-1806078832.jpg"
     },
     {
       "id": "63d9275e002106ab818e",
@@ -375,14 +377,15 @@
       "source": "Bangkok Post",
       "category": "亚洲",
       "published": "2026-12-27T23:00:00+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-29-b4c1a414e79c7478.webp",
       "score": 6.6,
       "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
       "title_zh": "央行下调 2027 年外国入境人数预测",
-      "summary_zh": "泰国央行下调了明年外国游客人数的预测，理由是与地区同行相比，泰国的旅游竞争力减弱。"
+      "summary_zh": "泰国央行下调了明年外国游客人数的预测，理由是与地区同行相比，泰国的旅游竞争力减弱。",
+      "image_original": "https://static.bangkokpost.com/media/content/dcx/2026/12/28/6357863_700.jpg"
     },
     {
       "id": "4a2c9e6cca2065bcc0dc",
@@ -428,14 +431,15 @@
       "source": "Scroll.in",
       "category": "亚洲",
       "published": "2026-12-28T06:12:07+00:00",
-      "image": "https://sc0.blr1.cdn.digitaloceanspaces.com/article/217217-thtcgqglkk-1798436937.jpg",
+      "image": "/images/daily/2026-12-29-b78386fe57a25507.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "亚洲",
       "title_zh": "更新：谢赫·哈西娜在计划返回孟加拉国之前抵达佩特拉波勒边境",
-      "summary_zh": "据报道，达卡已告诉新德里，只有通过引渡才能接回被驱逐的总理。"
+      "summary_zh": "据报道，达卡已告诉新德里，只有通过引渡才能接回被驱逐的总理。",
+      "image_original": "https://sc0.blr1.cdn.digitaloceanspaces.com/article/217217-thtcgqglkk-1798436937.jpg"
     },
     {
       "id": "a3bd1aaf46c0086bb375",
@@ -799,14 +803,15 @@
       "source": "The Washington Post World",
       "category": "全球",
       "published": "2026-12-27T20:30:00+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-29-8525b81539146428.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
       "title_zh": "古巴总统表示美国的任何袭击都是“没有道理的”",
-      "summary_zh": "总统米格尔·迪亚斯-卡内尔表示，由于猜测特朗普政府可能发起军事行动，他的国家对美国不构成威胁。"
+      "summary_zh": "总统米格尔·迪亚斯-卡内尔表示，由于猜测特朗普政府可能发起军事行动，他的国家对美国不构成威胁。",
+      "image_original": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FEWDYUUQHG7IM3EBH6AKN5I5RMA.jpg&w=1200"
     },
     {
       "id": "6c9fb4c47ca46034c536",

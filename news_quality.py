@@ -68,7 +68,7 @@ def major_obituary(title):
  """Recognize direct death reports about prominent public or business figures."""
  return bool(
   re.search(r"\b(?:dies|died|dead|passes away|passed away)\b|去世|逝世|辞世", title, re.I)
-  and not re.search(r"\b(?:CBS|company|group|university|vice) president\b",title,re.I)
+  and not re.search(r"\b(?:CBS|company|group|university|vice|board|TDB|club|association) president\b",title,re.I)
   and re.search(r"\b(?:Warren Buffett|Berkshire Hathaway|president|prime minister|pope|Nobel|legendary investor|chairman|founder)\b|巴菲特|总统|总理|教皇|诺贝尔|创始人|董事长", title, re.I)
   and not re.search(r"\b(?:rumou?r|hoax|false|if|anniversary|years? ago)\b|谣言|假消息|网传|若|周年|辟谣|去世后", title, re.I)
  )
@@ -94,6 +94,8 @@ def editorial_score(item,now=None):
   score+=1.8;reasons.append('产业监管或宏观政策变化')
  if re.search(r'holiday spirit|christmas spirit|holiday greetings|christmas message|节日问候',title,re.I):
   score-=1.6;reasons.append('节日特写')
+ if re.search(r'central bank (?:chief|governor).*?(?:step|resign)|央行行长.*辞职',title,re.I):
+  score+=1.2;reasons.append('央行领导层变动')
  if len(title)<14:score-=0.3
  if not summary:score-=0.3
  if re.search(r'(?i)\b(?:opinion|editorial|review|horoscope|celebrity gossip|live blog)\b|星座|娱乐八卦|评论文章',title):score-=1.1;reasons.append('观点或轻资讯降权')

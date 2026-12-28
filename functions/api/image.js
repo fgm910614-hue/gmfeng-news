@@ -14,7 +14,7 @@ export async function onRequestGet(context){
     try{
       const asset=path=>context.env.ASSETS.fetch(new URL(path,context.request.url).href);
       const edition=await (await asset('/data/news.json')).json();
-      const row=edition.items.find(x=>x.image_original===source.href && /^\/images\/daily\/[a-z0-9-]+\.webp$/.test(x.image));
+      const row=edition.items.find(x=>x.image_original && new URL(x.image_original,context.request.url).href===source.href && /^\/images\/daily\/[a-z0-9-]+\.webp$/.test(x.image));
       if(row){
         const copy=await asset(row.image);
         if(copy.ok && copy.headers.get('content-type')?.startsWith('image/'))return copy;

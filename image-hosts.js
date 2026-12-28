@@ -103,6 +103,8 @@ export default [
   "s.err.ee",
   "s.france24.com",
   "s.rfi.fr",
+  "sc0.blr1.cdn.digitaloceanspaces.com",
+  "static.bangkokpost.com",
   "static.dw.com",
   "static.euronews.com",
   "static.themoscowtimes.com",
