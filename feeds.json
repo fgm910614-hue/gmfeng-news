@@ -1508,6 +1508,114 @@
       "name": "德国之声 · 亚洲",
       "category": "亚洲",
       "url": "https://rss.dw.com/rdf/rss-en-asia"
+    },
+    {
+      "name": "古巴 14ymedio",
+      "url": "https://www.14ymedio.com/rss/",
+      "category": "美洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "哈瓦那时报 Havana Times",
+      "url": "https://havanatimes.org/feed/",
+      "category": "美洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "古巴 Diario de Cuba",
+      "url": "https://diariodecuba.com/rss.xml",
+      "category": "美洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "拉美 Global Voices",
+      "url": "https://globalvoices.org/-/world/latin-america/feed/",
+      "category": "美洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "西班牙国家报 · 美洲",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+      "category": "美洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "德国之声 · 西语",
+      "url": "https://rss.dw.com/rdf/rss-sp-all",
+      "category": "全球",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "法国国际广播 · 西语",
+      "url": "https://www.rfi.fr/es/rss",
+      "category": "全球",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "法国24台 · 西语",
+      "url": "https://www.france24.com/es/rss",
+      "category": "全球",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "肯尼亚 Capital News",
+      "url": "https://www.capitalfm.co.ke/news/feed/",
+      "category": "中东非洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "乌干达 Nile Post",
+      "url": "https://nilepost.co.ug/feed",
+      "category": "中东非洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "菲律宾 Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "category": "亚洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "澳洲 Crikey",
+      "url": "https://www.crikey.com.au/feed/",
+      "category": "大洋洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "美国 The Hill",
+      "url": "https://thehill.com/feed/",
+      "category": "美洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "美国 Axios",
+      "url": "https://api.axios.com/feed/",
+      "category": "美洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "联合国新闻 · 西语",
+      "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+      "category": "全球",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "中东 The Cradle",
+      "url": "https://thecradle.co/feed/",
+      "category": "中东非洲",
+      "lens": "地方与区域"
+    },
+    {
+      "name": "欧洲 Euronews 西语",
+      "url": "https://es.euronews.com/rss?level=theme&name=news",
+      "category": "全球",
+      "lens": "综合媒体"
+    },
+    {
+      "name": "台湾公视新闻",
+      "url": "https://news.pts.org.tw/xml/newsfeed.xml",
+      "category": "中国",
+      "lens": "地方与区域"
     }
   ]
 }

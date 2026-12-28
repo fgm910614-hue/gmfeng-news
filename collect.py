@@ -246,7 +246,17 @@ def balanced_pick(items, limit):
         item["region"] = region
         pools[region].append(item)
     # Reserve a few places for major developments before filling regional targets.
-    chosen = list(items[:min(5, limit)])
+    # Keep several angles but avoid displacing other regions with one breaking story.
+    def cuba(row):
+        return re.search(r'\bcuba(?:n)?\b|havana|la habana|古巴|哈瓦那',row['title'],re.I)
+    chosen = []
+    for row in items:
+        if len(chosen)>=min(5,limit):break
+        if cuba(row) and sum(bool(cuba(x)) for x in chosen)>=2:continue
+        chosen.append(row)
+    if any(cuba(x) for x in chosen) and len(chosen)<limit:
+        local=next((x for x in items if x not in chosen and cuba(x) and x['source'] in {'哈瓦那时报 Havana Times','古巴 14ymedio','古巴 Diario de Cuba'} and priority_score(x)>=5),None)
+        if local:chosen.append(local)
     from collections import Counter
 
     def publisher(item):
@@ -270,7 +280,8 @@ def balanced_pick(items, limit):
                 lens = SOURCE_LENS.get(x['source'])
                 # Only break close contests; never change the displayed score.
                 bonus = 0.45 if not repeats and lenses[lens] < DIVERSITY_TARGETS.get(lens, 0) else 0
-                return (priority_score(x) + bonus - min(2, 0.85 * repeats), -repeats, x["published"])
+                saturation = 5 if cuba(x) and sum(bool(cuba(y)) for y in chosen)>=6 else 0
+                return (priority_score(x) - saturation + bonus - min(2, 0.85 * repeats), -repeats, x["published"])
             story = max(remaining, key=priority)
             remaining.remove(story)
             counts[publisher(story)] += 1

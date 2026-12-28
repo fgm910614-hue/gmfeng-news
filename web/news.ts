@@ -16,7 +16,8 @@ const geography:{r:string;p:string;re:RegExp}[]=[
 {r:'亚洲',p:'日本',re:/\bjapan|tokyo|日本|东京/i},{r:'亚洲',p:'韩国',re:/south korea|韩国|韓國/i},{r:'亚洲',p:'东南亚',re:/singapore|傅海燕|indonesia|malaysia|najib|simba|新加坡|印尼|马来西亚|納吉|纳吉/i},{r:'亚洲',p:'印度',re:/\bindia\b|印度/i},
 {r:'欧洲',p:'欧洲',re:/\buk\b|britain|british|france|french|german|lithuania|ukraine|russia|turk|欧洲|英国|法国|立陶宛|俄罗斯|俄乌|俄军|乌克兰|土耳其/i},
 {r:'美洲',p:'美国',re:/\bus\b|\bu\.s\.|united states|trump|biden|hegseth|massie|white house|american|musk|美国|特朗普|拜登|赫格塞思|马斯克/i},
-{r:'美洲',p:'拉丁美洲',re:/argentina|milei|brazil|阿根廷|米莱|巴西/i},
+{r:'美洲',p:'古巴',re:/\bcuba(?:n)?\b|havana|la habana|古巴|哈瓦那/i},
+{r:'美洲',p:'拉丁美洲',re:/argentina|milei|brazil|venezuela|colombia|ecuador|mexico|caribbean|haiti|jamaica|chile|panama|委内瑞拉|墨西哥|加勒比|巴拿马|阿根廷|米莱|巴西/i},
 {r:'中东与非洲',p:'中东',re:/iran|gaza|qatar|israel|egypt|abu dhabi|uae|阿布扎比|阿联酋|伊朗|加沙|卡塔尔|以色列|埃及/i},
 {r:'中东与非洲',p:'非洲',re:/south africa|\banc\b|senegal|uganda|ethiopia|埃塞俄比亚|南非|非国大/i},
 {r:'大洋洲',p:'澳大利亚',re:/victoria|darwin|australia|北领地|维州|维多利亚|达尔文|澳大利亚/i},{r:'大洋洲',p:'新西兰',re:/new zealand|新西兰/i}
@@ -47,6 +48,11 @@ const t=lower(n); // Keep policy effects and distinct opinion angles as separate
 if(/commentary|opinion|分析：|评论：|may test|gpu|supplies/.test(t))return '';
 // Match a specific development, not merely the conflict or countries.
 const h=n.title.toLowerCase();
+if(/cuba|havana|古巴|哈瓦那/.test(t)&&/trump|特朗普|川普|美国|美國|\bu\.?s\.?\b|estados unidos/.test(t)){
+ if(/(?:sever|break|cut|end)\w* diplomatic (?:relations|ties)|断交|斷交|断绝外交|rompe relaciones diplomáticas/.test(t)&&!/could|might|可能|呼吁/.test(t))return 'cuba-us-diplomatic-break';
+ if(/defends?|defending|辩护/.test(t)&&/airstrikes?|strikes|空袭/.test(t)&&/trump|特朗普/.test(t))return 'trump-cuba-strike-defense';
+}
+
 if(/trump|川普|特朗普/.test(t)&&/chip|芯片|晶片/.test(t)&&/export|controls?|curbs|chip bill|出口管制|限制/.test(t)&&/won.t sign|refuses? to sign|will not (?:sign|veto)|allow.*(?:passage|become law)|不會簽署|不会签署|不否决/.test(t))return 'us-chip-unsigned-passage';
 if(/jayakumar/.test(h)&&/sabarimala/.test(h)&&/dies|died/.test(h))return 'jayakumar-death';
 if(/israel/.test(h)&&/central bank/.test(h)&&/chief|governor/.test(h)&&/steps? down|resigns?/.test(h))return 'israel-central-bank-resignation';
@@ -69,7 +75,7 @@ export function buildEvents(input:Raw[]):Event[]{const groups:{key:string;rows:R
 return groups.map(g=>{g.rows.sort((a,b)=>Date.parse(b.published)-Date.parse(a.published));const primary=g.rows[0];const edit=editorialFor(primary);const locs=g.rows.map(locate);const regions=[...new Set(locs.flatMap(x=>x.regions))].filter(x=>x!=='跨地区');const t=g.rows.map(lower).join(' ');const cat=topic(primary);const transition = /(?:resigns?|resigned|steps down|辞任|辭任)/i.test(t) && /(?:CEO|chief executive|首席执行官|執行長)/i.test(t);const obituary=!/\b(?:CBS|company|group|university|vice|board|TDB|club|association) president\b/i.test(primary.title)&&/\b(?:dies|died|dead|passes away|passed away)\b|去世|逝世|辞世/i.test(primary.title)&&/\b(?:Warren Buffett|Berkshire Hathaway|president|prime minister|pope|Nobel|legendary investor|chairman|founder)\b|巴菲特|总统|总理|教皇|诺贝尔|创始人|董事长/i.test(primary.title)&&!/\b(?:rumou?r|hoax|false|if|anniversary|years? ago)\b|谣言|假消息|网传|若|周年|辟谣|去世后/i.test(primary.title);const monetary=g.key==='israel-central-bank-resignation';const policy=g.key==='us-chip-unsigned-passage'||g.key==='china-chip-countermeasure'||/export controls?|tariffs?|出口管制|关税/.test(t)||g.key==='us-chip-export-signing'||g.key==='us-china-trade-extension';
 const crisis=/earthquake|地震|flood|洪水|暴雨|台风|typhoon/.test(t)&&/death toll|killed|dead\b|trapped|死亡|遇难|被困/.test(t);
 const routine=/exchange rates?|foreign currency rates|holiday greetings|merry christmas|今日外币汇率|圣诞祝福/.test(t);
-const majorConflict=['iraq-kuwait-base-claim','ru-ua-mutual-truce-claims'].includes(g.key);
+const majorConflict=/air ?strikes?|military strikes?|bombardment|空袭|空襲|军事打击|军事袭击|轰炸|断交|斷交|severs? diplomatic|breaks? diplomatic/.test(t)||['iraq-kuwait-base-claim','ru-ua-mutual-truce-claims'].includes(g.key);
 const publicImpact=monetary?3.5:majorConflict?3.9:routine?1.2:crisis?4:policy?3.7:obituary?3.8:transition?3.7:/\b(?:war|military|invasion|ceasefire)\b|战争|会谈|talks|爆炸|blast|explosion|flood|洪水|暴雨|impeach|弹劾|election|选举/.test(t)?3.7:/policy|政府|议员|hospital|医院|climate|气候|funding|拨款/.test(t)?3.1:2.3;const breadth=monetary?2.1:majorConflict?2.6:routine?1.1:crisis?2.3:policy?2.7:obituary?2.6:regions.length>1?2.6:/national|全国|总统|president|\bwar\b|战争|climate|气候|nvidia|英伟达/.test(t)?2.1:1.4;const lasting=monetary?1.8:majorConflict?1.8:routine?0.6:policy||crisis?1.9:obituary?1.8:transition?1.9:/\b(?:war|military|invasion|ceasefire)\b|战争|会谈|talks|policy|政策|climate|气候|election|选举|hospital|医院|education|教育|\bai\b|人工智能|议案|频谱/.test(t)?1.8:1.1;const media=new Set(g.rows.map(n=>n.source.startsWith('BBC')?'BBC':n.source.startsWith('Guardian')?'Guardian':n.source.startsWith('SCMP')?'SCMP':n.source.startsWith('CNA')?'CNA':n.source.startsWith('ABC')?'ABC':n.source.replace(/ (English|All)$/, ''))).size;const cross=media>=4?1:media>=2?.7:.2;const dimensions=[{label:'公共影响',value:publicImpact,max:4,reason:crisis?'灾害已涉及人员伤亡或被困':policy?'跨境贸易与出口管制政策':routine?'例行信息或节日问候':'生命安全、公共政策及公共服务的影响程度'},{label:'影响范围',value:breadth,max:3,reason:crisis?'灾害影响当地居民及救援人员':'标题涉及的地区与受影响群体；不按媒体所在地判断'},{label:'持续影响',value:lasting,max:2,reason:'政策、冲突、气候与技术等长期影响线索'},{label:'报道广度',value:cross,max:1,reason:`${media} 家媒体的报道；不代表独立证实`}];
 const photos = g.rows.map(row => ({
   url: (localImages as Record<string,string>)[row.id] || row.image,

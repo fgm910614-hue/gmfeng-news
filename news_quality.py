@@ -14,7 +14,7 @@ PLACES = {
  '中国': r'(?<![a-z])(?:china|chinese|hong kong|taiwan|macau|beijing|shanghai|shenzhen)(?![a-z])|中国|香港|台湾|澳门|北京|上海|深圳|广州',
  '亚洲': r'(?<![a-z])(?:japan|japanese|south korea|north korea|korean|india|indian|singapore|thailand|thai|vietnam|indonesia|malaysia|philippines|pakistan|bangladesh|myanmar|nepal|asia|asean)(?![a-z])|日本|韩国|朝鲜|印度|新加坡|泰国|越南|印尼|马来西亚|菲律宾|巴基斯坦|孟加拉|缅甸|亚洲|东盟',
  '欧洲': r'(?<![a-z])(?:europe|european union|eu leaders|britain|british|uk|england|france|french|germany|german|italy|italian|spain|spanish|ukraine|ukrainian|russia|russian|poland|turkey|turkish)(?![a-z])|欧洲|欧盟|英国|法国|德国|意大利|西班牙|乌克兰|俄罗斯|波兰|土耳其',
- '美洲': r'(?<![a-z])(?:united states|u\.s\.|usa|american|america|white house|washington|canada|canadian|mexico|mexican|brazil|brazilian|argentina|argentine|latin america|colombia|chile|peru)(?![a-z])|美国|白宫|加拿大|墨西哥|巴西|阿根廷|拉美|哥伦比亚|智利|秘鲁',
+ '美洲': r'(?<![a-z])(?:united states|u\.s\.|usa|american|america|white house|washington|canada|canadian|mexico|mexican|brazil|brazilian|argentina|argentine|latin america|colombia|chile|peru|cuba|cuban|havana|caribbean|haiti|jamaica|venezuela|ecuador|bolivia|uruguay|paraguay|panama|costa rica|la habana)(?![a-z])|美国|白宫|加拿大|墨西哥|巴西|阿根廷|拉美|哥伦比亚|智利|秘鲁|古巴|哈瓦那|加勒比|海地|牙买加|委内瑞拉|巴拿马',
  '中东非洲': r'(?<![a-z])(?:middle east|africa|african|israel|israeli|gaza|palestin|iran|iranian|saudi|syria|syrian|lebanon|iraq|yemen|egypt|egyptian|nigeria|kenya|south africa|sudan)(?![a-z])|中东|非洲|以色列|加沙|巴勒斯坦|伊朗|沙特|叙利亚|黎巴嫩|伊拉克|也门|埃及|尼日利亚|肯尼亚|南非|苏丹',
  '大洋洲': r'(?<![a-z])(?:australia|australian|new zealand|zealand|oceania|fiji|papua new guinea)(?![a-z])|澳大利亚|新西兰|大洋洲|斐济|巴布亚新几内亚',
 }
@@ -96,6 +96,8 @@ def editorial_score(item,now=None):
   score-=1.6;reasons.append('节日特写')
  if re.search(r'central bank (?:chief|governor).*?(?:step|resign)|央行行长.*辞职',title,re.I):
   score+=1.2;reasons.append('央行领导层变动')
+ if re.search(r'air ?strikes?|military strikes?|bombardment|空袭|空襲|军事打击|军事袭击|轰炸|斷交|断交|(?:breaks?|severs?|cuts?) diplomatic (?:relations|ties)|bombardeos?|rompe relaciones diplomáticas',title,re.I):
+  score+=2.6;reasons.append('军事行动或外交关系重大变化')
  if len(title)<14:score-=0.3
  if not summary:score-=0.3
  if re.search(r'(?i)\b(?:opinion|editorial|review|horoscope|celebrity gossip|live blog)\b|星座|娱乐八卦|评论文章',title):score-=1.1;reasons.append('观点或轻资讯降权')
