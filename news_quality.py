@@ -167,3 +167,46 @@ def polish_zh_title(title):
  s=re.sub(r'\s+([，。！？：；])',r'\1',s)
  s=re.sub(r'([，。！？：；])\1+',r'\1',s)
  return s
+
+# Compare the full candidate pool, not just the 50 front-page slots.
+ANGLE_KEYS = [
+ (r'chip(?:s)?|semiconductor|芯片|晶片|半导体',r'curbs?|export controls?|restrictions?|出口管制|出口限制|芯片限制'),
+ (r'\bcuba[n]?s?\b|havana|古巴|哈瓦那',r'air ?strikes?|attack|bombard|military|diplomatic ties|空袭|空襲|军事打击|断交|袭击'),
+ (r'ukrain|kyiv|乌克兰|烏克蘭',r'missile|strike|air raid|导弹|空袭|袭击'),
+ (r'gaza|加沙|加薩',r'death toll|killed|死亡人数|丧生'),
+]
+def perspective_keys(x):
+ text=(x['title']+' '+(x.get('title_zh') or '')).lower()
+ topics={i for i,(a,b) in enumerate(ANGLE_KEYS) if re.search(a,text) and re.search(b,text)}
+ words={w for w in tokens(text) if len(w)>=4 and not w.isnumeric()}
+ for chunk in re.findall(r'[一-鿿]{4,}',text):
+  words.update(chunk[i:i+4] for i in range(len(chunk)-3))
+ return topics,words
+
+def attach_coverage(items,candidates):
+ from datetime import datetime
+ def desk(row):
+  host=urlsplit(row['url']).hostname or ''
+  return re.sub(r'^(www|en|english|news)\.', '',host)
+ pool=[(x,*perspective_keys(x),normalize_url(x['url']),desk(x),datetime.fromisoformat(x['published'])) for x in candidates if x['url'].startswith('https://')]
+ extra={}
+ for item in items:
+  keys,words=perspective_keys(item)
+  when=datetime.fromisoformat(item['published'])
+  matches=[]
+  for x,k,w,url,host,date in pool:
+   if host==desk(item) or x['source']==item['source'] or abs((date-when).total_seconds())>48*3600:continue
+   common=words&w
+   direct=duplicate_reason(item,x)
+   if direct=='same_url':continue
+   if not direct and not keys&k and not (len(common)>=3 and len(common)/len(words|w)>=.32):continue
+   matches.append(((bool(direct),len(common),date),x,url,host))
+  seen=set();coverage=[]
+  for (direct,_,_),x,url,host in sorted(matches,key=lambda m:m[0],reverse=True):
+   if host in seen or url in seen or x['source'] in seen:continue
+   seen.update([host,url,x['source']])
+   row=extra.setdefault(url,{k:x[k] for k in ('title','url','source','published','title_zh') if k in x})
+   coverage.append({'direct':direct,'report':row})
+   if len(coverage)==5:break
+  item['coverage']=coverage
+ return [v for v in extra.values() if not v.get('title_zh')]

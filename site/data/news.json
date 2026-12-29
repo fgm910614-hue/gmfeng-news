@@ -15,7 +15,59 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
       "title_zh": "美国对古巴的袭击实时更新：特朗普表示，古巴资助了“黑人生命也是命”运动；古巴领导人誓言在美国空袭后不会投降",
-      "summary_zh": "联合国安理会否认特朗普对美国构成直接军事威胁的说法，但仍将就古巴问题举行紧急会议"
+      "summary_zh": "联合国安理会否认特朗普对美国构成直接军事威胁的说法，但仍将就古巴问题举行紧急会议",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "How US pressure on Cuba escalated to military strikes",
+            "url": "https://www.tbsnews.net/explainer/how-us-pressure-cuba-escalated-military-strikes-1645921",
+            "source": "The Business Standard Bangladesh",
+            "published": "2026-12-29T05:45:00+00:00",
+            "title_zh": "美国对古巴的压力如何升级为军事打击"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Rush Hour: US launches military strike on Cuba, Hasina fails to enter Bangladesh and more",
+            "url": "https://scroll.in/latest/1098030/rush-hour-us-launches-military-strike-on-cuba-hasina-fails-to-enter-bangladesh-and-more?utm_source=rss&utm_medium=public",
+            "source": "Scroll.in",
+            "published": "2026-12-28T13:32:56+00:00",
+            "title_zh": "高峰时间：美国对古巴发动军事打击、哈西娜未能进入孟加拉国等"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
+            "url": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
+            "source": "加纳 · MyJoyOnline",
+            "published": "2026-12-28T22:49:00+00:00",
+            "title_zh": "“这是炸弹，不是雷声”：国内外古巴人对美国袭击的反应"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
+            "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+            "source": "RFI 中文",
+            "published": "2026-12-28T21:27:44+00:00",
+            "title_zh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Cuba Breaks Diplomatic Relations with the United States",
+            "url": "https://havanatimes.org/news/cuba-breaks-diplomatic-relations-with-the-united-states/",
+            "source": "哈瓦那时报 Havana Times",
+            "published": "2026-12-28T15:31:01+00:00",
+            "title_zh": "古巴宣布与美国断交"
+          }
+        }
+      ]
     },
     {
       "id": "f34a8567360cee2ac090",
@@ -33,7 +85,59 @@
       "region": "美洲",
       "title_zh": "美国对古巴的压力如何升级为军事打击",
       "summary_zh": "这次袭击标志着自 1961 年猪湾入侵以来美国首次对古巴进行直接军事袭击。",
-      "image_original": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/03/18/cuba_power_outage_blackout.jpg"
+      "image_original": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/03/18/cuba_power_outage_blackout.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Rush Hour: US launches military strike on Cuba, Hasina fails to enter Bangladesh and more",
+            "url": "https://scroll.in/latest/1098030/rush-hour-us-launches-military-strike-on-cuba-hasina-fails-to-enter-bangladesh-and-more?utm_source=rss&utm_medium=public",
+            "source": "Scroll.in",
+            "published": "2026-12-28T13:32:56+00:00",
+            "title_zh": "高峰时间：美国对古巴发动军事打击、哈西娜未能进入孟加拉国等"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "U.S. attack on Cuba LIVE updates: Cuba financed Black Lives Matter, says Trump; Cuban leaders vow no surrender after U.S. airstrikes",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2026-12-29T06:24:58+00:00",
+            "title_zh": "美国对古巴的袭击实时更新：特朗普表示，古巴资助了“黑人生命也是命”运动；古巴领导人誓言在美国空袭后不会投降"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Cuba Breaks Diplomatic Relations with the United States",
+            "url": "https://havanatimes.org/news/cuba-breaks-diplomatic-relations-with-the-united-states/",
+            "source": "哈瓦那时报 Havana Times",
+            "published": "2026-12-28T15:31:01+00:00",
+            "title_zh": "古巴宣布与美国断交"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美國空襲古巴 民眾盼改變也憂局勢失控",
+            "url": "https://www.cna.com.tw/news/aopl/202612290111.aspx",
+            "source": "中央社",
+            "published": "2026-12-29T05:02:28+00:00",
+            "title_zh": "美國空襲古巴 民眾盼改變也憂局勢失控"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
+            "url": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
+            "source": "加纳 · MyJoyOnline",
+            "published": "2026-12-28T22:49:00+00:00",
+            "title_zh": "“这是炸弹，不是雷声”：国内外古巴人对美国袭击的反应"
+          }
+        }
+      ]
     },
     {
       "id": "e278a9d2c790233fb566",
@@ -50,7 +154,59 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
       "title_zh": "美國空襲古巴 民眾盼改變也憂局勢失控",
-      "summary_zh": "（中央社哈瓦那/邁阿密28日綜合外電報導）美國總統川普下令空襲古巴後，當地民眾反應不一，有人對可能帶來的改變抱持審慎樂觀，也有人擔心美國再度攻擊或古巴政府強制徵兵。面對川普揚言可能「一路打到底」，古巴領導階層矢言絕不向美國屈服。"
+      "summary_zh": "（中央社哈瓦那/邁阿密28日綜合外電報導）美國總統川普下令空襲古巴後，當地民眾反應不一，有人對可能帶來的改變抱持審慎樂觀，也有人擔心美國再度攻擊或古巴政府強制徵兵。面對川普揚言可能「一路打到底」，古巴領導階層矢言絕不向美國屈服。",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "U.S. attack on Cuba LIVE updates: Cuba financed Black Lives Matter, says Trump; Cuban leaders vow no surrender after U.S. airstrikes",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2026-12-29T06:24:58+00:00",
+            "title_zh": "美国对古巴的袭击实时更新：特朗普表示，古巴资助了“黑人生命也是命”运动；古巴领导人誓言在美国空袭后不会投降"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "How US pressure on Cuba escalated to military strikes",
+            "url": "https://www.tbsnews.net/explainer/how-us-pressure-cuba-escalated-military-strikes-1645921",
+            "source": "The Business Standard Bangladesh",
+            "published": "2026-12-29T05:45:00+00:00",
+            "title_zh": "美国对古巴的压力如何升级为军事打击"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
+            "url": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
+            "source": "加纳 · MyJoyOnline",
+            "published": "2026-12-28T22:49:00+00:00",
+            "title_zh": "“这是炸弹，不是雷声”：国内外古巴人对美国袭击的反应"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
+            "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+            "source": "RFI 中文",
+            "published": "2026-12-28T21:27:44+00:00",
+            "title_zh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "La represión interna, la primera respuesta del régimen cubano al bombardeo estadounidense",
+            "url": "https://www.14ymedio.com/cuba/represion-interna-primera-respuesta-regimen-cubano-bombardeo-ee-uu_1_1135068.html",
+            "source": "古巴 14ymedio",
+            "published": "2026-12-28T19:50:27+00:00",
+            "title_zh": "内部镇压，古巴政权对美国轰炸的第一反应"
+          }
+        }
+      ]
     },
     {
       "id": "b169e6aea8348212e3d5",
@@ -67,7 +223,39 @@
       "region_confidence": "地区未确定",
       "region": "其他",
       "title_zh": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？",
-      "summary_zh": "美國總統川普（Donald Trump）表態將放手讓更嚴厲的先進 AI 晶片對中出口管制生效，引發 AI 概念 […]"
+      "summary_zh": "美國總統川普（Donald Trump）表態將放手讓更嚴厲的先進 AI 晶片對中出口管制生效，引發 AI 概念 […]",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "What to know about how new U.S. chip export controls may affect China and the world",
+            "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+            "source": "PBS NewsHour",
+            "published": "2026-12-28T22:56:48+00:00",
+            "title_zh": "关于美国新的芯片出口管制可能如何影响中国和世界，您需要了解什么"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Are US chip curbs helping China’s suppliers get better?",
+            "url": "https://asiatimes.com/2026/12/are-us-chip-curbs-helping-chinas-suppliers-get-better/",
+            "source": "Asia Times",
+            "published": "2026-12-29T05:55:09+00:00",
+            "title_zh": "美国芯片限制是否有助于中国供应商变得更好？"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+            "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+            "source": "CNBC World",
+            "published": "2026-12-29T04:42:42+00:00",
+            "title_zh": "美国更严格的芯片限制令华盛顿和北京的贸易休战面临考验"
+          }
+        }
+      ]
     },
     {
       "id": "dbfd5a5f54ff35d4f68a",
@@ -85,7 +273,8 @@
       "region": "欧洲",
       "title_zh": "乌克兰有望在近五年内连接大部分可再生能源",
       "summary_zh": "预计该国将增加足够的新风能和太阳能项目，为近 200 万户家庭供电 行业数据显示，乌克兰有望在 2026 年连接更多的可再生能源容量，这将是自近五年前俄罗斯全面入侵以来的任何一年。这个饱受战争蹂躏的国家预计今年将增加足够的新风能和太阳能项目，为乌克兰近 200 万户家庭供电，因为该国正在竞相更换能源基础设施。",
-      "image_original": "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=a5f9785f8ccdc402e028ad6478e5ca6b"
+      "image_original": "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=a5f9785f8ccdc402e028ad6478e5ca6b",
+      "coverage": []
     },
     {
       "id": "e5138330138b5c861689",
@@ -103,7 +292,59 @@
       "region": "美洲",
       "title_zh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
       "summary_zh": "美国对古巴首都哈瓦那发动军事打击周一(12月28日）遭到国际社会广泛谴责。在中俄要求下，联合国安理会将于周二召开紧急会议；法国总统马克龙谴责美国军事行动违反国际法，联合国呼吁缓和局势，通过外交途径解决争端。",
-      "image_original": "https://s.rfi.fr/media/display/8225d306-0305-11f2-84cf-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+      "image_original": "https://s.rfi.fr/media/display/8225d306-0305-11f2-84cf-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "U.S. attack on Cuba LIVE updates: Cuba financed Black Lives Matter, says Trump; Cuban leaders vow no surrender after U.S. airstrikes",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2026-12-29T06:24:58+00:00",
+            "title_zh": "美国对古巴的袭击实时更新：特朗普表示，古巴资助了“黑人生命也是命”运动；古巴领导人誓言在美国空袭后不会投降"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "How US pressure on Cuba escalated to military strikes",
+            "url": "https://www.tbsnews.net/explainer/how-us-pressure-cuba-escalated-military-strikes-1645921",
+            "source": "The Business Standard Bangladesh",
+            "published": "2026-12-29T05:45:00+00:00",
+            "title_zh": "美国对古巴的压力如何升级为军事打击"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美國空襲古巴 民眾盼改變也憂局勢失控",
+            "url": "https://www.cna.com.tw/news/aopl/202612290111.aspx",
+            "source": "中央社",
+            "published": "2026-12-29T05:02:28+00:00",
+            "title_zh": "美國空襲古巴 民眾盼改變也憂局勢失控"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
+            "url": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
+            "source": "加纳 · MyJoyOnline",
+            "published": "2026-12-28T22:49:00+00:00",
+            "title_zh": "“这是炸弹，不是雷声”：国内外古巴人对美国袭击的反应"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "La represión interna, la primera respuesta del régimen cubano al bombardeo estadounidense",
+            "url": "https://www.14ymedio.com/cuba/represion-interna-primera-respuesta-regimen-cubano-bombardeo-ee-uu_1_1135068.html",
+            "source": "古巴 14ymedio",
+            "published": "2026-12-28T19:50:27+00:00",
+            "title_zh": "内部镇压，古巴政权对美国轰炸的第一反应"
+          }
+        }
+      ]
     },
     {
       "id": "2ec1340d37ed97eb7b0f",
@@ -120,7 +361,8 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
       "title_zh": "GDP 下滑后巴西通胀率突破 5%",
-      "summary_zh": "巴西第三季度经济萎缩 0.4%，而关键通胀指标升至 5.08%，汽油税削减将于 12 月 31 日结束。 《里约时报》率先报道了 GDP 下滑后巴西通胀率升至 5% 的消息。"
+      "summary_zh": "巴西第三季度经济萎缩 0.4%，而关键通胀指标升至 5.08%，汽油税削减将于 12 月 31 日结束。 《里约时报》率先报道了 GDP 下滑后巴西通胀率升至 5% 的消息。",
+      "coverage": []
     },
     {
       "id": "a47ac396a5bfc4054c8d",
@@ -137,7 +379,39 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
       "title_zh": "美国更严格的芯片限制令华盛顿和北京的贸易休战面临考验",
-      "summary_zh": "这项出口管制立法是在华盛顿和北京之间的贸易休战延长六个月后出台的。"
+      "summary_zh": "这项出口管制立法是在华盛顿和北京之间的贸易休战延长六个月后出台的。",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Are US chip curbs helping China’s suppliers get better?",
+            "url": "https://asiatimes.com/2026/12/are-us-chip-curbs-helping-chinas-suppliers-get-better/",
+            "source": "Asia Times",
+            "published": "2026-12-29T05:55:09+00:00",
+            "title_zh": "美国芯片限制是否有助于中国供应商变得更好？"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "What to know about how new U.S. chip export controls may affect China and the world",
+            "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+            "source": "PBS NewsHour",
+            "published": "2026-12-28T22:56:48+00:00",
+            "title_zh": "关于美国新的芯片出口管制可能如何影响中国和世界，您需要了解什么"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？",
+            "url": "https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy/",
+            "source": "科技新报",
+            "published": "2026-12-29T06:40:14+00:00",
+            "title_zh": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？"
+          }
+        }
+      ]
     },
     {
       "id": "0857c61224c66084fee4",
@@ -155,7 +429,8 @@
       "region": "中东非洲",
       "title_zh": "美军打击可能试图在霍尔木兹海峡“布雷”的伊朗海上无人机",
       "summary_zh": "美国军方表示，周一对一架可能试图“在霍尔木兹海峡布雷”的伊朗海上无人机进行了袭击。美国中央司令部（Centcom）周一晚上在社交平台 X 上发帖称，其“部队摧毁了一架涉嫌试图……的伊朗海上无人机”。",
-      "image_original": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26218279325196-e1788366028558.jpg?w=900"
+      "image_original": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26218279325196-e1788366028558.jpg?w=900",
+      "coverage": []
     },
     {
       "id": "afe0df369208dc7af631",
@@ -173,7 +448,39 @@
       "region": "中国",
       "title_zh": "关于美国新的芯片出口管制可能如何影响中国和世界，您需要了解什么",
       "summary_zh": "新措施在国会参众两院以压倒性多数通过后将于 1 月 1 日成为法律，但唐纳德·特朗普总统并未签署该法案。",
-      "image_original": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-17T231408Z_1912828925_RC2M6KA5I6G3_RTRMADP_3_NVIDIA-CHINA-1024x683.jpg"
+      "image_original": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-17T231408Z_1912828925_RC2M6KA5I6G3_RTRMADP_3_NVIDIA-CHINA-1024x683.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？",
+            "url": "https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy/",
+            "source": "科技新报",
+            "published": "2026-12-29T06:40:14+00:00",
+            "title_zh": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Are US chip curbs helping China’s suppliers get better?",
+            "url": "https://asiatimes.com/2026/12/are-us-chip-curbs-helping-chinas-suppliers-get-better/",
+            "source": "Asia Times",
+            "published": "2026-12-29T05:55:09+00:00",
+            "title_zh": "美国芯片限制是否有助于中国供应商变得更好？"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+            "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+            "source": "CNBC World",
+            "published": "2026-12-29T04:42:42+00:00",
+            "title_zh": "美国更严格的芯片限制令华盛顿和北京的贸易休战面临考验"
+          }
+        }
+      ]
     },
     {
       "id": "0b1828f2e3af114c775e",
@@ -190,7 +497,59 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
       "title_zh": "古巴宣布与美国断交",
-      "summary_zh": "据《哈瓦那时报》报道，古巴政府于当地时间周一宣布与美国断绝外交关系。"
+      "summary_zh": "据《哈瓦那时报》报道，古巴政府于当地时间周一宣布与美国断绝外交关系。",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "U.S. attack on Cuba LIVE updates: Cuba financed Black Lives Matter, says Trump; Cuban leaders vow no surrender after U.S. airstrikes",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2026-12-29T06:24:58+00:00",
+            "title_zh": "美国对古巴的袭击实时更新：特朗普表示，古巴资助了“黑人生命也是命”运动；古巴领导人誓言在美国空袭后不会投降"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "How US pressure on Cuba escalated to military strikes",
+            "url": "https://www.tbsnews.net/explainer/how-us-pressure-cuba-escalated-military-strikes-1645921",
+            "source": "The Business Standard Bangladesh",
+            "published": "2026-12-29T05:45:00+00:00",
+            "title_zh": "美国对古巴的压力如何升级为军事打击"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Rush Hour: US launches military strike on Cuba, Hasina fails to enter Bangladesh and more",
+            "url": "https://scroll.in/latest/1098030/rush-hour-us-launches-military-strike-on-cuba-hasina-fails-to-enter-bangladesh-and-more?utm_source=rss&utm_medium=public",
+            "source": "Scroll.in",
+            "published": "2026-12-28T13:32:56+00:00",
+            "title_zh": "高峰时间：美国对古巴发动军事打击、哈西娜未能进入孟加拉国等"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美國空襲古巴 民眾盼改變也憂局勢失控",
+            "url": "https://www.cna.com.tw/news/aopl/202612290111.aspx",
+            "source": "中央社",
+            "published": "2026-12-29T05:02:28+00:00",
+            "title_zh": "美國空襲古巴 民眾盼改變也憂局勢失控"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
+            "url": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
+            "source": "加纳 · MyJoyOnline",
+            "published": "2026-12-28T22:49:00+00:00",
+            "title_zh": "“这是炸弹，不是雷声”：国内外古巴人对美国袭击的反应"
+          }
+        }
+      ]
     },
     {
       "id": "1e083e956582bf8c021d",
@@ -207,7 +566,59 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中东非洲",
       "title_zh": "“这是炸弹，不是雷声”：国内外古巴人对美国袭击的反应",
-      "summary_zh": "几十年来，生活在这个共产主义岛屿上的古巴人一直被政府警告，要为美国可能发动的袭击做好准备。但自 1961 年猪湾事件以来，美国没有对该国采取直接军事行动。相反，经济压力、制裁以及最近几乎完全的石油封锁是[...]"
+      "summary_zh": "几十年来，生活在这个共产主义岛屿上的古巴人一直被政府警告，要为美国可能发动的袭击做好准备。但自 1961 年猪湾事件以来，美国没有对该国采取直接军事行动。相反，经济压力、制裁以及最近几乎完全的石油封锁是[...]",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "U.S. attack on Cuba LIVE updates: Cuba financed Black Lives Matter, says Trump; Cuban leaders vow no surrender after U.S. airstrikes",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2026-12-29T06:24:58+00:00",
+            "title_zh": "美国对古巴的袭击实时更新：特朗普表示，古巴资助了“黑人生命也是命”运动；古巴领导人誓言在美国空袭后不会投降"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "How US pressure on Cuba escalated to military strikes",
+            "url": "https://www.tbsnews.net/explainer/how-us-pressure-cuba-escalated-military-strikes-1645921",
+            "source": "The Business Standard Bangladesh",
+            "published": "2026-12-29T05:45:00+00:00",
+            "title_zh": "美国对古巴的压力如何升级为军事打击"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美國空襲古巴 民眾盼改變也憂局勢失控",
+            "url": "https://www.cna.com.tw/news/aopl/202612290111.aspx",
+            "source": "中央社",
+            "published": "2026-12-29T05:02:28+00:00",
+            "title_zh": "美國空襲古巴 民眾盼改變也憂局勢失控"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
+            "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+            "source": "RFI 中文",
+            "published": "2026-12-28T21:27:44+00:00",
+            "title_zh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "La represión interna, la primera respuesta del régimen cubano al bombardeo estadounidense",
+            "url": "https://www.14ymedio.com/cuba/represion-interna-primera-respuesta-regimen-cubano-bombardeo-ee-uu_1_1135068.html",
+            "source": "古巴 14ymedio",
+            "published": "2026-12-28T19:50:27+00:00",
+            "title_zh": "内部镇压，古巴政权对美国轰炸的第一反应"
+          }
+        }
+      ]
     },
     {
       "id": "bfcc77be8e6897045c58",
@@ -224,7 +635,8 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "特朗普的液化天然气计划将伊拉克拉出伊朗的轨道",
-      "summary_zh": "2022 年 2 月 24 日俄罗斯入侵乌克兰后，液化天然气 (LNG) 已成为世界头号紧急能源供应，而美国总统唐纳德·特朗普希望加快在中东推出基于《亚伯拉罕协议》的外交政策，因此华盛顿尽可能将这两种元素结合起来是完全合理的。也就是说，将美国的专业知识、技术和资金用于建立或扩大液化天然气产能的战略"
+      "summary_zh": "2022 年 2 月 24 日俄罗斯入侵乌克兰后，液化天然气 (LNG) 已成为世界头号紧急能源供应，而美国总统唐纳德·特朗普希望加快在中东推出基于《亚伯拉罕协议》的外交政策，因此华盛顿尽可能将这两种元素结合起来是完全合理的。也就是说，将美国的专业知识、技术和资金用于建立或扩大液化天然气产能的战略",
+      "coverage": []
     },
     {
       "id": "3da874c44878d39c4661",
@@ -241,7 +653,39 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
       "title_zh": "美国芯片限制是否有助于中国供应商变得更好？",
-      "summary_zh": "美国国会刚刚通过立法，可能进一步限制中国获得先进芯片和芯片制造设备。但美国的限制是否也能通过鼓励芯片制造商和设备制造商更早与中国供应商合作来帮助中国供应商提高竞争力？ 2023 年中期，中国芯片制造设备制造商中微 (AMEC) 正在寻找一位 [...] 的帖子《美国芯片限制措施是否有助于中国供应商变得更好？出现 f"
+      "summary_zh": "美国国会刚刚通过立法，可能进一步限制中国获得先进芯片和芯片制造设备。但美国的限制是否也能通过鼓励芯片制造商和设备制造商更早与中国供应商合作来帮助中国供应商提高竞争力？ 2023 年中期，中国芯片制造设备制造商中微 (AMEC) 正在寻找一位 [...] 的帖子《美国芯片限制措施是否有助于中国供应商变得更好？出现 f",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+            "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+            "source": "CNBC World",
+            "published": "2026-12-29T04:42:42+00:00",
+            "title_zh": "美国更严格的芯片限制令华盛顿和北京的贸易休战面临考验"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "What to know about how new U.S. chip export controls may affect China and the world",
+            "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+            "source": "PBS NewsHour",
+            "published": "2026-12-28T22:56:48+00:00",
+            "title_zh": "关于美国新的芯片出口管制可能如何影响中国和世界，您需要了解什么"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？",
+            "url": "https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy/",
+            "source": "科技新报",
+            "published": "2026-12-29T06:40:14+00:00",
+            "title_zh": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？"
+          }
+        }
+      ]
     },
     {
       "id": "22bb54365e65dcfee068",
@@ -259,7 +703,59 @@
       "region": "美洲",
       "title_zh": "内部镇压，古巴政权对美国轰炸的第一反应",
       "summary_zh": "曼努埃尔·奎斯塔·莫鲁阿的被捕引发了秘鲁的谴责，而年轻新兵的亲属则要求归还他们的孩子",
-      "image_original": "https://static.14ymedio.com/clip/848fbdc4-e85e-423f-9c8b-3b0bd766e7f2_source-aspect-ratio_default_0.jpg"
+      "image_original": "https://static.14ymedio.com/clip/848fbdc4-e85e-423f-9c8b-3b0bd766e7f2_source-aspect-ratio_default_0.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "U.S. attack on Cuba LIVE updates: Cuba financed Black Lives Matter, says Trump; Cuban leaders vow no surrender after U.S. airstrikes",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2026-12-29T06:24:58+00:00",
+            "title_zh": "美国对古巴的袭击实时更新：特朗普表示，古巴资助了“黑人生命也是命”运动；古巴领导人誓言在美国空袭后不会投降"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "How US pressure on Cuba escalated to military strikes",
+            "url": "https://www.tbsnews.net/explainer/how-us-pressure-cuba-escalated-military-strikes-1645921",
+            "source": "The Business Standard Bangladesh",
+            "published": "2026-12-29T05:45:00+00:00",
+            "title_zh": "美国对古巴的压力如何升级为军事打击"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美國空襲古巴 民眾盼改變也憂局勢失控",
+            "url": "https://www.cna.com.tw/news/aopl/202612290111.aspx",
+            "source": "中央社",
+            "published": "2026-12-29T05:02:28+00:00",
+            "title_zh": "美國空襲古巴 民眾盼改變也憂局勢失控"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
+            "url": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
+            "source": "加纳 · MyJoyOnline",
+            "published": "2026-12-28T22:49:00+00:00",
+            "title_zh": "“这是炸弹，不是雷声”：国内外古巴人对美国袭击的反应"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
+            "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+            "source": "RFI 中文",
+            "published": "2026-12-28T21:27:44+00:00",
+            "title_zh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议"
+          }
+        }
+      ]
     },
     {
       "id": "b67e0b08071113a1085c",
@@ -276,7 +772,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中东非洲",
       "title_zh": "尽管 OMO、NTB 拨款为 2.78 万亿奈拉，但银行在 CBN 的存款仍高达 7.05 万亿奈拉",
-      "summary_zh": "2026 年 12 月 24 日，尽管尼日利亚中央银行 (CBN) 在连续两次拍卖中分配了 2.78 万亿奈拉的尼日利亚国库券 (NTB) 和公开市场操作 (OMO) 票据，但银行和贴现机构通过其常备存款工具 (SDF) 在尼日利亚中央银行 (CBN) 保留了 7.05 万亿奈拉的大量存款。尽管有 2.78 万亿奈拉公开市场操作，NTB 拨款首次出现在 N 上，但邮政银行在 CBN 的存款仍保持在 7.05 万亿奈拉的高位"
+      "summary_zh": "2026 年 12 月 24 日，尽管尼日利亚中央银行 (CBN) 在连续两次拍卖中分配了 2.78 万亿奈拉的尼日利亚国库券 (NTB) 和公开市场操作 (OMO) 票据，但银行和贴现机构通过其常备存款工具 (SDF) 在尼日利亚中央银行 (CBN) 保留了 7.05 万亿奈拉的大量存款。尽管有 2.78 万亿奈拉公开市场操作，NTB 拨款首次出现在 N 上，但邮政银行在 CBN 的存款仍保持在 7.05 万亿奈拉的高位",
+      "coverage": []
     },
     {
       "id": "e2acc4a0b6f3d80fbfe1",
@@ -294,7 +791,8 @@
       "region": "亚洲",
       "title_zh": "由于制造业和服务业的增长，2025 年地区 GDP 将增长 4.4%",
       "summary_zh": "韩联社首尔12月29日电韩国地区国内生产总值（GRDP）...",
-      "image_original": "https://img.yna.co.kr/photo/cms/2024/07/09/97/PCM20240709000097990_P2.jpg"
+      "image_original": "https://img.yna.co.kr/photo/cms/2024/07/09/97/PCM20240709000097990_P2.jpg",
+      "coverage": []
     },
     {
       "id": "c99119b62fbd86f02224",
@@ -312,7 +810,8 @@
       "region": "亚洲",
       "title_zh": "海关机构查获 3.51 亿美元。今年的贸易欺诈",
       "summary_zh": "韩国海关总署 (KCS) 局长李钟郁 (Lee Jong-wook) 周二表示，韩国海关当局今年查获了 4,666 亿韩元（3.51 亿美元）的与贸易相关的金融犯罪，其中包括欺诈性股票上市到非法获取政府补贴和贷款。在 9 月 3 日成立的专门工作组领导的近四个月的打击行动中，查获了年度总额中的 2,639 亿韩元。",
-      "image_original": "https://newsimg.koreatimes.co.kr/2026/12/29/4fd9233c-ada1-4ffe-818f-54d8e6478e9b.jpg"
+      "image_original": "https://newsimg.koreatimes.co.kr/2026/12/29/4fd9233c-ada1-4ffe-818f-54d8e6478e9b.jpg",
+      "coverage": []
     },
     {
       "id": "d033243ec6de38f6a8bf",
@@ -330,7 +829,8 @@
       "region": "欧洲",
       "title_zh": "泽伦斯基警告称，俄罗斯的弹幕袭击之前，防空系统可能会出现延误",
       "summary_zh": "乌克兰总统泽连斯基警告说，西方重要的防空拦截弹，特别是 NASAMS 导弹的交付已经停滞。泽连斯基援引情报称，俄罗斯正准备在拟议的停火阶段之前对能源和水利基础设施发动 70 枚导弹袭击，他命令高级官员紧急向美国和欧洲同行施压，要求提供援助。",
-      "image_original": "https://static.kyivpost.com/storage/2026/10/26/6815581674ee31f6c898157505558cb9.jpg?w=640&q=90&f=jpg"
+      "image_original": "https://static.kyivpost.com/storage/2026/10/26/6815581674ee31f6c898157505558cb9.jpg?w=640&q=90&f=jpg",
+      "coverage": []
     },
     {
       "id": "8f76ec2286369e5b3bb8",
@@ -347,7 +847,8 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
       "title_zh": "中国外交部长王毅赞扬中美关系“历史性”的一年",
-      "summary_zh": "一年多以来，全球最大的两个经济体一直在不稳定的休战中走向贸易战。"
+      "summary_zh": "一年多以来，全球最大的两个经济体一直在不稳定的休战中走向贸易战。",
+      "coverage": []
     },
     {
       "id": "91cd5be71ac02f6606df",
@@ -365,7 +866,8 @@
       "region": "亚洲",
       "title_zh": "燃油补贴计划将于 2026 年 12 月 31 日结束；政府正在探索替代方案——DOE",
       "summary_zh": "能源部长莎伦·加林 (Sharon Garin) 表示，由于当前的燃料补贴计划将于 2026 年 12 月 31 日到期，政府正在探索向运输部门提供燃料援助的替代方式。",
-      "image_original": "https://images.gmanews.tv/webpics/2025/06/jeepney_in_gas_station_2025_06_24_19_53_02.jpg"
+      "image_original": "https://images.gmanews.tv/webpics/2025/06/jeepney_in_gas_station_2025_06_24_19_53_02.jpg",
+      "coverage": []
     },
     {
       "id": "304bc9c6e392d2c31b89",
@@ -382,7 +884,8 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "亚洲",
       "title_zh": "中亚的投资雄心需要能源安全",
-      "summary_zh": "阿斯塔纳时报提供来自哈萨克斯坦和世界各地的新闻和信息。中亚正在进入国际经济和地缘政治参与的新阶段。哈萨克斯坦和乌兹别克斯坦参加了最近在迈阿密举行的二十国集团领导人峰会，并做出了数十亿美元的贸易和投资承诺，反映出该地区日益增长的地缘政治和经济重要性。仅乌兹别克斯坦就宣布了一系列贸易合同"
+      "summary_zh": "阿斯塔纳时报提供来自哈萨克斯坦和世界各地的新闻和信息。中亚正在进入国际经济和地缘政治参与的新阶段。哈萨克斯坦和乌兹别克斯坦参加了最近在迈阿密举行的二十国集团领导人峰会，并做出了数十亿美元的贸易和投资承诺，反映出该地区日益增长的地缘政治和经济重要性。仅乌兹别克斯坦就宣布了一系列贸易合同",
+      "coverage": []
     },
     {
       "id": "fae0de57e7dfca2e37a0",
@@ -399,7 +902,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中国",
       "title_zh": "政府成立大學城建設及發展委員會 標誌北都大學城進入新里程",
-      "summary_zh": "政府宣布成立由政務司司長陳國基擔任主席的「大學城建設及發展委員會」，並於委員會轄下，設立「大學城建設及發展委員會專家小組」，以充分吸納業界及相關範疇專家，就加強北都大學城規劃、建設和發展事宜的意見。委員會將於稍後舉行會議，並繼續向由行政長官領導的「北都發展委員會」匯報工作進度，確保北都大學城項目高效推進。 委員會由相關政策局和部門的官方代表，以及代表港深創新及科技園有限公司、洪水橋產業園有限公司和新田科技城有限公司，3個與北都發展相關機構的非官方當然委員組成，進一步加強北都大學城與周邊重點科技及產業發展項目的規劃銜接和協同推進，促進教育、科研與產業的深度融合，確保北都大學城的發展策略，能緊密配合北都的整體產業布局及創科生態，發揮更大的集群效應和協同優勢，助力打造具國際競爭力的產學研一體化發展平台。 至於委員會轄下的專家小組，則將由非本地及本地學術界、法律、金融、工程及創科等界別的業界領袖和專家組成，有助從多角度就北都大學城的長遠定位、發展策略、產學研深度融合等，提供專業及具前瞻性的意見。 陳國基表示，委員會"
+      "summary_zh": "政府宣布成立由政務司司長陳國基擔任主席的「大學城建設及發展委員會」，並於委員會轄下，設立「大學城建設及發展委員會專家小組」，以充分吸納業界及相關範疇專家，就加強北都大學城規劃、建設和發展事宜的意見。委員會將於稍後舉行會議，並繼續向由行政長官領導的「北都發展委員會」匯報工作進度，確保北都大學城項目高效推進。 委員會由相關政策局和部門的官方代表，以及代表港深創新及科技園有限公司、洪水橋產業園有限公司和新田科技城有限公司，3個與北都發展相關機構的非官方當然委員組成，進一步加強北都大學城與周邊重點科技及產業發展項目的規劃銜接和協同推進，促進教育、科研與產業的深度融合，確保北都大學城的發展策略，能緊密配合北都的整體產業布局及創科生態，發揮更大的集群效應和協同優勢，助力打造具國際競爭力的產學研一體化發展平台。 至於委員會轄下的專家小組，則將由非本地及本地學術界、法律、金融、工程及創科等界別的業界領袖和專家組成，有助從多角度就北都大學城的長遠定位、發展策略、產學研深度融合等，提供專業及具前瞻性的意見。 陳國基表示，委員會",
+      "coverage": []
     },
     {
       "id": "fda3760e45d0525d3dae",
@@ -417,7 +921,8 @@
       "region": "中国",
       "title_zh": "韓國半導體出口占比 2027 年估破五成！AI 記憶體需求強勁，經濟過度依賴成隱憂",
       "summary_zh": "韓國官方智庫產業研究院預估，2027 年韓國出口總額將年增 14.1%，其中半導體出口占整體比重進一步攀升至 50.7%。",
-      "image_original": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/dc395fc6-c725-4c96-ac81-32ae225e5a54.webp"
+      "image_original": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/dc395fc6-c725-4c96-ac81-32ae225e5a54.webp",
+      "coverage": []
     },
     {
       "id": "9de1b650326d42f02249",
@@ -434,7 +939,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中国",
       "title_zh": "2026 不容易 了不起丨坚持到底 一定能成功",
-      "summary_zh": "2026年即将过去。回望这一年，关税壁垒频频拉响警报，针对中国出口产品的贸易限制，从欧美市场向更多地方扩散。这些发生在万里之外的博弈，牵动的却是国内一家家工厂的发展经营和一个个外贸人的生计。就是顶着重重压力，今年中国外贸依然保持了增长。这份韧性，是怎样一点一点挣出来的？今天我们走进浙江嘉兴，认识一群把小螺丝卖到全世界的人。"
+      "summary_zh": "2026年即将过去。回望这一年，关税壁垒频频拉响警报，针对中国出口产品的贸易限制，从欧美市场向更多地方扩散。这些发生在万里之外的博弈，牵动的却是国内一家家工厂的发展经营和一个个外贸人的生计。就是顶着重重压力，今年中国外贸依然保持了增长。这份韧性，是怎样一点一点挣出来的？今天我们走进浙江嘉兴，认识一群把小螺丝卖到全世界的人。",
+      "coverage": []
     },
     {
       "id": "fd74b0983e83632b78d1",
@@ -452,7 +958,8 @@
       "region": "中国",
       "title_zh": "特朗普称美联储是美国比中国和俄罗斯更大的敌人",
       "summary_zh": "特朗普总统周日再次抨击美联储加息，称美联储是美国比中国或俄罗斯更大的敌人。 “我们应该支付世界上最低的利率，因为几乎所有这些支付比我们低的利率的国家都在大幅……",
-      "image_original": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26315155021189-e1796739336284.jpg?w=900"
+      "image_original": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26315155021189-e1796739336284.jpg?w=900",
+      "coverage": []
     },
     {
       "id": "2ae0f8a888ece018dc2e",
@@ -470,7 +977,8 @@
       "region": "中国",
       "title_zh": "昆仑新能源逆转涨势 芯片设计商Alkaidsemi在香港首秀双倍盈利",
       "summary_zh": "周二，香港投资者对半导体相关股票表现出了浓厚的兴趣，两家中国大陆公司首次上市，其中芯片设计公司 Alkaidsemi 的股价较发行价翻了一番。无晶圆厂半导体设计公司 Alkaidsemi 开盘价为 52.80 港元，较发行价 26.40 港元上涨 100%。与此同时，锂离子电池电解液供应商昆仑新能源开盘上涨1.8%，并短暂攀升。",
-      "image_original": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/bc7fd2dd-4581-4748-bebb-541c6fc13eda_2deedfda.jpg?itok=7JtgyJ4d&v=1798511355"
+      "image_original": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/bc7fd2dd-4581-4748-bebb-541c6fc13eda_2deedfda.jpg?itok=7JtgyJ4d&v=1798511355",
+      "coverage": []
     },
     {
       "id": "a69477069902b3cf0afe",
@@ -488,7 +996,19 @@
       "region": "欧洲",
       "title_zh": "俄罗斯对乌克兰的袭击造成至少4人死亡，并在计划的假期停火之前切断了基辅的电力",
       "summary_zh": "官员们周一表示，在计划中的三个假期休战中的第二个之前，俄罗斯对乌克兰的袭击造成至少四人死亡，并导致首都基辅停电。乌克兰总统泽连斯基警告称，情报报告显示莫斯科正在准备本周晚些时候进行“新的大规模袭击”。",
-      "image_original": "https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg"
+      "image_original": "https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches",
+            "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+            "source": "The Kyiv Independent",
+            "published": "2026-12-28T14:17:15+00:00",
+            "title_zh": "新年停火临近，乌克兰军事情报警告俄罗斯准备“另一次大规模打击”"
+          }
+        }
+      ]
     },
     {
       "id": "4173ea3fe4ad613aad2f",
@@ -505,7 +1025,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "大洋洲",
       "title_zh": "汤加在厄尔尼诺现象中引入了新年烟花规则",
-      "summary_zh": "在厄尔尼诺现象引发的严重干旱中，该国正在努力应对创纪录的火灾紧急呼叫。"
+      "summary_zh": "在厄尔尼诺现象引发的严重干旱中，该国正在努力应对创纪录的火灾紧急呼叫。",
+      "coverage": []
     },
     {
       "id": "b86187eb6f7b9597efea",
@@ -522,7 +1043,8 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
       "title_zh": "面对洪水紧急情况，巴拿马向秘鲁、厄瓜多尔和巴拉圭提供人道主义援助。",
-      "summary_zh": "共和国总统何塞·劳尔·穆利诺宣布，巴拿马将向……面临洪水紧急情况，巴拿马向秘鲁、厄瓜多尔和巴拉圭提供人道主义援助。首先出现在巴拿马新闻室。"
+      "summary_zh": "共和国总统何塞·劳尔·穆利诺宣布，巴拿马将向……面临洪水紧急情况，巴拿马向秘鲁、厄瓜多尔和巴拉圭提供人道主义援助。首先出现在巴拿马新闻室。",
+      "coverage": []
     },
     {
       "id": "1ca8eb304f22744fa383",
@@ -540,7 +1062,8 @@
       "region": "欧洲",
       "title_zh": "在世界领先的可可生产国科特迪瓦，气候变化威胁着巧克力的未来",
       "summary_zh": "面对日益不可预测的天气和摧毁部分种植园的病毒，可可种植者正在努力适应。但如果没有政府的具体支持，他们担心收成会大幅下降。",
-      "image_original": "https://img.lemde.fr/2026/12/09/61/0/5500/2750/644/322/60/0/7ae965d_ftp-1-rqfr93ydqulp-2026-12-09t083814z-1052271909-rc2f6nahyusn-rtrmadp-3-cocoa-ivorycoast-forecast.JPG"
+      "image_original": "https://img.lemde.fr/2026/12/09/61/0/5500/2750/644/322/60/0/7ae965d_ftp-1-rqfr93ydqulp-2026-12-09t083814z-1052271909-rc2f6nahyusn-rtrmadp-3-cocoa-ivorycoast-forecast.JPG",
+      "coverage": []
     },
     {
       "id": "1a10916748bc97a107db",
@@ -558,7 +1081,59 @@
       "region": "亚洲",
       "title_zh": "高峰时间：美国对古巴发动军事打击、哈西娜未能进入孟加拉国等",
       "summary_zh": "成为 Scroll 会员即可获得《Rush Hour》——每天晚上将当天的重要故事直接发送到您的收件箱。",
-      "image_original": "https://sc0.blr1.cdn.digitaloceanspaces.com/article/217236-whxarboyxi-1798459558.jpg"
+      "image_original": "https://sc0.blr1.cdn.digitaloceanspaces.com/article/217236-whxarboyxi-1798459558.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "How US pressure on Cuba escalated to military strikes",
+            "url": "https://www.tbsnews.net/explainer/how-us-pressure-cuba-escalated-military-strikes-1645921",
+            "source": "The Business Standard Bangladesh",
+            "published": "2026-12-29T05:45:00+00:00",
+            "title_zh": "美国对古巴的压力如何升级为军事打击"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "U.S. attack on Cuba LIVE updates: Cuba financed Black Lives Matter, says Trump; Cuban leaders vow no surrender after U.S. airstrikes",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2026-12-29T06:24:58+00:00",
+            "title_zh": "美国对古巴的袭击实时更新：特朗普表示，古巴资助了“黑人生命也是命”运动；古巴领导人誓言在美国空袭后不会投降"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Cuba Breaks Diplomatic Relations with the United States",
+            "url": "https://havanatimes.org/news/cuba-breaks-diplomatic-relations-with-the-united-states/",
+            "source": "哈瓦那时报 Havana Times",
+            "published": "2026-12-28T15:31:01+00:00",
+            "title_zh": "古巴宣布与美国断交"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "美國空襲古巴 民眾盼改變也憂局勢失控",
+            "url": "https://www.cna.com.tw/news/aopl/202612290111.aspx",
+            "source": "中央社",
+            "published": "2026-12-29T05:02:28+00:00",
+            "title_zh": "美國空襲古巴 民眾盼改變也憂局勢失控"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
+            "url": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
+            "source": "加纳 · MyJoyOnline",
+            "published": "2026-12-28T22:49:00+00:00",
+            "title_zh": "“这是炸弹，不是雷声”：国内外古巴人对美国袭击的反应"
+          }
+        }
+      ]
     },
     {
       "id": "da8029403cae3c1693b4",
@@ -575,7 +1150,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中东非洲",
       "title_zh": "政府部署人工智能提高停车费准确性",
-      "summary_zh": "坦桑尼亚：政府通过 TAUSI 系统在车辆停车费管理中引入人工智能 (AI)，以确保驾车者根据其车辆类别收费，并加强议会收入的透明度。该举措是政府努力采用现代技术来改善地方政府机构的服务提供、提高透明度的一部分……后政府部署人工智能来改善停车"
+      "summary_zh": "坦桑尼亚：政府通过 TAUSI 系统在车辆停车费管理中引入人工智能 (AI)，以确保驾车者根据其车辆类别收费，并加强议会收入的透明度。该举措是政府努力采用现代技术来改善地方政府机构的服务提供、提高透明度的一部分……后政府部署人工智能来改善停车",
+      "coverage": []
     },
     {
       "id": "46a6f0933fb711ab3724",
@@ -592,7 +1168,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
       "title_zh": "一个关于一所摇摇欲坠的学校的故事如何打开了大门，将另外 1000 所学校变成了孩子们喜爱的空间",
-      "summary_zh": "《更好的印度》发表了一篇关于那格浦尔一所摇摇欲坠的公立学校的报道后，比哈尔邦的一名地方法官和几名 IAS 官员联系了 Maitreyi Jichkar。他们想知道她的非政府组织为那里的儿童所做的事情是否可以在他们自己地区的学校中复制。在故事发布后的短短一个月内，Maitreyi 的非政府组织“零重力”就发现其需要改造的学校数量翻了一番。"
+      "summary_zh": "《更好的印度》发表了一篇关于那格浦尔一所摇摇欲坠的公立学校的报道后，比哈尔邦的一名地方法官和几名 IAS 官员联系了 Maitreyi Jichkar。他们想知道她的非政府组织为那里的儿童所做的事情是否可以在他们自己地区的学校中复制。在故事发布后的短短一个月内，Maitreyi 的非政府组织“零重力”就发现其需要改造的学校数量翻了一番。",
+      "coverage": []
     },
     {
       "id": "08b730c832cbd6346d33",
@@ -610,7 +1187,8 @@
       "region": "欧洲",
       "title_zh": "普京承认俄罗斯导弹在“无意”事件中进入芬兰",
       "summary_zh": "俄罗斯总统弗拉基米尔·普京表示，这枚导弹上周进入芬兰是由于“技术故障”，这位一向目中无人的俄罗斯领导人罕见地承认了这一点。",
-      "image_original": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5177x3683+0+0/resize/5177x3683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F31%2F6996cf3a484893545bcf3f294d30%2Fap26362657595062.jpg"
+      "image_original": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5177x3683+0+0/resize/5177x3683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F31%2F6996cf3a484893545bcf3f294d30%2Fap26362657595062.jpg",
+      "coverage": []
     },
     {
       "id": "c5b9b55bcf076ab55022",
@@ -627,7 +1205,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中国",
       "title_zh": "基隆天外天垃圾場九月大火 消防局火調指人為因素造成",
-      "summary_zh": "位於基隆市信義區的天外天垃圾掩埋場，9月30日下午發生大火，延燒一整晚，空汙遍及基隆市7區。儘管一開始研判火警原因可能與天氣乾燥有關，不過基隆市政府後來並未排除人為因素。今（29）日上午消防局針對火災原因調查鑑定進行說明，表示這場火並非自燃，是人為因素。"
+      "summary_zh": "位於基隆市信義區的天外天垃圾掩埋場，9月30日下午發生大火，延燒一整晚，空汙遍及基隆市7區。儘管一開始研判火警原因可能與天氣乾燥有關，不過基隆市政府後來並未排除人為因素。今（29）日上午消防局針對火災原因調查鑑定進行說明，表示這場火並非自燃，是人為因素。",
+      "coverage": []
     },
     {
       "id": "a46465abdd13e9146a47",
@@ -644,7 +1223,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "中东非洲",
       "title_zh": "阿特沃利解释了在支持落选候选人后与政府的合作",
-      "summary_zh": "COTU 秘书长一直在政治领域直言不讳，目前正在为 2027 年执政的 UDA 党争取支持。"
+      "summary_zh": "COTU 秘书长一直在政治领域直言不讳，目前正在为 2027 年执政的 UDA 党争取支持。",
+      "coverage": []
     },
     {
       "id": "da574aa2345c7d2eb2b5",
@@ -662,7 +1242,8 @@
       "region": "欧洲",
       "title_zh": "爱尔兰平面设计师和微软工程师担心人工智能很快就会取代他们的工作",
       "summary_zh": "两名训练人工智能完成工作的工人分享了他们的故事。",
-      "image_original": "https://c3.thejournal.ie/media/2026/12/emptyofficebuildingatnightexternalview-0512a20d-8d4d-4c54-89a7-689b2fd65df6-630x420.jpg"
+      "image_original": "https://c3.thejournal.ie/media/2026/12/emptyofficebuildingatnightexternalview-0512a20d-8d4d-4c54-89a7-689b2fd65df6-630x420.jpg",
+      "coverage": []
     },
     {
       "id": "b89cab6b045a442e3588",
@@ -680,7 +1261,8 @@
       "region": "欧洲",
       "title_zh": "我们必须清醒认识人工智能的危险",
       "summary_zh": "政府必须采取适当行动",
-      "image_original": "https://www.irishtimes.com/resizer/v2/VHFAVTA4U5C7FE2ZTPOGOKHXN4.jpg?auth=1f202b740bd44798a55898a19ef6a892873ae4e538e9e94222c2b3519c6cad0e&smart=true&width=1200&height=800"
+      "image_original": "https://www.irishtimes.com/resizer/v2/VHFAVTA4U5C7FE2ZTPOGOKHXN4.jpg?auth=1f202b740bd44798a55898a19ef6a892873ae4e538e9e94222c2b3519c6cad0e&smart=true&width=1200&height=800",
+      "coverage": []
     },
     {
       "id": "f8351f70249e6fbd0319",
@@ -698,7 +1280,8 @@
       "region": "亚洲",
       "title_zh": "孟加拉国称谢赫·哈西娜未遂回国是“上演的”，重申要求印度引渡",
       "summary_zh": "达卡：周二，孟加拉国就被罢黜的总理谢赫·哈西娜试图通过佩特拉波勒-比纳波勒陆路口岸返回祖国失败一事发表了一份正式声明。达卡将前总理的举动描述为“精心策划的事件”，并重申要求根据双边条约从印度引渡她。孟加拉国外交部[...]",
-      "image_original": "https://english.khabarhub.com/wp-content/uploads/2026/12/Sheikh-Hasina-ANI-400x220.jpg"
+      "image_original": "https://english.khabarhub.com/wp-content/uploads/2026/12/Sheikh-Hasina-ANI-400x220.jpg",
+      "coverage": []
     },
     {
       "id": "57f6fa597611ebddf5f4",
@@ -716,7 +1299,8 @@
       "region": "中东非洲",
       "title_zh": "官员称，如果需要，黎巴嫩航班可能会转移到大马士革机场",
       "summary_zh": "在真主党持续抗议之际，黎巴嫩和叙利亚已就一项应急计划达成一致，利用大马士革国际机场来避免贝鲁特拉菲克·哈里里国际机场受到干扰。叙利亚民航总局局长奥马尔·霍萨里表示，这些措施是“预防性的”，而不是决定将航班从贝鲁特改道至大马士革。 “该协议属于两国之间的合作框架",
-      "image_original": "https://www.thenationalnews.com/resizer/v2/LODULZJLKZDJJO3C4P5UVI6XAQ.jpg?auth=4fd5ca264213848f4ada8ea7f29c2e2aaee499500d2064ea39b567ebdb9626d9&smart=true&width=6048&height=4024"
+      "image_original": "https://www.thenationalnews.com/resizer/v2/LODULZJLKZDJJO3C4P5UVI6XAQ.jpg?auth=4fd5ca264213848f4ada8ea7f29c2e2aaee499500d2064ea39b567ebdb9626d9&smart=true&width=6048&height=4024",
+      "coverage": []
     },
     {
       "id": "95b2657336df9b584bcf",
@@ -733,7 +1317,8 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
       "title_zh": "美国将长鑫存储从五角大楼中国军工企业名单中删除",
-      "summary_zh": "这家芯片制造商是中国在与美国的技术竞赛中推动建立本土人工智能芯片供应链的核心。"
+      "summary_zh": "这家芯片制造商是中国在与美国的技术竞赛中推动建立本土人工智能芯片供应链的核心。",
+      "coverage": []
     },
     {
       "id": "9c91d291557fd9db791a",
@@ -750,7 +1335,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "大洋洲",
       "title_zh": "瓦卡尼卡呼吁拉布卡下台",
-      "summary_zh": "律师塔尼娅·瓦卡尼卡 (Tanya Waqanika) 表示，总理西蒂维尼·拉布卡 (Sitiveni Rabuka) 在芭芭拉·马里马利 (Barbara Malimali) 案件上诉中支付 3000 美元担保费用的最后期限现已到期，但仍未付款。瓦卡尼卡表示，拉布卡应该兑现他之前的承诺，亲自承担上诉费用，而不是让纳税人 [...]"
+      "summary_zh": "律师塔尼娅·瓦卡尼卡 (Tanya Waqanika) 表示，总理西蒂维尼·拉布卡 (Sitiveni Rabuka) 在芭芭拉·马里马利 (Barbara Malimali) 案件上诉中支付 3000 美元担保费用的最后期限现已到期，但仍未付款。瓦卡尼卡表示，拉布卡应该兑现他之前的承诺，亲自承担上诉费用，而不是让纳税人 [...]",
+      "coverage": []
     },
     {
       "id": "dc51141fde8b70469cc2",
@@ -768,7 +1354,8 @@
       "region": "中东非洲",
       "title_zh": "由于对跨境冲突的担忧加剧，联合国警告来自苏丹的“令人震惊”的报告",
       "summary_zh": "联合国人道主义事务负责人对埃塞俄比亚边境附近的伤亡和数千人逃离战斗表示担忧。",
-      "image_original": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg"
+      "image_original": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg",
+      "coverage": []
     },
     {
       "id": "ffb06fbcaacbf966940f",
@@ -786,7 +1373,8 @@
       "region": "大洋洲",
       "title_zh": "致电确认 25 名议员",
       "summary_zh": "现在有人呼吁巴布亚新几内亚国民政府将所有投票支持布干维尔独立的 25 名成员飞往布干维尔。 ABG 北布干维尔退伍军人成员卡伦·塔纳汉·马图纳 (Callen Tanahan Matuna) 在布卡接受《信使报》采访时表示，布干维尔人需要与这些成员会面并打招呼。他在最近举行的布干维尔独立领导人协商论坛（BILCF）上发表讲话时表示，这需要成为布干维尔独立领导人协商论坛之后的首要任务。",
-      "image_original": "https://www.postcourier.com.pg/wp-content/uploads/2026/12/Bougainville-2-2.png?w=800"
+      "image_original": "https://www.postcourier.com.pg/wp-content/uploads/2026/12/Bougainville-2-2.png?w=800",
+      "coverage": []
     },
     {
       "id": "d508bad1816d1daf2fb5",
@@ -803,7 +1391,8 @@
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
       "title_zh": "DPWH 调查官员涉嫌篡改项目照片",
-      "summary_zh": "公共工程和公路部正在调查其官员，指控他们提交了经过处理或复制的照片作为政府项目的支持文件。"
+      "summary_zh": "公共工程和公路部正在调查其官员，指控他们提交了经过处理或复制的照片作为政府项目的支持文件。",
+      "coverage": []
     },
     {
       "id": "04c554bcb71045873064",
@@ -821,7 +1410,8 @@
       "region": "亚洲",
       "title_zh": "印度共产党（马）和印度人民党指责联合国防军政府造成了贾古玛的死亡，并声称受到行政压力",
       "summary_zh": "印度共产党（马克思主义）和印度人民党指责国大党领导的联合民主阵线（UDF）政府对特拉凡科德瓦斯沃姆委员会（TDB）主席贾古玛的死亡负责。 12 月 27 日星期日，74 岁的印度宇航局前官员贾古玛 (Jayakumar) 在从萨巴里马拉 (Sabarimala) 返回途中因心脏骤停去世，当时正值朝圣者在没有达显的情况下返回时引发激烈争议。印度共产党（马）领导人和",
-      "image_original": "https://cf-images.assettype.com/thenewsminute/2026-12-29/1dkq1qr3/K-Jayakumar"
+      "image_original": "https://cf-images.assettype.com/thenewsminute/2026-12-29/1dkq1qr3/K-Jayakumar",
+      "coverage": []
     },
     {
       "id": "16fb9c3d1415c1b781c0",
@@ -838,7 +1428,8 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
       "title_zh": "英国监管机构警告消费者不要与人工智能代理共享银行登录信息",
-      "summary_zh": "金融行为监管局还警告科技公司，如果人工智能代理提供金融服务，它们可能会面临诉讼。"
+      "summary_zh": "金融行为监管局还警告科技公司，如果人工智能代理提供金融服务，它们可能会面临诉讼。",
+      "coverage": []
     },
     {
       "id": "d3d9766c4f18045fd193",
@@ -856,7 +1447,19 @@
       "region": "欧洲",
       "title_zh": "新年停火临近，乌克兰军事情报警告俄罗斯准备“另一次大规模打击”",
       "summary_zh": "泽连斯基表示：“普京‘框架’这些停火阶段的俄罗斯大规模袭击是对外交的公然嘲弄，也是对全世界所有正派力量结束这场战争的真诚愿望的嘲弄。”",
-      "image_original": "https://assets.kyivindependent.com/content/images/2026/06/photo_2026-06-24_15-51-16_20260624-125136.jpg"
+      "image_original": "https://assets.kyivindependent.com/content/images/2026/06/photo_2026-06-24_15-51-16_20260624-125136.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+            "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+            "source": "France24 English",
+            "published": "2026-12-28T17:07:01+00:00",
+            "title_zh": "俄罗斯对乌克兰的袭击造成至少4人死亡，并在计划的假期停火之前切断了基辅的电力"
+          }
+        }
+      ]
     },
     {
       "id": "d6df7fe51f1f7907d949",
@@ -873,7 +1476,8 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "亚洲",
       "title_zh": "从承诺到危险？马来西亚稀土矿磁化进程中隐藏的风险",
-      "summary_zh": "马来西亚致力于建立完整的稀土价值链，但在采矿、加工和制造阶段面临着重大的技术、贸易、投资和治理障碍。"
+      "summary_zh": "马来西亚致力于建立完整的稀土价值链，但在采矿、加工和制造阶段面临着重大的技术、贸易、投资和治理障碍。",
+      "coverage": []
     }
   ],
   "last_refresh": "2026-12-29T06:42:49.999922+00:00",

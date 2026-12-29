@@ -21,7 +21,7 @@ from perplexity_news import discover
 from prepare_edition import prepare_edition
 from collector_core import FEEDS, fetch_feed, score as fallback_score
 from translate_news import translate_items, ready
-from news_quality import editorial_score, region_for, topic_for, deduplicate
+from news_quality import editorial_score, region_for, topic_for, deduplicate, attach_coverage
 
 
 # ========== 基础配置 ==========
@@ -488,6 +488,9 @@ def main():
     }
 
     prepare_edition(final_items, ROOT / "site", NOW.date().isoformat())
+    extra = attach_coverage(final_items, candidates)
+    if extra:
+        translate_items(extra[:60], previous)
     save_json(payload)
 
     print()
