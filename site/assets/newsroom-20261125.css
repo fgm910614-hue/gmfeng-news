@@ -194,3 +194,48 @@ main .lead-summary,main .pick p,main .row-main>p,body .detail-summary{font-famil
  main .top-picks{gap:18px}
 }
 @media(max-width:360px){body .mini-brand em{display:none}}
+
+/* Atlas masthead */
+main .edition { position:relative; isolation:isolate }
+.edition::before,.edition::after {
+  content:""; position:absolute; pointer-events:none; z-index:-1;
+  left:54%; top:50%; transform:translate(-50%,-50%);
+}
+.edition::before {
+  width:45%; height:calc(100% + 34px);
+  background:url(/assets/atlas-asia.svg) center 44% / auto 178% no-repeat;
+  opacity:.46; mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent);
+}
+[data-theme=dark] .edition::before { filter:invert(1); opacity:.52 }
+.edition::after {
+  width:min(37%,440px); height:58%;
+  transform:translate(-50%,-50%) rotate(-9deg);
+  background-image:radial-gradient(circle 3px at 10% 80%,var(--accent) 90%,transparent),
+                   radial-gradient(circle 3px at 90% 20%,var(--accent) 90%,transparent),
+                   radial-gradient(ellipse 50% 50%,transparent 98%,#888e8480 99%,transparent 100%);
+}
+@media (min-width:1100px) {
+  main .edition { min-height:110px }
+}
+@media (max-width:1099px) {
+  .edition::before,.edition::after { left:62%; width:26% }
+  .edition::before { background-size:contain }
+}
+@media (max-width:880px) {
+  .edition::before { left:auto;right:0;transform:translateY(-50%);width:45%;opacity:.14 }
+  [data-theme=dark] .edition::before { opacity:.15 }
+  .edition::after { display:none }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .edition::after { animation:atlas-orbit 14s ease-in-out infinite alternate }
+  .edition .status-dot { animation:atlas-beacon 3.6s ease-out infinite }
+  .edition-meta button svg:not(.spin), .home-link svg,.search-entry svg { transition:transform .4s }
+  .edition-meta button:hover svg:not(.spin) { transform:rotate(150deg) }
+  .home-link:hover svg { transform:translateX(-4px) }
+  .search-entry:hover svg { transform:scale(1.16) }
+}
+@keyframes atlas-orbit { to { transform:translate(-50%,-50%) rotate(8deg) } }
+@keyframes atlas-beacon {
+  0% { box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 42%,transparent) }
+  60%,100% { box-shadow:0 0 0 7px transparent }
+}
