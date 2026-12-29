@@ -1,4 +1,6 @@
 export default [
+  "astanatimes.com",
+  "img-cdn.publive.online",
   "africasacountry.com",
   "agenciabrasil.ebc.com.br",
   "amwaj.media",

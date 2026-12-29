@@ -30,6 +30,8 @@ const {onRequestGet}=await import('../functions/api/image.js');const oldFetch=gl
 try{globalThis.fetch=async()=>{called++;return new Response(new Uint8Array([255,216,255]),{headers:{'Content-Type':'image/jpeg'}})};
 const get=url=>onRequestGet({request:new Request('https://news.gmfeng.com/api/image?url='+encodeURIComponent(url)),waitUntil:()=>{}});
 assert.equal((await get('https://example.com/photo.jpg')).status,400);assert.equal(called,0);
+assert.equal((await get('https://storage.googleapis.com/other/photo.jpg')).status,400);
+assert.equal((await get('https://storage.googleapis.com/fmt-media-ecb9/v3/2026/07/photo.jpg')).status,200);
 assert.equal((await get('https://s.france24.com/photo.jpg')).status,200);
 globalThis.caches={default:{match:async()=>undefined,put:async()=>{}}};const context={request:new Request('https://news.gmfeng.com/api/image?url=https%3A%2F%2Fs.france24.com%2Fphoto.jpg'),waitUntil(promise){assert.equal(this,context);}};assert.equal((await onRequestGet(context)).status,200);globalThis.caches=oldCaches;
 globalThis.fetch=async()=>new Response('<html>not an image</html>',{headers:{'Content-Type':'text/html'}});assert.equal((await get('https://s.france24.com/photo.jpg')).status,404);

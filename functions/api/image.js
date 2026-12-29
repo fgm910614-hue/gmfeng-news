@@ -1,9 +1,10 @@
 import hosts from '../../image-hosts.js';
 const allowed=new Set(hosts);
+const permitted=u=>allowed.has(u.hostname)||(u.hostname==='storage.googleapis.com'&&u.pathname.startsWith('/fmt-media-ecb9/v3/'));
 export async function onRequestGet(context){
   let source;
   try{source=new URL(new URL(context.request.url).searchParams.get('url')||'');}catch{return new Response(null,{status:400});}
-  if(source.protocol!=='https:'||!allowed.has(source.hostname)||source.username||source.password||source.port)return new Response(null,{status:400});
+  if(source.protocol!=='https:'||!permitted(source)||source.username||source.password||source.port)return new Response(null,{status:400});
   // If a publisher cannot be fetched by the server, the browser can still load
   // the original public image. This fallback is limited to the same allowlist.
   const direct=reason=>new Response(null,{status:302,headers:{Location:source.toString(),'Cache-Control':'no-store','X-GMFENG-Image-Mode':'direct-'+reason}});
@@ -30,7 +31,7 @@ export async function onRequestGet(context){
       const location=upstream.headers.get('location');
       if(!location||hops===3)return new Response(null,{status:502});
       url=new URL(location,url);
-      if(url.protocol!=='https:'||!allowed.has(url.hostname)||url.username||url.password||url.port)return new Response(null,{status:400});
+      if(url.protocol!=='https:'||!permitted(url)||url.username||url.password||url.port)return new Response(null,{status:400});
     }
     if(!upstream.ok)return direct('upstream');
     const type=upstream.headers.get('content-type')||'';

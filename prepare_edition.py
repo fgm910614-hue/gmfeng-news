@@ -59,6 +59,13 @@ ARTICLE_HOSTS.update({'havanatimes.org','www.axios.com','diariodecuba.com','www.
 
 ARTICLE_HOSTS.update(['cambojanews.com', 'civil.ge', 'ictnews.org', 'islandsbusiness.com', 'nairametrics.com', 'news.pts.org.tw', 'oilprice.com', 'punchng.com', 'techcabal.com', 'thewitnesshk.com', 'www.bulatlat.com', 'www.desmog.com', 'www.icelandreview.com', 'www.inside.com.tw', 'www.kyivpost.com', 'www.myjoyonline.com', 'www.pravda.com.ua', 'www.rappler.com'])
 
+ARTICLE_HOSTS.add("www.freemalaysiatoday.com")
+
+def permitted_image(parsed):
+    return parsed.hostname in IMAGE_HOSTS or (
+        parsed.hostname == "storage.googleapis.com" and parsed.path.startswith("/fmt-media-ecb9/v3/")
+        and ".." not in parsed.path and "%" not in parsed.path and "\\" not in parsed.path)
+
 def article_thumbnail(article, directory, day):
     """Try share metadata, then article photos and video posters from known publishers, without redirects."""
     try:
@@ -81,7 +88,7 @@ def article_thumbnail(article, directory, day):
                 continue
             try:
                 url = urljoin(article, re.sub("^http:", "https:", src.strip(), flags=re.I))
-                if url in seen or urlsplit(url).hostname not in IMAGE_HOSTS:
+                if url in seen or not permitted_image(urlsplit(url)):
                     continue
             except ValueError:
                 continue
@@ -188,7 +195,7 @@ def guardian_photo(article, thumbnail):
 def cache_photo(url, directory, day, thumbnail=False):
     try:
         parsed = urlsplit(url)
-        if (parsed.scheme != "https" or parsed.hostname not in IMAGE_HOSTS
+        if (parsed.scheme != "https" or not permitted_image(parsed)
                 or parsed.username or parsed.password or parsed.port):
             return None
         url = urllib.parse.quote(url, safe=":/?&=%+#@,;!$()*~")
@@ -271,6 +278,16 @@ def prepare_edition(items, site, day):
         for item, photo in zip(missing, photos):
             if photo:
                 item["image"] = photo
+    for row in items:
+        path = row.get("image") or ""
+        if path.startswith("/images/daily/"):
+            try:
+                with Image.open(directory / Path(path).name) as check:
+                    check.load()
+                continue
+            except (OSError, ValueError):
+                row["image"] = row.get("image_original") or ""
+        print("Photo not cached:", row["source"], (row.get("image") or "").split("/")[2:3])
     keep = {Path(item["image"]).name for item in items if (item.get("image") or "").startswith("/images/daily/")}
     for photo in sorted(directory.glob("*.webp"), reverse=True)[64:]:
         if photo.name not in keep:
