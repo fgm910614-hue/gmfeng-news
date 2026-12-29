@@ -222,6 +222,13 @@ main .edition { position:relative; isolation:isolate }
     opacity:.19;
     mask-image:radial-gradient(ellipse 65% 53% at center,black 32%,transparent 99%);
   }
+  /* Fade both layers before the right-hand controls. */
+  .edition::before,.edition::after {
+    mask-image:radial-gradient(ellipse 65% 53% at center,black 32%,transparent 99%),
+      linear-gradient(to right,black 30%,transparent calc(84% - 255px));
+    mask-composite:intersect;
+  }
+  .edition::after { mask-image:linear-gradient(to right,black 30%,transparent calc(84% - 255px)) }
   [data-theme=dark] .edition::before { opacity:.22 }
   .edition::after { left:var(--atlas-center); top:75%; width:60%; height:clamp(195px,16vw,244px); opacity:.42 }
 }

@@ -57,6 +57,8 @@ ARTICLE_HOSTS.update({'www.bangkokpost.com','scroll.in','dailynews.co.tz'})
 
 ARTICLE_HOSTS.update({'havanatimes.org','www.axios.com','diariodecuba.com','www.14ymedio.com','thehill.com','www.capitalfm.co.ke'})
 
+ARTICLE_HOSTS.update(['cambojanews.com', 'civil.ge', 'ictnews.org', 'islandsbusiness.com', 'nairametrics.com', 'news.pts.org.tw', 'oilprice.com', 'punchng.com', 'techcabal.com', 'thewitnesshk.com', 'www.bulatlat.com', 'www.desmog.com', 'www.icelandreview.com', 'www.inside.com.tw', 'www.kyivpost.com', 'www.myjoyonline.com', 'www.pravda.com.ua', 'www.rappler.com'])
+
 def article_thumbnail(article, directory, day):
     """Try share metadata, then article photos and video posters from known publishers, without redirects."""
     try:

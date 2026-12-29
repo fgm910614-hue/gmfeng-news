@@ -98,6 +98,8 @@ def editorial_score(item,now=None):
   score+=1.2;reasons.append('央行领导层变动')
  if re.search(r'air ?strikes?|military strikes?|bombardment|空袭|空襲|军事打击|军事袭击|轰炸|斷交|断交|(?:breaks?|severs?|cuts?) diplomatic (?:relations|ties)|bombardeos?|rompe relaciones diplomáticas',title,re.I):
   score+=2.6;reasons.append('军事行动或外交关系重大变化')
+ if re.search(r'state of emergency|mass evacuation|mandatory evacuation|ceasefire (?:deal reached|takes effect)|declares? (?:a )?pandemic|紧急状态|强制疏散|大规模撤离|停火协议生效|宣布全球大流行',title,re.I):
+  score+=1.8;reasons.append('重大应急措施或停火进展')
  if len(title)<14:score-=0.3
  if not summary:score-=0.3
  if re.search(r'(?i)\b(?:opinion|editorial|review|horoscope|celebrity gossip|live blog)\b|星座|娱乐八卦|评论文章',title):score-=1.1;reasons.append('观点或轻资讯降权')
