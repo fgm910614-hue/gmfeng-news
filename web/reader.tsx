@@ -1,5 +1,5 @@
 import {MarkProvider,Directory,Mark} from './directory';
-import {useEffect,useMemo,useRef,useState} from 'react';
+import {useLayoutEffect,useEffect,useMemo,useRef,useState} from 'react';
 import {Cpu,Landmark,ChartNoAxesCombined,Users,Leaf,Palette,Clapperboard,ArrowUpRight,ArrowLeft,ArrowRight,Bookmark,Check,ChevronDown,ChevronRight,Globe2,Search,SlidersHorizontal,X,RefreshCw,Sun,Moon,Menu,LayoutGrid,List,Info,LockKeyhole,ExternalLink,CheckCheck,Clock3,Newspaper,Command,ArrowUp,MapPin} from 'lucide-react';
 import {buildEvents,normalizeNames,canonical,REGION_ORDER,TOPICS,type Raw,type Event} from './news';
 type Meta={editorialUpdated?:string;lastRefresh:string;checkedAt:string;mode:string;error:string;reportCount:number;eventCount:number;sourceCount:number;feedErrors:number;mergedCount:number;titleReviewed:number};
@@ -36,13 +36,42 @@ function Photo({event,hero=false,onFailure}:{event:Event;hero?:boolean;onFailure
   </div>
 }
 export default function Home(){return <MarkProvider><Reader/></MarkProvider>}
-function Reader(){const [events,setEvents]=useState<Event[]>(initialEvents),[meta,setMeta]=useState<Meta>(emptyMeta),[loading,setLoading]=useState(true),[loadError,setLoadError]=useState('');const [filter,setFilter]=useState<Filter>(defaults),[ready,setReady]=useState(false),[saved,setSaved]=useState<Record<string,Event>>({}),[read,setRead]=useState<string[]>([]),[dark,setDark]=useState(false),[menu,setMenu]=useState(false),[moreFilters,setMoreFilters]=useState(false),[detail,setDetail]=useState<Event|null>(null),[info,setInfo]=useState(false),[toast,setToast]=useState('');const searchRef=useRef<HTMLInputElement>(null),closeRef=useRef<HTMLButtonElement>(null),lastFocus=useRef<HTMLElement|null>(null),modalRef=useRef<HTMLDivElement>(null);
+function ThemePicker(){
+ const key='gmfeng-theme-mode';
+ const [mode,setMode]=useState(()=>{
+   const value=readLocal<string>(key,'auto');
+   return value==='light'||value==='dark'?value:'auto';
+ });
+ useLayoutEffect(()=>{
+   let timer:number;
+   function sync(){
+     clearTimeout(timer);
+     const hour=(new Date().getUTCHours()+8)%24;
+     document.documentElement.dataset.theme=mode==='auto'?(hour>=7&&hour<19?'light':'dark'):mode;
+     if(mode==='auto')timer=window.setTimeout(sync,60000-Date.now()%60000);
+   }
+   sync();
+   document.addEventListener('visibilitychange',sync);
+   window.addEventListener('pageshow',sync);
+   return ()=>{clearTimeout(timer);document.removeEventListener('visibilitychange',sync);window.removeEventListener('pageshow',sync)};
+ },[mode]);
+ const Icon=mode==='auto'?Clock3:mode==='dark'?Moon:Sun;
+ return <label className="icon-button theme-picker" title="显示模式 · 北京时间 07:00 转亮，19:00 转暗">
+   <Icon size={17}/>
+   <select aria-label="显示模式" value={mode} onChange={e=>{setMode(e.target.value);saveLocal(key,e.target.value)}}>
+     <option value="auto">自动（北京时间 07:00–19:00 白日）</option>
+     <option value="light">白日模式</option>
+     <option value="dark">夜间模式</option>
+   </select>
+ </label>
+}
+function Reader(){const [events,setEvents]=useState<Event[]>(initialEvents),[meta,setMeta]=useState<Meta>(emptyMeta),[loading,setLoading]=useState(true),[loadError,setLoadError]=useState('');const [filter,setFilter]=useState<Filter>(defaults),[ready,setReady]=useState(false),[saved,setSaved]=useState<Record<string,Event>>({}),[read,setRead]=useState<string[]>([]),[menu,setMenu]=useState(false),[moreFilters,setMoreFilters]=useState(false),[detail,setDetail]=useState<Event|null>(null),[info,setInfo]=useState(false),[toast,setToast]=useState('');const searchRef=useRef<HTMLInputElement>(null),closeRef=useRef<HTMLButtonElement>(null),lastFocus=useRef<HTMLElement|null>(null),modalRef=useRef<HTMLDivElement>(null);
 async function load(){setLoading(true);setLoadError('');try{const r=await fetch('/data/news.json?_='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const raw=await r.json() as {items:Raw[];editorial_updated_at?:string;last_refresh:string;source_count:number;feed_errors?:unknown[]};if(!Array.isArray(raw.items)||!raw.items.length||!raw.last_refresh)throw Error();const news=buildEvents(raw.items);const metadata:Meta={editorialUpdated:raw.editorial_updated_at,lastRefresh:raw.last_refresh,checkedAt:new Date().toISOString(),mode:'live',error:'',reportCount:raw.items.length,eventCount:news.length,sourceCount:new Set(raw.items.map(n=>n.source)).size,feedErrors:raw.feed_errors?.length||0,mergedCount:raw.items.length-news.length,titleReviewed:news.filter(n=>n.reviewed).length};setEvents(news);setMeta(metadata);saveLocal('gmfeng-v2-last-batch',{events:news,meta:metadata});
 // Migrate bookmarks saved by the original public reader; never discard its data.
 const legacyIds=readLocal<string[]>('daily-signal-bookmarks',[]);if(legacyIds.length&&!readLocal('gmfeng-v2-bookmarks-migrated',false)){const urls=new Set(raw.items.filter(n=>legacyIds.includes(n.id)).map(n=>canonical(n.url)));const migrated=news.filter(n=>n.sources.some(s=>urls.has(s.url)));if(migrated.length)setSaved(prev=>{const next={...prev};for(const n of migrated)if(!next[n.id])next[n.id]=n;saveLocal('gmfeng-v2-saved',next);return next;});saveLocal('gmfeng-v2-bookmarks-migrated',true);}
 }catch{const previous=readLocal<{events:Event[];meta:Meta}|null>('gmfeng-v2-last-batch',null);if(previous?.events?.length){setEvents(previous.events);setMeta({...previous.meta,mode:'snapshot',error:'最新数据暂时无法读取，正在展示此浏览器保存的最近成功批次。'});}else setLoadError('资讯暂时加载失败，请重试。');}finally{setLoading(false)}}
-useEffect(()=>{setFilter(parseURL());setSaved(readLocal('gmfeng-v2-saved',{}));setRead(readLocal('gmfeng-v2-read',[]));let preferred=readLocal<string>('gmfeng-v2-theme','');try{if(!preferred)preferred=localStorage.getItem('gmfeng-news-theme')||'light'}catch{}setDark(preferred==='dark');setReady(true);load();const h=()=>setFilter(parseURL());window.addEventListener('popstate',h);const refresh=()=>{if(document.visibilityState==='visible')load()};document.addEventListener('visibilitychange',refresh);const timer=setInterval(refresh,10*60_000);return ()=>{window.removeEventListener('popstate',h);document.removeEventListener('visibilitychange',refresh);clearInterval(timer)}},[]);
-useEffect(()=>{document.documentElement.dataset.theme=dark?'dark':'light';if(ready)saveLocal('gmfeng-v2-theme',dark?'dark':'light')},[dark,ready]);
+useEffect(()=>{setFilter(parseURL());setSaved(readLocal('gmfeng-v2-saved',{}));setRead(readLocal('gmfeng-v2-read',[]));setReady(true);load();const h=()=>setFilter(parseURL());window.addEventListener('popstate',h);const refresh=()=>{if(document.visibilityState==='visible')load()};document.addEventListener('visibilitychange',refresh);const timer=setInterval(refresh,10*60_000);return ()=>{window.removeEventListener('popstate',h);document.removeEventListener('visibilitychange',refresh);clearInterval(timer)}},[]);
+
 useEffect(()=>{if(!ready)return;const p=new URLSearchParams();if(filter.region!=='全球')p.set('region',filter.region);if(filter.topic!=='全部主题')p.set('topic',filter.topic);if(filter.score!=='0')p.set('min',filter.score);if(filter.q)p.set('q',filter.q);if(filter.sort!=='importance')p.set('sort',filter.sort);if(filter.view!=='list')p.set('view',filter.view);if(filter.tab!=='today')p.set('tab',filter.tab);if(filter.unread)p.set('unread','1');history.replaceState(null,'',location.pathname+(p.size?'?'+p:''))},[filter,ready]);
 useEffect(()=>{const key=(e:KeyboardEvent)=>{if((e.key==='k'&&(e.metaKey||e.ctrlKey))||(e.key==='/'&&!['INPUT','SELECT','TEXTAREA'].includes((e.target as HTMLElement).tagName))){e.preventDefault();searchRef.current?.focus()}if(e.key==='Escape'){setDetail(null);setInfo(false);setMenu(false)}};window.addEventListener('keydown',key);return ()=>window.removeEventListener('keydown',key)},[]);
 useEffect(()=>{if(!detail&&!info)return;lastFocus.current=document.activeElement as HTMLElement;document.body.style.overflow='hidden';closeRef.current?.focus();return ()=>{document.body.style.overflow='';lastFocus.current?.focus()}},[detail,info]);
@@ -75,7 +104,7 @@ return <><a className="skip-link" href="#news-feed">跳至资讯列表</a><div c
 <div className="side-group topic-nav"><div className="nav-label">关 注 领 域</div>{TOPICS.map(t=><button className={'topic-item '+(filter.topic===t?'chosen':'')} key={t} onClick={()=>{patch({topic:t,tab:'today'});setMenu(false)}}>{t}<ArrowUpRight size={12}/></button>)}</div>
 <div className="sidebar-bottom"><button onClick={()=>setInfo(true)}><Info size={15}/>关于与阅读说明</button><div><span className="status-dot"/>开放阅读空间<Globe2 size={12}/></div><small>© {new Date().getFullYear()} GMFENG</small></div></aside>
 {menu&&<button className="menu-shade" aria-label="关闭导航" onClick={()=>setMenu(false)}/>}
-<div className="workspace"><header className="topbar"><div className="topbar-left"><button className="mobile-menu icon-button" aria-label="打开导航" onClick={()=>setMenu(!menu)}><Menu size={21}/></button><span className="mini-brand">GMFENG <em>NEWS</em></span><span className="top-tagline">独立视角，全球脉搏。</span><span className="private-label"><Globe2 size={11}/>全球资讯</span></div><div className="topbar-right"><button className="search-entry" aria-label="搜索资讯并浏览筛选条件" onClick={()=>{searchRef.current?.closest('.filterbar')?.scrollIntoView({block:'center',behavior:'instant'});searchRef.current?.focus({preventScroll:true})}}><Search size={16}/>搜索</button><a className="home-link" href="https://gmfeng.com/" aria-label="返回 GMFENG 主站"><ArrowLeft size={14}/><span><span className="home-link-prefix">返回</span>主站</span></a><span className="top-date">{new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'long',day:'numeric',weekday:'long'}).format(new Date())}</span><button className="icon-button" onClick={()=>setDark(!dark)} aria-label={dark?'切换浅色模式':'切换深色模式'}>{dark?<Sun size={17}/>:<Moon size={17}/>}</button></div></header>
+<div className="workspace"><header className="topbar"><div className="topbar-left"><button className="mobile-menu icon-button" aria-label="打开导航" onClick={()=>setMenu(!menu)}><Menu size={21}/></button><span className="mini-brand">GMFENG <em>NEWS</em></span><span className="top-tagline">独立视角，全球脉搏。</span><span className="private-label"><Globe2 size={11}/>全球资讯</span></div><div className="topbar-right"><button className="search-entry" aria-label="搜索资讯并浏览筛选条件" onClick={()=>{searchRef.current?.closest('.filterbar')?.scrollIntoView({block:'center',behavior:'instant'});searchRef.current?.focus({preventScroll:true})}}><Search size={16}/>搜索</button><a className="home-link" href="https://gmfeng.com/" aria-label="返回 GMFENG 主站"><ArrowLeft size={14}/><span><span className="home-link-prefix">返回</span>主站</span></a><span className="top-date">{new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'long',day:'numeric',weekday:'long'}).format(new Date())}</span><ThemePicker/></div></header>
 <main><section className="edition"><div><div className="eyebrow">THE WORLD, IN PERSPECTIVE <span>— 每日全球精选</span></div><h1>{filter.tab==='saved'?'留住值得再读的。':filter.region!=='全球'?`${filter.region}，正在发生。`:'世界正在发生。'}</h1><p>每天 30–50 条全球资讯，让重要的事，清晰一点。</p></div><div className="edition-meta"><span className="live-line"><span className="status-dot"/>{loading?'正在读取资讯':meta.mode==='live'?'已同步最新采集批次':'已保存的资讯批次'}</span><span>数据采集 {stamp(meta.lastRefresh)} <small>北京时间</small></span>{meta.editorialUpdated&&<span>编辑补充 {stamp(meta.editorialUpdated)} <small>北京时间</small></span>}<button onClick={load} disabled={loading}><RefreshCw size={12} className={loading?'spin':''}/>{loading?'同步中…':'检查更新'}</button></div></section>
 {(old||meta.error||loadError)&&<div className="notice" role="status"><Info size={16}/><span>{loadError||meta.error||'最近采集已超过6小时，请检查原站采集任务。当前显示历史批次。'}</span><button onClick={load}>重试</button></div>}
 <div className="edition-stats"><span><b>{meta.eventCount||'—'}</b> 个独立事件</span><i/><span><b>{meta.reportCount||'—'}</b> 篇来源报道</span><i/><span><b>{meta.sourceCount||'—'}</b> 个来源栏目</span><span className="stat-end">全球视野 · 中国与亚洲持续关注 <Globe2 size={13}/></span></div>
