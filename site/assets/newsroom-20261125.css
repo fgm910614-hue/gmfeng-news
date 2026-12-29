@@ -225,10 +225,10 @@ main .edition { position:relative; isolation:isolate }
   /* Fade both layers before the right-hand controls. */
   .edition::before,.edition::after {
     mask-image:radial-gradient(ellipse 65% 53% at center,black 32%,transparent 99%),
-      linear-gradient(to right,black 30%,transparent calc(84% - 255px));
+      linear-gradient(to right,black 47%,rgba(0,0,0,.32) 65%,transparent 80%);
     mask-composite:intersect;
   }
-  .edition::after { mask-image:linear-gradient(to right,black 30%,transparent calc(84% - 255px)) }
+  .edition::after { mask-image:linear-gradient(to right,black 47%,rgba(0,0,0,.32) 65%,transparent 80%) }
   [data-theme=dark] .edition::before { opacity:.22 }
   .edition::after { left:var(--atlas-center); top:75%; width:60%; height:clamp(195px,16vw,244px); opacity:.42 }
 }
