@@ -217,13 +217,13 @@ main .edition { position:relative; isolation:isolate }
 @media (min-width:1100px) {
   main .edition { min-height:110px }
   .edition::before {
-    left:67%; top:75%; width:66%; height:440px;
-    background-size:87% auto; background-position:50% 43%;
+    left:71%; top:75%; width:58%; height:440px;
+    background-size:99% auto; background-position:50% 43%;
     opacity:.19;
     mask-image:radial-gradient(ellipse 65% 53% at center,black 32%,transparent 99%);
   }
   [data-theme=dark] .edition::before { opacity:.22 }
-  .edition::after { left:62%; top:75%; width:53%; height:154px; opacity:.42 }
+  .edition::after { left:66%; top:75%; width:53%; height:154px; opacity:.42 }
 }
 @media (max-width:1099px) {
   .edition::before,.edition::after { left:62%; width:26% }
