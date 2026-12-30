@@ -138,6 +138,7 @@ export default [
   "th-thumbnailer.cdn-si-edu.com",
   "thebulrushes.com",
   "theconversation.com",
+  "thecradle-main.oss-eu-central-1.aliyuncs.com",
   "thecradle.co",
   "thehill.com",
   "themarkup.org",

@@ -546,7 +546,7 @@
       "source": "中东 The Cradle",
       "category": "中东非洲",
       "published": "2026-12-29T13:36:10+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-30-40010c080ddf1256.webp",
       "score": 7.6,
       "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
       "topic": "安全",
@@ -554,7 +554,8 @@
       "region": "中东非洲",
       "title_zh": "沙特空袭也门医院附近造成至少30人死亡，其中包括医务人员和儿童",
       "summary_zh": "也门卫生当局表示，自 7 月份最近一次升级事件开始以来，该国已将全国 49 个医疗机构作为目标",
-      "coverage": []
+      "coverage": [],
+      "image_original": "https://thecradle-main.oss-eu-central-1.aliyuncs.com/public/articles/49dee994-0385-11f2-b990-00163e02c055.webp"
     },
     {
       "id": "76b9ed13d1ba68a3364b",
