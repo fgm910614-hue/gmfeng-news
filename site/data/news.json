@@ -1,53 +1,345 @@
 {
   "items": [
     {
-      "id": "0ec125c9f53e86002da4",
-      "title": "US and Cuban diplomats spar at United Nations over airstrikes",
-      "summary": "A top Cuban diplomat forcefully rejected claims that his country posed a direct threat to the U.S. homeland, drawing a rebuke at an emergency United Nations meeting from a senior Trump administration official",
-      "url": "https://abcnews.com/International/wireStory/us-cuban-diplomats-spar-united-nations-airstrikes-139230720",
-      "source": "ABC News US",
+      "id": "4a27436b8875625e82d1",
+      "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+      "summary": "The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question whether the truces really are leading the two countries any closer to lasting peace.",
+      "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093?cmp=rss",
+      "source": "CBC 加拿大国际",
       "category": "全球",
-      "published": "2026-12-30T06:54:31+00:00",
-      "image": "/images/daily/2026-12-30-aee2015ecd38357c.webp",
+      "published": "2026-12-30T20:00:58+00:00",
+      "image": "/images/daily/2026-12-30-47e9ef0cf1f3e6ad.webp",
       "score": 9.2,
       "reason": "重大公共事件；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "俄罗斯在第二次停火之前对乌克兰的猛烈轰炸,引发和平问题",
+      "summary_zh": "这些攻击似乎是在莫斯科和基辅加强导弹和无人驾驶飞机活动的模式下,在美国和平努力促成的短期停火前后,促使一些观察者质疑停战是否真正使两国更接近持久和平。",
+      "image_original": "https://i.cbc.ca/ais/9d2c025f-03a3-4263-92ca-0afc1f2186a5,1798650468155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7683%2C4321%29%3B",
+      "coverage": []
+    },
+    {
+      "id": "a71dcca4596e54e23175",
+      "title": "俄乌再交换700名战俘 俄停火前大规模空袭乌克兰",
+      "summary": "俄罗斯与乌克兰周三再度交换战俘，双方各释放350人，是美国斡旋下最新一轮换俘行动。不过，在新年48小时停火生效前数小时，俄罗斯仍对乌克兰发动大规模导弹及无人机攻击，造成多人死伤及全国多地停电。",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261230-%E4%BF%84%E4%B9%8C%E5%86%8D%E4%BA%A4%E6%8D%A2700%E5%90%8D%E6%88%98%E4%BF%98-%E4%BF%84%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%E4%B9%8C%E5%85%8B%E5%85%B0",
+      "source": "RFI 中文",
+      "category": "全球",
+      "published": "2026-12-30T16:18:59+00:00",
+      "image": "/images/daily/2026-12-30-d4ff427bac2ea70a.webp",
+      "score": 9.2,
+      "reason": "重大公共事件；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "俄乌再交换700名战俘 俄停火前大规模空袭乌克兰",
+      "summary_zh": "俄罗斯与乌克兰周三再度交换战俘，双方各释放350人，是美国斡旋下最新一轮换俘行动。不过，在新年48小时停火生效前数小时，俄罗斯仍对乌克兰发动大规模导弹及无人机攻击，造成多人死伤及全国多地停电。",
+      "image_original": "https://s.rfi.fr/media/display/afb398b8-046c-11f2-9b99-c96e65c7c051/w:1024/p:16x9/2026-12-30T155837Z-1563977284-RC2EIPAZ6HPF-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Most of Kyiv without electricity after Russian strikes, Ukraine officials say",
+            "url": "https://www.straitstimes.com/world/europe/most-of-kyiv-without-electricity-after-russian-strikes-officials-say",
+            "source": "The Straits Times World",
+            "published": "2026-12-30T19:25:04+00:00",
+            "title_zh": "大部分基辅在俄罗斯罢工后没有电力,",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Rescue Teams Reach Hundreds of Ukrainian Miners Trapped by Russian Strikes",
+            "url": "https://www.kyivpost.com/post/94252",
+            "source": "独立媒体 · Kyiv Post",
+            "published": "2026-12-30T18:44:12+00:00",
+            "title_zh": "救援队抵达数百名被俄罗斯袭击困在困境中的乌克兰矿工",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "French presidential candidate backs idea of downing Russian missiles over Ukraine",
+            "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070155/",
+            "source": "乌克兰 · Ukrainska Pravda",
+            "published": "2026-12-30T18:43:00+00:00",
+            "title_zh": "法国总统候选人回击俄罗斯导弹击落乌克兰的想法.",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "France ready to study intercepting Russian missiles over Ukraine, air force chief says, drawing Kremlin rebuke",
+            "url": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke",
+            "source": "Meduza",
+            "published": "2026-12-30T18:26:46+00:00",
+            "title_zh": "法国准备在乌克兰上空 研究拦截俄国导弹 空军司令说 克里姆林宫对此表示不满",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Guerre en Ukraine : « Pendant que des missiles tombent sur Kiev, des femmes accouchent dans les abris »",
+            "url": "https://www.lemonde.fr/international/article/2026/12/30/guerre-en-ukraine-pendant-que-des-missiles-tombent-sur-kiev-des-femmes-accouchent-dans-les-abris_6826628_3210.html",
+            "source": "法国 · Le Monde",
+            "published": "2026-12-30T17:30:06+00:00",
+            "title_zh": "乌克兰的Guerre:基辅的Pendant que des missile greenent sur Kiev, des femes accoucent dans les bris ⁇",
+            "summary_zh": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "50bcb1cbc6ab717f7318",
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "summary": "HAVANA — A defiant Cuban President Miguel Diaz-Canel vowed Wednesday that his country will never \"kneel\" before the U.S. \"empire,\" as Washington pressed for an end to the communist government in the wake of an airstrike on Havana. President Donald Trump said his administration was in talks with the Caribbean island's leadership after Monday's bombing of a naval shipyard, which he claimed housed drones and torpedoes that posed a security threat to the Unite",
+      "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike?utm_source=rss",
+      "source": "The Korea Times",
+      "category": "亚洲",
+      "published": "2026-12-30T21:22:03+00:00",
+      "image": "/images/daily/2026-12-30-47ea6c744b9c49d2.webp",
+      "score": 8.5,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "美国和古巴外交官在联合国就空袭发生争执",
-      "summary_zh": "一名古巴高级外交官强烈否认古巴对美国本土构成直接威胁的说法，并在联合国紧急会议上遭到特朗普政府高级官员的谴责",
-      "image_original": "https://s.abcnews.com/images/US/wirestory_6abbc8ff56392875063e3f21aeb073dd_4x3_384.jpg",
+      "title_zh": "在空袭之后,古巴发誓永远不要在美国面前“视线”",
+      "summary_zh": "哈瓦纳(Havana)——一位叛逆的古巴总统米格尔·迪亚斯-卡内尔(Miguel Diaz-Canel)星期三宣誓说,他的国家永远不会在美国\"恩庇尔\"之前\"克涅尔\",华盛顿在空袭哈瓦那后敦促结束共产主义政府.唐纳德·特朗普总统说,周一海军造船厂被炸后,他的政府正与加勒比海岛国领导人会谈,他声称该造船厂存放了无人机和鱼雷,对联合号构成安全威胁.",
+      "image_original": "https://newsimg.koreatimes.co.kr/2026/12/31/3cb43452-a67d-4dab-9600-a6d4401bf7a1.jpg",
       "coverage": [
         {
           "direct": true,
           "report": {
-            "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-            "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+            "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+            "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
             "source": "印度教徒报 · 国际",
-            "published": "2026-12-29T20:28:13+00:00",
-            "title_zh": "美国和古巴外交官在联合国就空袭发生争执",
-            "summary_zh": "美国和古巴外交官在联合国就空袭发生争执"
+            "published": "2026-12-30T17:19:51+00:00",
+            "title_zh": "在空袭之后,古巴绝不向美国发誓“Kneel”",
+            "summary_zh": ""
           }
         },
+        {
+          "direct": true,
+          "report": {
+            "title": "Cuba vows never to ‘kneel’ before US in wake of airstrike",
+            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
+            "source": "马来西亚 Free Malaysia Today",
+            "published": "2026-12-30T15:41:12+00:00",
+            "title_zh": "古巴在空袭之后,",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": true,
+          "report": {
+            "title": "Cuba vows never to 'kneel' before United States in wake of airstrike",
+            "url": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml",
+            "source": "Buenos Aires Times",
+            "published": "2026-12-30T15:32:24+00:00",
+            "title_zh": "在空袭之后,古巴发誓永远不要在美国面前“闪烁”",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+            "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+            "source": "Guardian World",
+            "published": "2026-12-30T19:22:49+00:00",
+            "title_zh": "古巴总统发誓绝不投降,因为世界领导人谴责特朗普的空袭"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘Cuba never developed powers to attack US’ - top official says",
+            "url": "https://www.irishtimes.com/world/americas/2026/12/30/live-updates-cuba-latest-us-attacks/",
+            "source": "The Irish Times",
+            "published": "2026-12-30T19:14:00+00:00",
+            "title_zh": "古巴从未发展出攻击美国的力量,",
+            "summary_zh": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "b4ece4887e73834e2ccb",
+      "title": "美空襲古巴前獲無人機情資 傳為政權內部異議者提供",
+      "summary": "（中央社華盛頓30日綜合外電報導）美國政府一名高層官員表示，在美軍對古巴發動空襲前，古巴共產政權內部的異議人士曾分享古巴無人機隊的相關情資。",
+      "url": "https://www.cna.com.tw/news/aopl/202612310010.aspx",
+      "source": "中央社",
+      "category": "全球",
+      "published": "2026-12-30T20:42:42+00:00",
+      "image": "/images/daily/2026-12-30-b7aed7a67503f442.webp",
+      "score": 8.5,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "美洲",
+      "title_zh": "美空襲古巴前獲無人機情資 傳為政權內部異議者提供",
+      "summary_zh": "（中央社華盛頓30日綜合外電報導）美國政府一名高層官員表示，在美軍對古巴發動空襲前，古巴共產政權內部的異議人士曾分享古巴無人機隊的相關情資。",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？",
+            "url": "https://www.bbc.com/zhongwen/articles/cw077z4n8kgvo/trad?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Chinese",
+            "published": "2026-12-30T09:42:54+00:00",
+            "title_zh": "特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？",
+            "summary_zh": "特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+            "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike?utm_source=rss",
+            "source": "The Korea Times",
+            "published": "2026-12-30T21:22:03+00:00",
+            "title_zh": "在空袭之后,古巴发誓永远不要在美国面前“视线”"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+            "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+            "source": "Guardian World",
+            "published": "2026-12-30T19:22:49+00:00",
+            "title_zh": "古巴总统发誓绝不投降,因为世界领导人谴责特朗普的空袭"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "‘Cuba never developed powers to attack US’ - top official says",
+            "url": "https://www.irishtimes.com/world/americas/2026/12/30/live-updates-cuba-latest-us-attacks/",
+            "source": "The Irish Times",
+            "published": "2026-12-30T19:14:00+00:00",
+            "title_zh": "古巴从未发展出攻击美国的力量,",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
+            "url": "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578",
+            "source": "ABC Australia",
+            "published": "2026-12-30T19:12:51+00:00",
+            "title_zh": "为什么特朗普对古巴的进攻不会取得与委内瑞拉相同的结果.",
+            "summary_zh": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "90bdb4520c54efc90ab7",
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "source": "Guardian World",
+      "category": "全球",
+      "published": "2026-12-30T19:22:49+00:00",
+      "image": "/images/daily/2026-12-30-3096296e2fc2b320.webp",
+      "score": 8.5,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "美洲",
+      "title_zh": "古巴总统发誓绝不投降,因为世界领导人谴责特朗普的空袭",
+      "summary_zh": "Miguel Díaz-Canel说, 攻击哈瓦那是“荒谬的 ” , 因为古巴对美国古巴危机没有威胁 — — 最新消息, 古巴领导人发誓永远不要“在帝国面前站住脚 ” , 在美国受到全球领导人的进一步批评时, 古巴总统星期三说,古巴永远不会投降,轰炸海军造船厂是“完全荒谬的”,因为哈瓦那说:",
+      "image_original": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346",
+      "coverage": [
         {
           "direct": false,
           "report": {
             "title": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
             "url": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
-            "source": "PBS NewsHour 国际",
+            "source": "PBS NewsHour · 政治",
             "published": "2026-12-29T16:27:04+00:00",
-            "title_zh": "无人机和门罗主义是特朗普和官员为古巴空袭辩护的理由之一",
-            "summary_zh": "无人机和门罗主义是特朗普和官员为古巴空袭辩护的理由之一"
+            "title_zh": "德龙和门罗理论是特朗普和官员为古巴空袭辩解的理由之一。",
+            "summary_zh": ""
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "Protesters clash during UK demonstrations over US airstrikes on Cuba",
-            "url": "https://www.premiumtimesng.com/foreign/935761-protesters-clash-during-uk-demonstrations-over-us-airstrikes-on-cuba.html",
-            "source": "Premium Times Nigeria",
-            "published": "2026-12-30T12:36:09+00:00",
-            "title_zh": "抗议者在英国因美国空袭古巴而举行的示威活动中发生冲突"
+            "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+            "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike?utm_source=rss",
+            "source": "The Korea Times",
+            "published": "2026-12-30T21:22:03+00:00",
+            "title_zh": "在空袭之后,古巴发誓永远不要在美国面前“视线”"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Trump claims 'extremely good talks' between US and Cuba after US airstrikes on Havana",
+            "url": "https://www.thejournal.ie/us-airstrikes-on-cuba-7271271-Dec2026/",
+            "source": "爱尔兰 The Journal",
+            "published": "2026-12-30T18:46:00+00:00",
+            "title_zh": "特朗普宣称美国和古巴在美国空袭哈瓦那后,"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "China joins global condemnation of US attack as Trump vows a ‘free Cuba’",
+            "url": "https://www.straitstimes.com/world/china-joins-global-condemnation-of-us-attack-as-trump-vows-a-free-cuba",
+            "source": "The Straits Times World",
+            "published": "2026-12-30T18:43:05+00:00",
+            "title_zh": "中国加入全球谴责美国攻击的行列,",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+            "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2026-12-30T17:19:51+00:00",
+            "title_zh": "在空袭之后,古巴绝不向美国发誓“Kneel”",
+            "summary_zh": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "5a58818b4999ab5c4fa8",
+      "title": "Trump claims 'extremely good talks' between US and Cuba after US airstrikes on Havana",
+      "summary": "Washington insisted its attack had been justified, and that Cuba posed a military threat to the United States – a claim rejected by Havana and questioned by analysts.",
+      "url": "https://www.thejournal.ie/us-airstrikes-on-cuba-7271271-Dec2026/",
+      "source": "爱尔兰 The Journal",
+      "category": "欧洲",
+      "published": "2026-12-30T18:46:00+00:00",
+      "image": "/images/daily/2026-12-30-c40aa3e19adc1568.webp",
+      "score": 7.6,
+      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "美洲",
+      "title_zh": "特朗普宣称美国和古巴在美国空袭哈瓦那后,",
+      "summary_zh": "华盛顿坚持认为其袭击是有道理的,古巴对美国构成军事威胁,哈瓦那拒绝了这一说法,分析家对此提出质疑.",
+      "image_original": "https://c3.thejournal.ie/media/2026/12/havana-cuba-29th-dec-2026-havana-cuba-december-28-2026-thousands-of-cubans-march-in-havana-during-a-demonstration-called-by-the-cuban-presidency-to-condemn-a-us-military-attack-on-a-military-a0227aa5-0275-4f78-a843-a29e45a4a747-630x420.jpg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Putin Talks Cuba With Trump While Bombarding Ukraine",
+            "url": "https://www.kyivpost.com/post/94250",
+            "source": "独立媒体 · Kyiv Post",
+            "published": "2026-12-30T17:11:05+00:00",
+            "title_zh": "普京在轰炸乌克兰时与特朗普谈古巴",
+            "summary_zh": ""
           }
         },
         {
@@ -57,196 +349,128 @@
             "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
             "source": "CBC 加拿大国际",
             "published": "2026-12-30T11:10:14+00:00",
-            "title_zh": "教皇利奥表示，美国和古巴在空袭后进行认真的谈判“比以往任何时候都更加紧迫”",
-            "summary_zh": "教皇利奥表示，美国和古巴在空袭后进行认真的谈判“比以往任何时候都更加紧迫”"
+            "title_zh": "教宗利奥说,美国,古巴在空袭后进行严肃的会谈\"比以往更加紧迫\".",
+            "summary_zh": ""
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after airstrikes",
-            "url": "https://www.rappler.com/world/global-affairs/pope-leo-calls-sincere-constructive-united-states-cuba-talks/",
-            "source": "Rappler Philippines",
-            "published": "2026-12-30T11:04:38+00:00",
-            "title_zh": "教皇利奥呼吁美国与古巴在空袭后进行“真诚和建设性”的会谈",
-            "summary_zh": "教皇利奥呼吁美国与古巴在空袭后进行“真诚和建设性”的会谈"
+            "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+            "url": "https://www.koreatimes.co.kr/world/20261231/china-joins-global-condemnation-of-us-attack-as-trump-vows-a-free-cuba?utm_source=rss",
+            "source": "The Korea Times",
+            "published": "2026-12-30T21:22:03+00:00",
+            "title_zh": "中国与全球一起谴责美国攻击,",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+            "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+            "source": "Guardian World",
+            "published": "2026-12-30T19:22:49+00:00",
+            "title_zh": "古巴总统发誓绝不投降,因为世界领导人谴责特朗普的空袭"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
+            "url": "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578",
+            "source": "ABC Australia",
+            "published": "2026-12-30T19:12:51+00:00",
+            "title_zh": "为什么特朗普对古巴的进攻不会取得与委内瑞拉相同的结果.",
+            "summary_zh": ""
           }
         }
       ]
     },
     {
-      "id": "383fac91fa23e02ab2a6",
-      "title": "就在空袭古巴前几个小时，特朗普“涉台”帖文为习近平送上新年大礼",
-      "summary": "大家好，欢迎收听法国报纸摘要，周三12月30日出刊的法国主流日报头版议题显得分散，但美国空袭古巴的后续则依然是各报国际版的关注焦点，据《费加罗报》报道，北京周二呼吁华盛顿停止对古巴的军事行动，并警告称这可能导致紧张局势升级。中国外交部还重申了对古巴主权的支持。除此之外《十字架报》国际版刊登分析文章指出，就在美军空袭古巴前几个小时，12月27日星期天，美国总统特朗普在其社媒平台Truth Social上发帖，明确称台湾是中国的一部分。",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261230-%E5%B0%B1%E5%9C%A8%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%89%8D%E5%87%A0%E4%B8%AA%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B6%89%E5%8F%B0-%E5%B8%96%E6%96%87%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E5%A4%A7%E7%A4%BC",
-      "source": "RFI 中文",
-      "category": "全球",
-      "published": "2026-12-30T10:56:46+00:00",
-      "image": "/images/daily/2026-12-30-2d581b1f038a7a89.webp",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
+      "id": "f7a103f67f8fd0f29054",
+      "title": "Kim Jong-un desplegará más misiles intercontinentales en respuesta al bombardeo de EE UU sobre La Habana",
+      "summary": "\"Estados Unidos ha vuelto a cruzar una línea roja\", afirma el dictador norcoreano, que aun así presume de su \"excelente\" relación con Trump",
+      "url": "https://www.14ymedio.com/internacional/kim-jong-desplegara-misiles-intercontinentales-respuesta-bombardeo-ee-uu-habana_1_1135152.html",
+      "source": "古巴 14ymedio",
+      "category": "美洲",
+      "published": "2026-12-30T18:40:54+00:00",
+      "image": "/images/daily/2026-12-30-9b2f6361547d14a7.webp",
+      "score": 7.6,
+      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "就在空袭古巴前几个小时，特朗普“涉台”帖文为习近平送上新年大礼",
-      "summary_zh": "大家好，欢迎收听法国报纸摘要，周三12月30日出刊的法国主流日报头版议题显得分散，但美国空袭古巴的后续则依然是各报国际版的关注焦点，据《费加罗报》报道，北京周二呼吁华盛顿停止对古巴的军事行动，并警告称这可能导致紧张局势升级。中国外交部还重申了对古巴主权的支持。除此之外《十字架报》国际版刊登分析文章指出，就在美军空袭古巴前几个小时，12月27日星期天，美国总统特朗普在其社媒平台Truth Social上发帖，明确称台湾是中国的一部分。",
-      "image_original": "https://s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg",
-      "coverage": [
-        {
-          "direct": false,
-          "report": {
-            "title": "Protesters clash during UK demonstrations over US airstrikes on Cuba",
-            "url": "https://www.premiumtimesng.com/foreign/935761-protesters-clash-during-uk-demonstrations-over-us-airstrikes-on-cuba.html",
-            "source": "Premium Times Nigeria",
-            "published": "2026-12-30T12:36:09+00:00",
-            "title_zh": "抗议者在英国因美国空袭古巴而举行的示威活动中发生冲突"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "美军空袭古巴：特朗普与鲁比奥要的是什么？｜Whatsnew",
-            "url": "https://theinitium.com/20261230-whatsnew-us-cuba-airstrikes-next-step-zh-hans/",
-            "source": "端传媒",
-            "published": "2026-12-30T06:30:00+00:00",
-            "title_zh": "美军空袭古巴：特朗普与鲁比奥要的是什么？｜Whatsnew",
-            "summary_zh": "美军空袭古巴：特朗普与鲁比奥要的是什么？｜Whatsnew"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-            "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-            "source": "Guardian Americas",
-            "published": "2026-12-30T15:00:07+00:00",
-            "title_zh": "古巴总统誓言反抗特朗普政府的压力并对美国发动袭击的原因表示怀疑 - 直播",
-            "summary_zh": "古巴总统誓言反抗特朗普政府的压力并对美国发动袭击的原因表示怀疑 - 直播"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
-            "url": "https://www.washingtonpost.com/world/2026/12/30/kim-jong-un-says-us-actions-cuba-justify-north-koreas-military-expansion/",
-            "source": "The Washington Post World",
-            "published": "2026-12-30T15:00:00+00:00",
-            "title_zh": "金正恩称美国在古巴的行动证明朝鲜的军事扩张是正当的",
-            "summary_zh": "金正恩称美国在古巴的行动证明朝鲜的军事扩张是正当的"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Monroe Doctrine behind U.S. attack on Cuba, analyst in China asserts",
-            "url": "https://www.plenglish.com/news/2026/12/30/monroe-doctrine-behind-u-s-attack-on-cuba-analyst-in-china-asserts/",
-            "source": "拉美通讯社",
-            "published": "2026-12-30T14:30:27+00:00",
-            "title_zh": "中国分析人士称美国袭击古巴背后是门罗主义",
-            "summary_zh": "中国分析人士称美国袭击古巴背后是门罗主义"
-          }
-        }
-      ]
+      "title_zh": "Kim Jong-un desplegará más misiles 洲际反弹事件 反弹 EE UU sobre La Habana",
+      "summary_zh": "\"乌尼多斯万岁\"(Estados Unidos ha vuelto a cruzar una línea roja), 英語:firda el dictador Norcoreano, que aun así presiden de su \"excleente\" (英語:relación con Trump) 互联网档案馆的存檔,存档日期2013-12-22.",
+      "image_original": "https://static.14ymedio.com/clip/bb3c4984-546c-4a96-98d4-02236d675571_source-aspect-ratio_default_0.jpg",
+      "coverage": []
     },
     {
-      "id": "32f24effb037a8af6c78",
-      "title": "Russian attacks trap 223 miners in Ukraine before ceasefire takes effect",
-      "summary": "At least one person killed as apartment block and kindergarten are damaged in Kyiv",
-      "url": "https://www.irishtimes.com/world/europe/2026/12/30/russian-attacks-trap-223-miners-in-ukraine-before-ceasefire-takes-effect/",
-      "source": "The Irish Times",
-      "category": "欧洲",
-      "published": "2026-12-30T10:55:24+00:00",
-      "image": "/images/daily/2026-12-30-a659f8918c4b807d.webp",
-      "score": 8.4,
-      "reason": "重大公共事件；重大应急措施或停火进展；规则优先级估计，非事实可信度评级",
+      "id": "c768095cba532fe4a10e",
+      "title": "Fed minutes signal more rate hikes, heightened inflation concerns",
+      "summary": "WASHINGTON — A solid majority of U.S. Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes of the two-day session. The Fed unanimously approved a quarter-point policy rate increase to a 4.00-4.25 percent range at its last two-day session, with",
+      "url": "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns?utm_source=rss",
+      "source": "The Korea Times",
+      "category": "亚洲",
+      "published": "2026-12-30T21:22:03+00:00",
+      "image": "/images/daily/2026-12-30-5103267068406b23.webp",
+      "score": 7.5,
+      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "亚洲",
+      "title_zh": "美联储几分钟显示利率上升 通货膨胀问题增加",
+      "summary_zh": "(原始内容存档于2018-09-27). WHINGTON – 美国的绝对多数.美联储官员在央行12月8日至9日的会议上看到,2027年需要进一步提速,通货膨胀一直停留在高水平,预计经济会增长,根据两天会议的记录,货币政策还不足以承受需求.美联储在最后两天的会议上一致批准将四分之一的政策利率提高到4.00-4.25%之间,",
+      "image_original": "https://newsimg.koreatimes.co.kr/2026/12/31/79b5e8bc-07a9-4f1f-a660-cf1e2305b070.jpg",
+      "coverage": []
+    },
+    {
+      "id": "1a7b02eb7ce2164d0ee2",
+      "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show",
+      "summary": "US Federal Reserve officials at their last meeting expressed near unanimity about the need to continue raising interest rates to bring down inflation, while some also argued more aggressive action may be necessary. The US central bank unanimously approved a 25 basis point rate increase at its December 8-9 meeting to bring the federal funds rate to a target range of 4 to 4.25 per cent . Most central banks in the Gulf similarly raised interest rates by a qua",
+      "url": "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/",
+      "source": "The National UAE",
+      "category": "中东非洲",
+      "published": "2026-12-30T20:48:36+00:00",
+      "image": "/images/daily/2026-12-30-194409fdc9132a2c.webp",
+      "score": 7.5,
+      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "中东非洲",
+      "title_zh": "美国美联储官员认为需要增加利率,",
+      "summary_zh": "美联储官员在上次会议上表示,有必要继续提高利率以降低通货膨胀,他们几乎一致,而有些人还认为有必要采取更积极的行动。 美国中央银行在其12月8日至9日的会议上一致批准提高25个基点利率,使联邦基金利率达到4%至4.25%的目标。海湾大多数中央银行同样提高了利率",
+      "image_original": "https://www.thenationalnews.com/resizer/v2/ZFYQTELH3VHLKYM6OPPX5AJSEA.jpg?auth=16441436f12e1333d1bd6c92e259eaea7eb679635b5d0fa722e7ff4993f92f4c&smart=true&width=4668&height=3112",
+      "coverage": []
+    },
+    {
+      "id": "573f5918b84895826817",
+      "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+      "summary": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies",
+      "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+      "source": "ABC News US",
+      "category": "全球",
+      "published": "2026-12-30T13:30:27+00:00",
+      "image": "/images/daily/2026-12-30-eb06c21750daa971.webp",
+      "score": 8.0,
+      "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "title_zh": "停火生效前，俄罗斯袭击乌克兰223名矿工",
-      "summary_zh": "基辅公寓楼和幼儿园受损造成至少一人死亡",
-      "image_original": "https://www.irishtimes.com/resizer/v2/QXBR5X3QRX6UFOHNE7LLFCQMVQ.jpg?auth=c192ef12893d5d09131dedacd4dee274af62632d9997d055f27b7bdeb2d4a73b&smart=true&width=1200&height=800",
+      "title_zh": "俄罗斯在战俘交换和短暂停火之前袭击了乌克兰的军事和能源场地",
+      "summary_zh": "据俄罗斯国家通讯社报道, 俄罗斯和乌克兰已经进入了 最大的战俘交换的最后阶段。",
+      "image_original": "https://s.abcnews.com/images/International/wirestory_d0b8232d8d353420dae9849ba5166116_4x3_384.jpg",
       "coverage": [
         {
           "direct": false,
           "report": {
-            "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
-            "url": "https://www.egyptindependent.com/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/",
-            "source": "埃及独立报",
-            "published": "2026-12-30T13:33:33+00:00",
-            "title_zh": "俄罗斯在新年停火前袭击乌克兰，数万人断电"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Russian strikes plunge parts of Ukraine into darkness before New Year truce",
-            "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
-            "source": "ABC Australia",
-            "published": "2026-12-30T12:46:29+00:00",
-            "title_zh": "新年休战前，俄罗斯的空袭使乌克兰部分地区陷入黑暗",
-            "summary_zh": "新年休战前，俄罗斯的空袭使乌克兰部分地区陷入黑暗"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Russia launches major missile and drone attack on Ukraine just before New Year’s ceasefire. Kryvyi Rih and Kharkiv left without power.",
-            "url": "https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power",
-            "source": "Meduza",
-            "published": "2026-12-30T10:41:30+00:00",
-            "title_zh": "就在新年停火之前，俄罗斯对乌克兰发动了大规模导弹和无人机袭击。克里沃罗格和哈尔科夫离开时没有权力。",
-            "summary_zh": "就在新年停火之前，俄罗斯对乌克兰发动了大规模导弹和无人机袭击。克里沃罗格和哈尔科夫离开时没有权力。"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Russian missiles pound Ukraine hours before New Year truce",
-            "url": "https://www.rapporteur.com/news/russian-missiles-pound-ukraine-hours-before-new-year-truce/",
-            "source": "Euractiv",
-            "published": "2026-12-30T08:31:01+00:00",
-            "title_zh": "新年休战前几小时俄罗斯导弹袭击乌克兰",
-            "summary_zh": "新年休战前几小时俄罗斯导弹袭击乌克兰"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire",
-            "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
-            "source": "Guardian Europe",
-            "published": "2026-12-30T01:13:22+00:00",
-            "title_zh": "乌克兰战争简报：新年停火前俄罗斯空袭基辅"
-          }
-        }
-      ]
-    },
-    {
-      "id": "694ddd84ac514617b3f2",
-      "title": "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire",
-      "summary": "Fresh attack on ​Ukrainian capital comes before a planned holiday truce and prisoner swap. What we know on day 1,771 Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
-      "source": "Guardian Europe",
-      "category": "欧洲",
-      "published": "2026-12-30T01:13:22+00:00",
-      "image": "/images/daily/2026-12-30-b53316d3e37ddb09.webp",
-      "score": 9.5,
-      "reason": "重大公共事件；公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "乌克兰战争简报：新年停火前俄罗斯空袭基辅",
-      "summary_zh": "在计划的假期休战和囚犯交换之前，乌克兰首都遭受了新的袭击。我们在第 1,771 天知道了什么 继续阅读...",
-      "image_original": "https://i.guim.co.uk/img/media/39c0f3a83566738d2105148f0a143d1882626a8e/568_0_5658_4529/master/5658.jpg?width=140&quality=85&auto=format&fit=max&s=90eed5c7c66a925a98f8c4873bf1bf96",
-      "coverage": [
-        {
-          "direct": false,
-          "report": {
-            "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
-            "url": "https://www.egyptindependent.com/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/",
-            "source": "埃及独立报",
-            "published": "2026-12-30T13:33:33+00:00",
-            "title_zh": "俄罗斯在新年停火前袭击乌克兰，数万人断电"
+            "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+            "source": "Al Jazeera All",
+            "published": "2026-12-30T15:31:35+00:00",
+            "title_zh": "俄罗斯袭击基辅,破坏新年停火前的幼儿园",
+            "summary_zh": ""
           }
         },
         {
@@ -257,18 +481,29 @@
             "source": "加纳 · MyJoyOnline",
             "published": "2026-12-30T14:10:23+00:00",
             "title_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击",
-            "summary_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击"
+            "summary_zh": ""
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "published": "2026-12-30T13:14:06+00:00",
-            "title_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击",
-            "summary_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击"
+            "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
+            "url": "https://www.egyptindependent.com/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/",
+            "source": "埃及独立报",
+            "published": "2026-12-30T13:33:33+00:00",
+            "title_zh": "随着俄罗斯在新年停火前进攻乌克兰,成千上万人没有权力",
+            "summary_zh": ""
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
+            "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
+            "source": "CBC 加拿大国际",
+            "published": "2026-12-30T11:16:06+00:00",
+            "title_zh": "俄国、乌克兰在48小时休战之前 交换致命的打击后 开始交换俘虏",
+            "summary_zh": ""
           }
         },
         {
@@ -278,95 +513,143 @@
             "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk?cid=external-feeds_iluminar_flipboard",
             "source": "CNN via Flipboard",
             "published": "2026-12-30T08:32:17+00:00",
-            "title_zh": "俄罗斯和乌克兰在新年停火前进行致命袭击",
-            "summary_zh": "俄罗斯和乌克兰在新年停火前进行致命袭击"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Russian strikes plunge parts of Ukraine into darkness before New Year truce",
-            "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
-            "source": "ABC Australia",
-            "published": "2026-12-30T12:46:29+00:00",
-            "title_zh": "新年休战前，俄罗斯的空袭使乌克兰部分地区陷入黑暗",
-            "summary_zh": "新年休战前，俄罗斯的空袭使乌克兰部分地区陷入黑暗"
+            "title_zh": "俄罗斯和乌克兰在新年停火前进行致命贸易打击",
+            "summary_zh": ""
           }
         }
       ]
     },
     {
-      "id": "f24399949a94cf367c1e",
-      "title": "U.S. attack on Cuba updates on December 29, 2026: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
-      "summary": "Trump faces mounting questions over Cuba strikes as protests erupt across Europe, India",
-      "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
-      "source": "印度教徒报 · 国际",
-      "category": "全球",
-      "published": "2026-12-30T00:11:03+00:00",
-      "image": "/images/daily/2026-12-30-a42dfc67048b7149.webp",
-      "score": 9.2,
-      "reason": "重大公共事件；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "id": "adcb306b026572282198",
+      "title": "UN chief condemns US military strikes on Cuba as violation of international law",
+      "summary": "Stating that the force of law must prevail over the law of force, outgoing United Nations Secretary General Antonio Guterres on Tuesday, Dec. 29, strongly condemned the United States’ military attack on Cuba the day before. “Yesterday, the United States carried out military strikes against Cuba,” Guterres told an emergency meeting of the UN Security … Read More",
+      "url": "https://www.caribbeanlife.com/un-chief-us-military-cuba-violation-law/",
+      "source": "Caribbean Life",
+      "category": "美洲",
+      "published": "2026-12-30T16:40:47+00:00",
+      "image": "/images/daily/2026-12-30-7fa5556a170acced.webp",
+      "score": 7.6,
+      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "2026年12月29日美国对古巴的进攻最新消息:美国顶级外交官在联合国安全理事会紧急会议上对空袭展开攻击.",
-      "summary_zh": "特朗普面临越来越多的关于古巴罢工的质疑,",
+      "title_zh": "联合国首长谴责美国对古巴的军事打击违反了国际法。",
+      "summary_zh": "即将卸任的联合国秘书长安东尼奥·古特雷斯在12月29日星期二指出,法律力量必须战胜武力法则,他强烈谴责美国前一天对古巴的军事攻击。 “昨天,美国对古巴进行了军事攻击。 ”古特雷斯告诉联合国安全局紧急会议。",
+      "image_original": "https://www.caribbeanlife.com/wp-content/uploads/2026/12/2026-12-29T153227Z_1411006073_RC2RHPAIQ83I_RTRMADP_3_CUBA-CRISIS-USA-UN.jpg?quality=51&w=384",
       "coverage": [
         {
           "direct": false,
           "report": {
-            "title": "US and Cuban diplomats spar at United Nations over airstrikes",
-            "url": "https://abcnews.com/International/wireStory/us-cuban-diplomats-spar-united-nations-airstrikes-139230720",
-            "source": "ABC News US",
-            "published": "2026-12-30T06:54:31+00:00",
-            "title_zh": "美国和古巴外交官在联合国就空袭发生争执"
+            "title": "UN experts condemn US military strikes on Cuba",
+            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/un-experts-condemn-us-military-strikes-on-cuba",
+            "source": "马来西亚 Free Malaysia Today",
+            "published": "2026-12-30T12:23:59+00:00",
+            "title_zh": "联合国专家谴责美国对古巴的军事打击",
+            "summary_zh": ""
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "First Thing: UN security council members denounce US attack on Cuba",
-            "url": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
-            "source": "Guardian US",
-            "published": "2026-12-30T13:16:09+00:00",
-            "title_zh": "第一件事：联合国安理会成员谴责美国对古巴的袭击",
-            "summary_zh": "第一件事：联合国安理会成员谴责美国对古巴的袭击"
+            "title": "UN experts condemn US military strikes on Cuba",
+            "url": "https://www.straitstimes.com/world/europe/un-experts-condemn-us-military-strikes-on-cuba",
+            "source": "The Straits Times World",
+            "published": "2026-12-30T12:06:26+00:00",
+            "title_zh": "联合国专家谴责美国对古巴的军事打击",
+            "summary_zh": ""
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-            "url": "https://nilepost.co.ug/news/397291/us-defends-attack-on-cuba-after-fierce-criticism-from-china-and-russia-at-emergency-un-meeting",
-            "source": "乌干达 Nile Post",
-            "published": "2026-12-30T02:18:23+00:00",
-            "title_zh": "在联合国紧急会议上遭到中国和俄罗斯的猛烈批评后，美国为对古巴的袭击进行辩护",
-            "summary_zh": "在联合国紧急会议上遭到中国和俄罗斯的猛烈批评后，美国为对古巴的袭击进行辩护"
+            "title": "AU Commission expresses deep concern over US military strikes against Cuba",
+            "url": "https://www.ghanabusinessnews.com/2026/12/30/au-commission-expresses-deep-concern-over-us-military-strikes-against-cuba/",
+            "source": "Ghana Business News",
+            "published": "2026-12-30T08:34:13+00:00",
+            "title_zh": "非盟委员会对美国对古巴的军事打击深表关切。",
+            "summary_zh": ""
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "Security Council LIVE: US attack on Cuba",
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-            "source": "UN News",
-            "published": "2026-12-29T12:00:00+00:00",
-            "title_zh": "安理会直播：美国袭击古巴",
-            "summary_zh": "安理会直播：美国袭击古巴"
+            "title": "No, China is not taking Cuba strikes as a cue to attack Taiwan",
+            "url": "https://responsiblestatecraft.org/china-taiwan-cbua/",
+            "source": "Responsible Statecraft",
+            "published": "2026-12-30T18:33:25+00:00",
+            "title_zh": "不,中国不会把古巴的罢工当作攻击台湾的线索",
+            "summary_zh": ""
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "Namibians condemn America’s attack on Cuba at UN meeting",
-            "url": "https://www.namibian.com.na/namibians-condemn-americas-attack-on-cuba-at-un-meeting/",
-            "source": "The Namibian",
-            "published": "2026-12-30T13:14:00+00:00",
-            "title_zh": "纳米比亚人在联合国会议上谴责美国对古巴的袭击",
-            "summary_zh": "纳米比亚人在联合国会议上谴责美国对古巴的袭击"
+            "title": "US military aggression on Cuba condemned in Guatemala",
+            "url": "https://www.plenglish.com/news/2026/12/30/us-military-aggression-on-cuba-condemned-in-guatemala/",
+            "source": "拉美通讯社",
+            "published": "2026-12-30T17:00:51+00:00",
+            "title_zh": "美国对古巴的军事侵略在危地马拉受到谴责",
+            "summary_zh": ""
           }
         }
       ]
+    },
+    {
+      "id": "a171422c7d7264db1e40",
+      "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
+      "summary": "Iran is accusing Israel of assassinating a scientist, while a vessel caught fire after being hit by a projectile off the United Arab Emirates’ coast, the U.K. military’s maritime monitoring agency says. Separately, more people are dead in Yemen after a series of airstrikes were reported Wednesday, …",
+      "url": "https://apnews.com/article/mideast-syria-israel-turkey-december-30-2026-3f071bcb9d946e62e5ffb7f6c6fe8bad?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "Associated Press via Flipboard",
+      "category": "全球",
+      "published": "2026-12-30T16:12:48+00:00",
+      "image": "/images/daily/2026-12-30-b90cb596647f44e1.webp",
+      "score": 7.6,
+      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中东非洲",
+      "title_zh": "也门和沙特阿拉伯各地的空袭以及其他中东部新闻",
+      "summary_zh": "伊朗指责以色列刺杀一名科学家, 而一艘船只在阿联酋海岸被射弹击中后着火, 另外,在也门发生一系列空袭事件后,",
+      "image_original": "https://ic-cdn.flipboard.com/apnews.com/1e5586fef32b407d076f6d589ca65f1b3b6fa99f/_xlarge.jpeg",
+      "coverage": []
+    },
+    {
+      "id": "78dfddb1b2cbb6a2eef9",
+      "title": "Trump and Putin discuss final steps of fragile holiday truce",
+      "summary": "President Trump spoke with Russian President Vladimir Putin on Wednesday to discuss the final phase of the Russia-Ukraine prisoner exchange and the New Year's ceasefire . Why it matters: Trump wanted to make sure the last phase of the prisoner exchange and the second phase of the ceasefire will take place as planned. The prisoner exchange and holiday ceasefires are Trump's most significant diplomatic achievement in the Russia-Ukraine war in months. What he",
+      "url": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
+      "source": "美国 Axios",
+      "category": "美洲",
+      "published": "2026-12-30T15:16:36+00:00",
+      "image": "/images/daily/2026-12-30-7641a5a2bc492d3c.webp",
+      "score": 7.5,
+      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "美洲",
+      "title_zh": "特朗普和普京讨论脆弱的节日休战的最后步骤",
+      "summary_zh": "特朗普总统星期三与俄罗斯总统普京会谈, 为什么重要:特朗普希望确保囚犯交换的最后阶段和停火的第二阶段将按计划进行.囚犯交换和节日停火是特朗普几个月来在俄乌战争中最重要的外交成就.或",
+      "image_original": "https://images.axios.com/T1MX_IdiPcknN3cHoxqZXItUnQI=/0x0:2834x1594/1366x768/2026/12/30/1798643509312.jpeg",
+      "coverage": []
+    },
+    {
+      "id": "2c605ec2d2f5a62898c5",
+      "title": "Ukraine to Use New Year Truce to Repair Battered Power Grid, Shmyhal Says",
+      "summary": "Ukraine’s Energy Minister Denys Shmyhal said emergency teams are preparing to use the 48-hour New Year ceasefire to restore energy infrastructure damaged by Russian bombardments, as extensive power outages continue across multiple regions.",
+      "url": "https://www.kyivpost.com/post/94255",
+      "source": "独立媒体 · Kyiv Post",
+      "category": "欧洲",
+      "published": "2026-12-30T20:04:50+00:00",
+      "image": "/images/daily/2026-12-30-e2f0eb014606a9c8.webp",
+      "score": 7.1,
+      "reason": "重大公共事件；公共利益相关；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "乌克兰用新年休战来修复被殴打的电网,Shmyhal Says",
+      "summary_zh": "乌克兰能源部长Denys Shmyhal表示, 紧急救援队正准备利用48小时新年停火来恢复被俄罗斯轰炸破坏的能源基础设施,",
+      "image_original": "https://static.kyivpost.com/storage/2026/09/05/b9de843f8dad5886ea895d429a6d75f6.jpg?w=640&q=90&f=jpg",
+      "coverage": []
     },
     {
       "id": "d1ba18f752fa675734f7",
@@ -376,7 +659,7 @@
       "source": "The Straits Times World",
       "category": "全球",
       "published": "2026-12-30T13:31:54+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-30-5bffce7c6a6ffb98.webp",
       "score": 7.6,
       "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
       "topic": "安全",
@@ -387,133 +670,9 @@
       "coverage": []
     },
     {
-      "id": "552db3c22410acfdfba9",
-      "title": "Protesters clash during UK demonstrations over US airstrikes on Cuba",
-      "summary": "In Edinburgh, more than 200 protesters gathered outside the US Consulate. The post Protesters clash during UK demonstrations over US airstrikes on Cuba appeared first on Premium Times Nigeria .",
-      "url": "https://www.premiumtimesng.com/foreign/935761-protesters-clash-during-uk-demonstrations-over-us-airstrikes-on-cuba.html",
-      "source": "Premium Times Nigeria",
-      "category": "中东非洲",
-      "published": "2026-12-30T12:36:09+00:00",
-      "image": "/images/daily/2026-12-30-7363a242fe172c6c.webp",
-      "score": 7.6,
-      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "抗议者在英国因美国空袭古巴而举行的示威活动中发生冲突",
-      "summary_zh": "在爱丁堡，200多名抗议者聚集在美国领事馆外。英国因美国空袭古巴而举行的示威活动中，抗议者发生冲突的事件首先出现在《尼日利亚高级时报》上。",
-      "coverage": [
-        {
-          "direct": false,
-          "report": {
-            "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-            "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-            "source": "CBC 加拿大国际",
-            "published": "2026-12-30T11:10:14+00:00",
-            "title_zh": "教皇利奥表示，美国和古巴在空袭后进行认真的谈判“比以往任何时候都更加紧迫”",
-            "summary_zh": "教皇利奥表示，美国和古巴在空袭后进行认真的谈判“比以往任何时候都更加紧迫”"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after airstrikes",
-            "url": "https://www.rappler.com/world/global-affairs/pope-leo-calls-sincere-constructive-united-states-cuba-talks/",
-            "source": "Rappler Philippines",
-            "published": "2026-12-30T11:04:38+00:00",
-            "title_zh": "教皇利奥呼吁美国与古巴在空袭后进行“真诚和建设性”的会谈",
-            "summary_zh": "教皇利奥呼吁美国与古巴在空袭后进行“真诚和建设性”的会谈"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after airstrikes",
-            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/pope-leo-calls-for-sincere-and-constructive-us-cuba-talks-after-airstrikes",
-            "source": "马来西亚 Free Malaysia Today",
-            "published": "2026-12-30T10:36:00+00:00",
-            "title_zh": "教皇利奥呼吁美国与古巴在空袭后进行“真诚和建设性”的会谈",
-            "summary_zh": "教皇利奥呼吁美国与古巴在空袭后进行“真诚和建设性”的会谈"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Amsterdam protesters condemn US military strikes on Cuba",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-            "source": "Al Jazeera All",
-            "published": "2026-12-30T10:15:46+00:00",
-            "title_zh": "阿姆斯特丹抗议者谴责美国对古巴的军事打击",
-            "summary_zh": "阿姆斯特丹抗议者谴责美国对古巴的军事打击"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Trump claims 'extremely good talks' between US and Cuba after US airstrikes on Havana",
-            "url": "https://www.thejournal.ie/us-airstrikes-on-cuba-7271271-Dec2026/",
-            "source": "爱尔兰 The Journal",
-            "published": "2026-12-30T08:09:45+00:00",
-            "title_zh": "特朗普声称美国空袭哈瓦那后美国和古巴之间进行了“非常好的会谈”",
-            "summary_zh": "特朗普声称美国空袭哈瓦那后美国和古巴之间进行了“非常好的会谈”"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0ced28965d690f7a0576",
-      "title": "Korea crafts guidelines to protect public call center workers from disruptive AI callers",
-      "summary": "Korea on Wednesday unveiled emergency guidelines to protect public call center workers from disruptive artificial intelligence (AI) assistant callers, including allowing staff to hang up on repeated or abusive calls as more citizens turn to AI to make inquiries on their behalf. The ministries of the interior, labor and science, along with other relevant agencies, issued the guidelines enabling call center staff to end calls if an AI assistant fails to iden",
-      "url": "https://www.koreatimes.co.kr/southkorea/others/20261230/korea-crafts-guidelines-to-protect-public-call-center-workers-from-disruptive-ai-callers?utm_source=rss",
-      "source": "The Korea Times",
-      "category": "亚洲",
-      "published": "2026-12-30T14:57:02+00:00",
-      "image": "/images/daily/2026-12-30-253398faa4e02be1.webp",
-      "score": 7.5,
-      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "科技",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "韩国制定指南，保护公共呼叫中心工作人员免受人工智能呼叫者的破坏",
-      "summary_zh": "韩国周三公布了紧急指导方针，以保护公共呼叫中心工作人员免受人工智能助理呼叫者的干扰，包括允许工作人员挂断重复或辱骂性的电话，因为越来越多的公民转向人工智能代表他们进行询问。内政部、劳工部和科学部以及其他相关机构发布了指导方针，允许呼叫中心工作人员在人工智能助手无法识别的情况下结束呼叫",
-      "image_original": "https://newsimg.koreatimes.co.kr/2026/12/30/c9a3cfb1-8354-412c-9b23-b8b89bacabf7.jpg",
-      "coverage": [
-        {
-          "direct": true,
-          "report": {
-            "title": "S. Korea crafts guidelines to protect public call center workers from disruptive AI callers",
-            "url": "https://en.yna.co.kr/view/AEN20261230004800315",
-            "source": "Yonhap News Agency",
-            "published": "2026-12-30T06:11:44+00:00",
-            "title_zh": "韩国制定指南，保护公共呼叫中心工作人员免受人工智能呼叫者的破坏",
-            "summary_zh": "韩国制定指南，保护公共呼叫中心工作人员免受人工智能呼叫者的破坏"
-          }
-        }
-      ]
-    },
-    {
-      "id": "afe712a934a8c4d44795",
-      "title": "Gov't crackdown drives users away from illegal content sites: survey",
-      "summary": "Nearly three-quarters of people who had visited illegal content websites said they had stopped using them or cut back after the government introduced emergency blocking measures, a survey by the Ministry of Culture, Sports and Tourism found. The ministry said Wednesday that exposure to illegal websites fell by 11.5 percentage points after the measures took effect, suggesting that tighter restrictions are making unauthorized access to online content more di",
-      "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261230/govt-crackdown-drives-users-away-from-illegal-content-sites-survey?utm_source=rss",
-      "source": "The Korea Times",
-      "category": "亚洲",
-      "published": "2026-12-30T14:57:02+00:00",
-      "image": "/images/daily/2026-12-30-0debfab914b5914c.webp",
-      "score": 7.5,
-      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "政府不会镇压让用户远离非法内容网站:调查",
-      "summary_zh": "近四分之三访问非法内容网站的人表示,在政府推出紧急封锁措施后,他们停止使用或削减,文化、体育和旅游部的一项调查发现。 该部星期三说,在这些措施生效后,非法网站的曝光率下降了11.5个百分点,这表明更严格的限制使未经授权的在线内容访问变得更加频繁。",
-      "image_original": "https://newsimg.koreatimes.co.kr/2026/12/30/6a5e8c88-0796-4068-b655-fbfdda8602e3.jpeg",
-      "coverage": []
-    },
-    {
       "id": "20c89b7d71ac2eb716c7",
       "title": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
-      "summary": "Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, Russia's Defense Ministry said.",
+      "summary": "Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, officials said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire.",
       "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
       "source": "PBS NewsHour",
       "category": "全球",
@@ -524,40 +683,28 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "title_zh": "俄罗斯和乌克兰在短暂假期停火开始前交换更多囚犯",
-      "summary_zh": "俄罗斯国防部称，俄罗斯和乌克兰周三在白俄罗斯的一次行动中交换了双方 350 名战俘。",
+      "title_zh": "在短暂的节日停火开始前,俄罗斯和乌克兰互换更多俘虏",
+      "summary_zh": "官员们说,在莫斯科和基辅发动远程轰炸数小时后,在另一次节日停火之前,俄罗斯和乌克兰星期三在白俄罗斯的一次行动中交换了双方350名战俘。",
       "image_original": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26364363095933-1024x683.jpg",
-      "coverage": [
-        {
-          "direct": true,
-          "report": {
-            "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-            "url": "https://apnews.com/article/russia-ukraine-war-attack-prisoner-swap-ceasefire-d0b8232d8d353420dae9849ba5166116?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-            "source": "Associated Press via Flipboard",
-            "published": "2026-12-30T08:49:45+00:00",
-            "title_zh": "尽管相互攻击，俄罗斯和乌克兰在短暂停火开始之前交换了更多囚犯",
-            "summary_zh": "尽管相互攻击，俄罗斯和乌克兰在短暂停火开始之前交换了更多囚犯"
-          }
-        }
-      ]
+      "coverage": []
     },
     {
-      "id": "5faf955b0bbc61bc85a6",
-      "title": "Prisoner-of-war swap begins between Ukraine and Russia before New Year ceasefire",
-      "summary": "Ukraine and Russia started the handover of 1,400 captured troops on Wednesday ahead of a brief New Year ceasefire. The two-day exchange began on Ukraine-Belarus border with the handover of about 350 prisoners of war from each side, the Russian Defence Ministry said. The suspension of hostilities will not begin until 11pm Kyiv time on Thursday and will be the second of three that were agreed after negotiations in Abu Dhabi. The UAE Ministry of Foreign Affai",
-      "url": "https://www.thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire/",
-      "source": "The National UAE",
-      "category": "中东非洲",
-      "published": "2026-12-30T14:04:11+00:00",
-      "image": "/images/daily/2026-12-30-a85ffed91555df0f.webp",
+      "id": "07f610aaec7e7e2fd187",
+      "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+      "summary": "Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire. Further prisoner swaps were expected on Thursday.",
+      "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+      "source": "France24 English",
+      "category": "全球",
+      "published": "2026-12-30T14:12:25+00:00",
+      "image": "/images/daily/2026-12-30-43b4000a441d995d.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "title_zh": "乌克兰和俄罗斯在新年停火前开始交换战俘",
-      "summary_zh": "周三，在短暂的新年停火之前，乌克兰和俄罗斯开始移交 1,400 名被俘士兵。俄罗斯国防部表示，为期两天的交换活动在乌克兰和白俄罗斯边境开始，双方移交了约 350 名战俘。暂停敌对行动要到基辅时间周四晚上 11 点才会开始，这将是阿布扎比谈判后达成的三项协议中的第二项。阿联酋外交部",
-      "image_original": "https://www.thenationalnews.com/resizer/v2/3SDOZYW7EJLYUR4TERT47B7RPQ.jpg?auth=8a57771be7623f3f21baf7ef632d72d5db0a45305afb9fc6ba7ce09ecc9e6f34&smart=true&width=3000&height=1688",
+      "title_zh": "俄罗斯和乌克兰在短短的新年停火之前各交换350名战俘",
+      "summary_zh": "俄罗斯国防部表示,在莫斯科和基辅发动远程轰炸数小时后,在48小时新年停火之前,俄罗斯和乌克兰在白俄罗斯的一次行动中各交换了350名战俘。预计将在星期四进行进一步的囚犯交换。",
+      "image_original": "https://s.france24.com/media/display/b527e62c-0459-11f2-babd-dda51d11c6f2/w:1024/p:16x9/AP26350511869965.jpg",
       "coverage": []
     },
     {
@@ -580,172 +727,220 @@
       "coverage": []
     },
     {
-      "id": "c5c1f849ea8bd3582ec5",
-      "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
-      "summary": "Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening. The casualty toll has soared throughout the day amid a large local emergency response. A Houthi spokesman said at least 35 people were killed, and another 12 wounded, when an airstrike hit Mocha. The death toll could rise given the level of destruction, and the fact that rescue teams have been continuously digging through r",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
-      "source": "能源 · Oilprice",
+      "id": "e6101498392919a67ac0",
+      "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+      "summary": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.",
+      "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
+      "source": "Sky News World",
       "category": "全球",
-      "published": "2026-12-29T20:39:00+00:00",
-      "image": "/images/daily/2026-12-30-6e703ec8246fd31c.webp",
-      "score": 9.2,
-      "reason": "重大公共事件；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲",
-      "title_zh": "胡塞武装：沙特空袭红海港口城市至少 35 人死亡",
-      "summary_zh": "也门胡塞武装周二宣布，沙特联军周一晚上对红海一个重要港口发动了一次造成大规模人员伤亡的袭击。在当地大规模紧急响应中，伤亡人数全天飙升。胡塞武装发言人表示，摩卡遭到空袭，造成至少 35 人死亡，另有 12 人受伤。鉴于破坏程度，以及救援队一直在不断挖掘，死亡人数可能会上升。",
-      "coverage": []
-    },
-    {
-      "id": "5bc273e97a27c1063f44",
-      "title": "Zelensky Says Russia Fired Over 50 Missiles Ahead of Ceasefire, Warns More to Come",
-      "summary": "President Zelensky said on Wednesday, Dec. 3 that Moscow had launched more than 50 missiles and approximately 350 drones aimed at Ukraine’s critical civilian infrastructure just hours before the agreed New Year’s truce was due to come into effect, with more already on their way.",
-      "url": "https://www.kyivpost.com/post/94225",
-      "source": "独立媒体 · Kyiv Post",
-      "category": "欧洲",
-      "published": "2026-12-30T10:43:21+00:00",
-      "image": "/images/daily/2026-12-30-eaaa12935f00eafc.webp",
+      "published": "2026-12-30T13:33:00+00:00",
+      "image": "/images/daily/2026-12-30-64269b48693d1bb9.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
+      "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "title_zh": "泽连斯基称俄罗斯在停火前发射了 50 多枚导弹，并警告称还会有更多导弹发射",
-      "summary_zh": "泽连斯基总统于 12 月 3 日星期三表示，就在商定的新年休战协议生效前几个小时，莫斯科向乌克兰关键民用基础设施发射了 50 多枚导弹和大约 350 架无人机，更多的发射已经在发射中。",
-      "image_original": "https://static.kyivpost.com/storage/2026/11/10/df585813c02582aa23402566c35d5b7d.jpg?w=640&q=90&f=jpg",
+      "title_zh": "俄罗斯和乌克兰在新年停火前交换战俘",
+      "summary_zh": "据俄罗斯国防部称,俄罗斯和乌克兰在计划的新年停火之前各交换了350名战俘。",
+      "image_original": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141",
       "coverage": []
     },
     {
-      "id": "0a17d8d548d84367e52e",
-      "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
-      "summary": "Russia launched what its Defense Ministry described as a “massive” strike on Ukrainian energy infrastructure early Wednesday, leaving tens of thousands of people in the cold and dark ahead of a temporary end-of-year ceasefire. In the industrial city of Kryvyi Rih, 223 miners became trapped in several mines affected by the power outage. All those … The post Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire appeared f",
-      "url": "https://www.egyptindependent.com/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/",
-      "source": "埃及独立报",
+      "id": "4ac98e53006750fd798b",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "全球",
+      "published": "2026-12-30T21:03:27+00:00",
+      "image": "/images/daily/2026-12-30-ac19d5ab62b90274.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "乌克兰和俄罗斯第二次48小时停火生效",
+      "summary_zh": "新年停战计划将在1月1日傍晚之前继续实行,此前双方都进行了致命的打击.",
+      "image_original": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "coverage": []
+    },
+    {
+      "id": "bedb237b63ebd8d715b9",
+      "title": "Bawa Rock donates GH¢750,000 to settle bills of needy KATH patients",
+      "summary": "Bawa Rock Company Limited has donated GH¢750,000 to the Komfo Anokye Teaching Hospital (KATH) to help settle the medical bills of financially disadvantaged patients receiving care at its Emergency Medicine Department. The donation, made as part of the company's Christmas corporate social responsibility initiative, is expected to benefit about 60 patients, including people who have undergone emergency surgeries but are unable to pay their bills and others a",
+      "url": "https://www.myjoyonline.com/bawa-rock-donates-gh%c2%a2750000-to-settle-bills-of-needy-kath-patients/",
+      "source": "加纳 · MyJoyOnline",
       "category": "中东非洲",
-      "published": "2026-12-30T13:33:33+00:00",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2311355088.jpg?c=original&q=w_860,c_fill",
-      "score": 7.1,
-      "reason": "重大公共事件；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "俄罗斯在新年停火前袭击乌克兰，数万人断电",
-      "summary_zh": "俄罗斯周三早些时候对乌克兰能源基础设施发动了其国防部所说的“大规模”袭击，导致数万人在年底临时停火之前处于寒冷和黑暗之中。在工业城市克里沃罗格，223名矿工被困在受停电影响的几个矿井中。所有这些……俄罗斯在新年停火前袭击乌克兰，导致数万人断电。",
-      "coverage": [
-        {
-          "direct": false,
-          "report": {
-            "title": "Russia launches major missile and drone attack on Ukraine just before New Year’s ceasefire. Kryvyi Rih and Kharkiv left without power.",
-            "url": "https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power",
-            "source": "Meduza",
-            "published": "2026-12-30T10:41:30+00:00",
-            "title_zh": "就在新年停火之前，俄罗斯对乌克兰发动了大规模导弹和无人机袭击。克里沃罗格和哈尔科夫离开时没有权力。",
-            "summary_zh": "就在新年停火之前，俄罗斯对乌克兰发动了大规模导弹和无人机袭击。克里沃罗格和哈尔科夫离开时没有权力。"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-            "url": "https://www.myjoyonline.com/russia-and-ukraine-carry-out-deadly-strikes-ahead-of-new-year-ceasefire/",
-            "source": "加纳 · MyJoyOnline",
-            "published": "2026-12-30T14:10:23+00:00",
-            "title_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击",
-            "summary_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "published": "2026-12-30T13:14:06+00:00",
-            "title_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击",
-            "summary_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire",
-            "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk?cid=external-feeds_iluminar_flipboard",
-            "source": "CNN via Flipboard",
-            "published": "2026-12-30T08:32:17+00:00",
-            "title_zh": "俄罗斯和乌克兰在新年停火前进行致命袭击",
-            "summary_zh": "俄罗斯和乌克兰在新年停火前进行致命袭击"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire",
-            "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
-            "source": "Guardian Europe",
-            "published": "2026-12-30T01:13:22+00:00",
-            "title_zh": "乌克兰战争简报：新年停火前俄罗斯空袭基辅"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1e87becb075d6df7be91",
-      "title": "Russia recruited more than 16,000 foreigners into its military in 2026 — the highest number since the war against Ukraine began, The Guardian reports",
-      "summary": "By October, Russia had recruited more than 16,000 foreign nationals into its military in 2026 alone — a record since the start of its full-scale invasion of Ukraine, The Guardian reported.",
-      "url": "https://meduza.io/en/news/2026/12/30/russia-recruited-more-than-16-000-foreigners-into-its-military-in-2026-the-highest-number-since-the-war-against-ukraine-began-the-guardian-reports",
-      "source": "Meduza",
-      "category": "欧洲",
-      "published": "2026-12-30T08:28:14+00:00",
-      "image": "/images/daily/2026-12-30-a82f19c888016011.webp",
-      "score": 7.5,
-      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "据《卫报》报道，俄罗斯将在 2026 年招募超过 16,000 名外国人入伍，这是自乌克兰战争开始以来的最高数字",
-      "summary_zh": "据《卫报》报道，截至 10 月，俄罗斯仅在 2026 年就招募了超过 16,000 名外国人入伍，这是自全面入侵乌克兰以来的新纪录。",
-      "image_original": "https://meduza.io/imgly/share/1798619294/en/news/2026/12/30/russia-recruited-more-than-16-000-foreigners-into-its-military-in-2026-the-highest-number-since-the-war-against-ukraine-began-the-guardian-reports",
+      "published": "2026-12-30T18:14:34+00:00",
+      "image": "/images/daily/2026-12-30-a1570abf5a0f8c23.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "中东非洲",
+      "title_zh": "Bawa Rock 捐出750,000吉他 用来支付KATH病人的账单",
+      "summary_zh": "Bawa Rock Company Limited向Komfo Anokye教学医院(KATH)捐赠了75万美元,以帮助解决在其急诊部接受治疗的经济困难病人的医疗账单。这笔捐款是作为公司圣诞节公司社会责任倡议的一部分提供的,预计将使大约60名病人受益,包括接受过紧急手术但无力支付账单的人和其他人。",
+      "image_original": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-13.23.05-1024x562.jpeg",
       "coverage": []
     },
     {
-      "id": "bbcc3b6d56ea4d24e33b",
-      "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-      "summary": "India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter said. The Reserve Bank of India (RBI), in a written advisory issued last week, asked lenders to assess their ability to withstand and respond to attacks that could compromise customer data and funds, t",
-      "url": "https://www.dawn.com/news/2054751/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
+      "id": "11204b991ce24186ce01",
+      "title": "Younger homeowners face higher emergency repair costs, survey shows",
+      "summary": "Younger homeowners also paid more for home repairs, with around one-third (32 per cent), saying they spent more than $5,000, compared to 19 per cent of those aged 55 to 64.",
+      "url": "https://globalnews.ca/news/12210028/home-repair-younger-homeowners/",
+      "source": "Global News Canada",
+      "category": "美洲",
+      "published": "2026-12-30T18:05:19+00:00",
+      "image": "/images/daily/2026-12-30-80db4c53514367da.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "美洲",
+      "title_zh": "年轻房主面临更高的紧急修理费用,调查显示",
+      "summary_zh": "较年轻的房主也支付更多的房屋修理费,大约三分之一(32%),说他们花费了5 000多美元,而55至64岁的占19%。",
+      "image_original": "https://globalnews.ca/wp-content/uploads/2026/12/Home-repair-younger-homeowners.jpg?quality=65&strip=all",
+      "coverage": []
+    },
+    {
+      "id": "1e44e93574a58ea34620",
+      "title": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
+      "summary": "The State Bank of Pakistan (SBP) on Wednesday reassured the public that customers’ funds and deposits remained safe, saying banks and payment service providers (PSPs) were taking precautionary measures to strengthen the security of their systems amid a global surge in cyberattacks. The SBP said on Wednesday that there was a “global surge in cyber-attacks targeting organisations across all sectors, including financial institutions”. #SBP Reaffirms the Safet",
+      "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
       "source": "Dawn Pakistan",
       "category": "亚洲",
-      "published": "2026-12-30T07:25:07+00:00",
-      "image": "/images/daily/2026-12-30-aa57fae9ca418e5d.webp",
-      "score": 7.5,
-      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "published": "2026-12-30T17:57:53+00:00",
+      "image": "/images/daily/2026-12-30-c3d4653b424d2011.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "亚洲",
+      "title_zh": "中央银行说顾客的资金 银行存款在网络攻击的报导中 仍然安全",
+      "summary_zh": "巴基斯坦国家银行(SBP)星期三向公众保证客户的资金和存款仍然安全,SBP星期三说,“针对所有部门组织,包括金融机构的网络攻击在全球激增”。",
+      "image_original": "https://i.dawn.com/large/2026/09/14095952b2b4eac.webp",
+      "coverage": []
+    },
+    {
+      "id": "0e899d545d1878c2795c",
+      "title": "How free is Argentina’s dollar if it depends on Trump?",
+      "summary": "The US swap strengthens the Central Bank’s grip on the dollar, but the politics behind it are less predictable La entrada How free is Argentina’s dollar if it depends on Trump? se publicó primero en Buenos Aires Herald .",
+      "url": "https://buenosairesherald.com/op-ed/how-free-is-argentinas-dollar-if-it-depends-on-trump",
+      "source": "Buenos Aires Herald",
+      "category": "美洲",
+      "published": "2026-12-30T17:57:32+00:00",
+      "image": "/images/daily/2026-12-30-6f921c6dc09f1741.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "美洲",
+      "title_zh": "如果阿根廷的美元依赖于特朗普,那么其自由度有多高?",
+      "summary_zh": "美国的互换强化了央行对美元的控制,但背后的政治却不太能预测,如果阿根廷的美元依赖于特朗普,那么阿根廷的美元会有多自由?",
+      "coverage": []
+    },
+    {
+      "id": "9a85a47880757a2116c2",
+      "title": "Iran's winter of rolling shutdowns leaves many with 'no hope'",
+      "summary": "A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's economy and forcing the closure of public institutions.",
+      "url": "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884",
+      "source": "ABC Australia",
+      "category": "大洋洲",
+      "published": "2026-12-30T19:17:46+00:00",
+      "image": "/images/daily/2026-12-30-9c94dd71e94227ce.webp",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中东非洲",
+      "title_zh": "伊朗的冬季滚动停产令许多人无望,",
+      "summary_zh": "持续的战争加剧了日益恶化的能源危机,使伊朗的经济瘫痪,并迫使公共机构关闭。",
+      "image_original": "https://live-production.wcms.abc-cdn.net.au/9fcd4d35a616a35d993482e9bb1e657d?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "coverage": []
+    },
+    {
+      "id": "82a286dd9098021f28b2",
+      "title": "Garment sector may rebound in second half of 2027 after tough year: BEF president",
+      "summary": "He says political stability, banking reforms and energy security will be crucial to the sector's turnaround.",
+      "url": "https://www.tbsnews.net/economy/rmg/garment-sector-may-rebound-second-half-2027-after-tough-year-bef-president-1647631",
+      "source": "The Business Standard Bangladesh",
+      "category": "亚洲",
+      "published": "2026-12-30T18:40:00+00:00",
+      "image": "/images/daily/2026-12-30-f8b32db05c907b4c.webp",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "亚洲",
+      "title_zh": "服装部门在艰难的一年之后,可能会在2027年下半年反弹:BEF总裁",
+      "summary_zh": "他说,政治稳定、银行改革和能源安全对该部门的转变至关重要。",
+      "image_original": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/31/fazlee_shamim_ehsan.png",
+      "coverage": []
+    },
+    {
+      "id": "e69046f4ccc19af3a67e",
+      "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
+      "summary": "央视网消息：国家统计局29日发布2025年全国数字经济核心产业增加值、文化及相关产业增加值等多项数据占GDP比重情况。数据显示，多项产业增加值占GDP比重有所提升。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
+      "source": "中国新闻网·财经",
+      "category": "商业经济",
+      "published": "2026-12-30T15:20:28+00:00",
+      "image": "/images/daily/2026-12-30-33f840b011182439.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中国",
+      "title_zh": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
+      "summary_zh": "央视网消息：国家统计局29日发布2025年全国数字经济核心产业增加值、文化及相关产业增加值等多项数据占GDP比重情况。数据显示，多项产业增加值占GDP比重有所提升。",
+      "coverage": []
+    },
+    {
+      "id": "ce50a604aeec887a056c",
+      "title": "10 developments that shaped Vietnam in 2026",
+      "summary": "In 2026, Vietnam formed a new government, pushed quarterly growth close to 10%, and passed $1 trillion in trade.",
+      "url": "https://e.vnexpress.net/news/news/10-developments-that-shaped-vietnam-in-2026-5161839.html",
+      "source": "VnExpress Vietnam",
+      "category": "亚洲",
+      "published": "2026-12-30T17:00:00+00:00",
+      "image": "/images/daily/2026-12-30-542d8e932938ef28.webp",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "亚洲",
+      "title_zh": "2026年塑造越南的十大发展.",
+      "summary_zh": "2026年,越南组建新政府,推动季度增长接近10%,贸易额突破1万亿美元.",
+      "image_original": "https://vcdn1-english.vnecdn.net/2026/12/30/images-1798620752-5244-1798622039.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hkNvfoCM7-wdGLCMDxhvSA",
+      "coverage": []
+    },
+    {
+      "id": "b6a69cdf7bea5490a945",
+      "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
+      "summary": "The State ⁠Bank of Pakistan said banks and payment service providers were upgrading systems and installing security patches in response to increased ‌cybersecurity risks",
+      "url": "https://www.thehindu.com/news/international/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyberrisks/article71872300.ece",
+      "source": "印度教徒报 · 国际",
+      "category": "全球",
+      "published": "2026-12-30T15:07:03+00:00",
+      "image": "/images/daily/2026-12-30-c70941b0dc9392ed.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "亚洲",
-      "title_zh": "消息人士称，随着人工智能威胁的增加，印度要求银行模拟网络攻击",
-      "summary_zh": "三名直接知情人士表示，在全球金融公司使用先进人工智能工具应对黑客威胁之际，印度央行已要求银行模拟两打以上的网络攻击和欺诈场景，以测试其防御能力。印度储备银行 (RBI) 在上周发布的书面咨询中要求贷方评估其抵御和应对可能损害客户数据和资金的攻击的能力，",
-      "image_original": "https://i.dawn.com/large/2026/12/201554353869134.webp",
+      "title_zh": "巴基斯坦央行称,金融公司可能因网络风险而暂停在线服务.",
+      "summary_zh": "巴基斯坦国家银行说,银行和支付服务供应商正在升级系统并安装安全补丁,以应对增加的网络安全风险。",
+      "image_original": "https://th-i.thgim.com/public/incoming/o5b71x/article71872329.ece/alternates/LANDSCAPE_1200/Hyderabad-cyberG3CH026DJ.3.jpg.jpg",
       "coverage": [
         {
           "direct": true,
           "report": {
-            "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-            "url": "https://www.straitstimes.com/asia/south-asia/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
-            "source": "The Straits Times Asia",
-            "published": "2026-12-30T08:49:00+00:00",
-            "title_zh": "消息人士称，随着人工智能威胁的增加，印度要求银行模拟网络攻击",
-            "summary_zh": "消息人士称，随着人工智能威胁的增加，印度要求银行模拟网络攻击"
-          }
-        },
-        {
-          "direct": true,
-          "report": {
-            "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-            "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641",
+            "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
+            "url": "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941",
             "source": "CNA Asia",
-            "published": "2026-12-30T08:15:00+00:00",
-            "title_zh": "消息人士称，随着人工智能威胁的增加，印度要求银行模拟网络攻击",
-            "summary_zh": "消息人士称，随着人工智能威胁的增加，印度要求银行模拟网络攻击"
+            "published": "2026-12-30T09:30:00+00:00",
+            "title_zh": "巴基斯坦央行称,金融公司可能因网络风险而暂停在线服务.",
+            "summary_zh": ""
           }
         }
       ]
@@ -770,24 +965,6 @@
       "coverage": []
     },
     {
-      "id": "b8a1aa3fea18c74cab08",
-      "title": "Nigeria Sees 2027 Reserves at US$58.49B",
-      "summary": "Nigeria’s central bank projects external reserves of US$58.49 billion by end-2027, up US$7.92 billion, but warns weaker oil could derail the forecast. The post Nigeria Sees 2027 Reserves at US$58.49B appeared first on The Rio Times .",
-      "url": "https://www.riotimesonline.com/nigeria-reserves-forecast-58-49-billion-2027/",
-      "source": "The Rio Times",
-      "category": "美洲",
-      "published": "2026-12-30T14:29:14+00:00",
-      "image": "/images/daily/2026-12-30-03fa6dc37b489730.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "商业",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲",
-      "title_zh": "尼日利亚预计 2027 年储备金为 US$58.49B",
-      "summary_zh": "尼日利亚央行预计到 2027 年底外部储备将达到 584.9 亿美元，增加 79.2 亿美元，但警告油价疲软可能会破坏这一预测。尼日利亚预计 2027 年储备金为 US$58.49B 的帖子首先出现在《里约时报》上。",
-      "coverage": []
-    },
-    {
       "id": "e418bd5cd89890be3632",
       "title": "CBN projects Nigeria’s external reserves to rise to $58.49 billion in 2027",
       "summary": "The Central Bank of Nigeria (CBN) has projected that Nigeria’s external reserves will increase to $58.49 billion in 2027, from an estimated $50.57 billion at the end of 2026, driven by higher crude oil and non-oil receipts. The post CBN projects Nigeria’s external reserves to rise to $58.49 billion in 2027 appeared first on Nairametrics .",
@@ -803,37 +980,62 @@
       "region": "中东非洲",
       "title_zh": "CBN预计2027年尼日利亚外汇储备将增至584.9亿美元",
       "summary_zh": "尼日利亚中央银行 (CBN) 预计，在原油和非石油收入增加的推动下，尼日利亚的外汇储备将从 2026 年底的估计 505.7 亿美元增至 2027 年的 584.9 亿美元。 CBN 预计尼日利亚的外汇储备将在 2027 年增至 584.9 亿美元，该消息首先出现在 Nairametrics 上。",
-      "coverage": [
-        {
-          "direct": true,
-          "report": {
-            "title": "CBN projects Nigeria’s economy to expand by 5.13%, external reserves to rise to $58.49 billion in 2027",
-            "url": "https://www.premiumtimesng.com/business/business-news/935816-cbn-projects-nigerias-economy-to-expand-by-5-13-external-reserves-to-rise-to-58-49-billion-in-2027.html",
-            "source": "Premium Times Nigeria",
-            "published": "2026-12-30T14:43:30+00:00",
-            "title_zh": "CBN预计2027年尼日利亚经济将增长5.13%，外汇储备将增至584.9亿美元",
-            "summary_zh": "CBN预计2027年尼日利亚经济将增长5.13%，外汇储备将增至584.9亿美元"
-          }
-        }
-      ]
+      "coverage": []
     },
     {
-      "id": "912bf0920f16c9ed4552",
-      "title": "Smokeez by the Sea eyes fresh start in 2027 after Hurricane Melissa",
-      "summary": "KINGSTON, Jamaica — More than a year after Hurricane Melissa devastated their seaside restaurant in Montego Bay, Roxanne Maragh and Lowell Spence are looking ahead to 2027 with renewed hope as they continue rebuilding Smokeez by the Sea. The hurricane, which struck Jamaica in October 2025, brought an estimated 13-foot storm surge that destroyed the restaurant’s bar and dining areas, swept refrigerators into the sea and damaged its kitchen, solar panels and",
-      "url": "https://www.jamaicaobserver.com/2026/12/30/smokeez-sea-eyes-fresh-start-2027-hurricane-melissa/",
-      "source": "Jamaica Observer",
-      "category": "美洲",
-      "published": "2026-12-30T13:45:26+00:00",
-      "image": "/images/daily/2026-12-30-938cefd107dae856.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
+      "id": "c3add16085f7dfd50b49",
+      "title": "Uganda Manufacturers Association demands tax reforms",
+      "summary": "Manufacturers brace for a tight 2027; demand tax reforms, cheaper credit and energy relief Kampala, Uganda | THE INDEPENDENT & AGENCIES | The Uganda Manufacturers Association (UMA) has issued an urgent five-point policy demand to the Government of Uganda, calling for immediate structural reforms to rescue the country’s industrial sector from crippling production … The post Uganda Manufacturers Association demands tax reforms appeared first on The Independe",
+      "url": "https://www.independent.co.ug/uganda-manufacturers-association-demands-tax-reforms/",
+      "source": "The Independent Uganda",
+      "category": "中东非洲",
+      "published": "2026-12-30T15:51:23+00:00",
+      "image": "https://www.independent.co.ug/wp-content/uploads/2024/06/industrialisation-1.jpg",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "美洲",
-      "title_zh": "梅丽莎飓风过后，Smokeez by the Sea 计划于 2027 年重新开始",
-      "summary_zh": "牙买加金斯顿——在梅丽莎飓风摧毁了他们位于蒙特哥湾的海滨餐厅一年多后，罗克珊·马拉和洛厄尔·斯彭斯在继续重建位于海边的 Smokeez 时，满怀新的希望展望 2027 年。 2025 年 10 月袭击牙买加的飓风带来了估计 13 英尺高的风暴潮，摧毁了餐厅的酒吧和用餐区，将冰箱卷入海中，并损坏了厨房、太阳能电池板和",
-      "image_original": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/1000413239-683x1024.jpg",
+      "region": "中东非洲",
+      "title_zh": "乌干达制造商协会要求税制改革",
+      "summary_zh": "乌干达制造商协会(UMA)向乌干达政府发出紧急五点政策要求,呼吁立即进行结构改革,以拯救该国工业部门免于生产瘫痪。 乌干达制造商协会后要求税制改革,",
+      "coverage": []
+    },
+    {
+      "id": "fe877c3cf7d0d2affd2a",
+      "title": "Downstreaming and energy push shapes Indonesia's 2026 agenda",
+      "summary": "Across Indonesia in 2026, industrial downstreaming and energy security stood at the center of President Prabowo ...",
+      "url": "https://en.antaranews.com/news/452087/downstreaming-and-energy-push-shapes-indonesias-2026-agenda",
+      "source": "ANTARA Indonesia",
+      "category": "亚洲",
+      "published": "2026-12-30T15:48:11+00:00",
+      "image": "/images/daily/2026-12-30-4765f5f59109622b.webp",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "亚洲",
+      "title_zh": "下游和能源推力塑造了印度尼西亚的2026年议程",
+      "summary_zh": "2026年印度尼西亚全境,工业下游和能源安全处于普拉博沃总统的中心. .",
+      "image_original": "https://img.antaranews.com/cache/255x170/2026/08/16/IMG_20260816_133311.jpg",
+      "coverage": []
+    },
+    {
+      "id": "79d917b314f399872b2e",
+      "title": "S. Korea crafts guidelines to protect public call center workers from disruptive AI callers",
+      "summary": "SEOUL, Dec. 30 (Yonhap) -- South Korea on Wednesday unveiled emergency guideline...",
+      "url": "https://en.yna.co.kr/view/AEN20261230004800315",
+      "source": "Yonhap News Agency",
+      "category": "亚洲",
+      "published": "2026-12-30T06:11:44+00:00",
+      "image": "/images/daily/2026-12-30-dfc16ea4f6fbaa9e.webp",
+      "score": 7.5,
+      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "科技",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "亚洲",
+      "title_zh": "S. (英语).韩国工艺准则保护公共呼叫中心工人免受干扰AI呼叫者的影响",
+      "summary_zh": "SEOUL,12月30日(Yonhap) -- -- 韩国星期三揭晓了紧急准则. .",
+      "image_original": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230004800315_01_i_P2.jpg",
       "coverage": []
     },
     {
@@ -855,241 +1057,200 @@
       "coverage": []
     },
     {
-      "id": "77d5eaba6cf38ad7d8bd",
-      "title": "Gaza's 2026: A year of death, displacement and deepening despair",
-      "summary": "Gaza's 2026: A year of death, displacement and deepening despair Submitted by Maha Hussaini on Wed, 12/30/2026 - 11:56 A year into the ceasefire, Israeli bombing and a crippling blockade continue to devastate Gaza, leaving Palestinians facing another year of genocide with no end in sight Palestinian boys stand amid the rubble after a building was hit overnight by an Israeli strike west of Jabalia in the northern Gaza Strip, on 30 October 2026 (Bashar Taleb",
-      "url": "https://www.middleeasteye.net/news/gazas-2026-year-death-displacement-and-deepening-despair",
-      "source": "中东之眼",
-      "category": "中东非洲",
-      "published": "2026-12-30T12:53:25+00:00",
-      "image": "/images/daily/2026-12-30-686b39d94a9cfc4a.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲",
-      "title_zh": "加沙的 2026 年：死亡、流离失所和绝望加深的一年",
-      "summary_zh": "由 Maha Hussaini 提交，星期三，12/30/2026 - 11:56 停火一年后，以色列的轰炸和严重的封锁继续摧毁加沙，使巴勒斯坦人面临又一年的种族灭绝，而且看不到结束的迹象。2026 年 10 月 30 日，以色列对加沙地带北部贾巴利亚以西的一栋建筑进行夜间袭击，巴勒斯坦男孩站在废墟中（巴沙尔）塔勒布",
-      "image_original": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261030__D4WG2C2__v5__HighRes__TopshotPalestinianGazaIsraelConflict%20%281%29.jpg.jpg?itok=pkTKsKp8",
+      "id": "2bb9bc7099cca157b1cb",
+      "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+      "summary": "The crewed spacecraft was the first to carry humans around the moon, and on its way back to our planet, a camera affixed to it snapped a series of photos showing a flash of light over western China. The timing coincides with a nuclear weapons test conducted by the Chinese government",
+      "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+      "source": "Smithsonian Magazine",
+      "category": "科学环境",
+      "published": "2026-12-30T20:58:49+00:00",
+      "image": "/images/daily/2026-12-30-70cea7551db9a9f5.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "科学",
+      "region_confidence": "地区未确定",
+      "region": "其他",
+      "title_zh": "1968年,美国航天局的阿波罗8号航天器拍摄了一张地球上核爆炸的照片——但是在十年里,无人知晓。",
+      "summary_zh": "乘员飞船是第一个载人绕月球飞行的,在返回地球的途中,它上面的照相机破碎了一系列显示中国西部闪光的照片.时间恰逢中国政府进行核武器试验",
+      "image_original": "https://th-thumbnailer.cdn-si-edu.com/l-MojVapkXEQtGQ0d2t9GGIrkX8=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/74/ca/74cab6db-1db9-45c1-a69e-2083cf47f6ee/apollo_8_explosion_closeup.jpg",
       "coverage": []
     },
     {
-      "id": "8b38066f3182c86732bc",
-      "title": "Canadian clean tech sells savings, energy security to US",
-      "summary": "Clean tech firms are courting US customers and investors with a pitch on savings and energy security. It's a strategy shaped by shifting US climate policy, a lingering trade war and a thin supply of growth capital at home.",
-      "url": "https://www.nationalobserver.com/2026/12/28/analysis/canadian-clean-tech-sells-savings-energy-security-us",
-      "source": "加拿大 National Observer",
-      "category": "美洲",
-      "published": "2026-12-30T14:02:12+00:00",
-      "image": "",
-      "score": 6.4,
-      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲",
-      "title_zh": "加拿大清洁技术向美国出售储蓄和能源安全",
-      "summary_zh": "清洁技术公司正在通过宣传节约和能源安全来吸引美国客户和投资者。这一战略是由美国气候政策的转变、旷日持久的贸易战以及国内增长资本供应不足所形成的。",
-      "coverage": []
-    },
-    {
-      "id": "95c77236d39f66e2ea58",
-      "title": "China takes the chip war to orbit, where US rules lose their grip",
-      "summary": "As China closed out 2026 this week with a record 99 orbital launches, two-thirds of them commercial, Beijing’s push into space-based computing is moving rapidly from prototypes toward operational constellations. Projects led by state aerospace giant China Aerospace Science and Technology Corporation (CASC), including its onboard “Star PU” space-AI module demonstrated earlier this month, illustrate […] The post China takes the chip war to orbit, where US ru",
-      "url": "https://asiatimes.com/2026/12/china-takes-the-chip-war-to-orbit-where-us-rules-lose-their-grip/",
-      "source": "Asia Times",
-      "category": "亚洲",
-      "published": "2026-12-30T11:37:16+00:00",
-      "image": "/images/daily/2026-12-30-75a182af5a92b4eb.webp",
-      "score": 6.4,
-      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中国",
-      "title_zh": "中国将芯片战争带入轨道，美国规则失去控制",
-      "summary_zh": "随着中国本周以创纪录的 99 次轨道发射（其中三分之二是商业发射）结束 2026 年，北京对天基计算的推动正在迅速从原型转向运营星座。由国家航空航天巨头中国航天科技集团公司（CASC）牵头的项目，包括本月早些时候展示的机载“Star PU”太空人工智能模块，说明了中国将芯片战争带入轨道后，美国在",
-      "coverage": []
-    },
-    {
-      "id": "bd2c850f2c020c10d2c1",
-      "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
-      "summary": "Pakistan's central bank said customers' funds and deposits remain safe as financial institutions upgrade their security systems amid rising cyber threats.",
-      "url": "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941",
-      "source": "CNA Asia",
-      "category": "亚洲",
-      "published": "2026-12-30T09:30:00+00:00",
-      "image": "/images/daily/2026-12-30-5874bf8dad6c4b0e.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "商业",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "亚洲",
-      "title_zh": "巴基斯坦央行表示，由于网络风险，金融公司可能暂停在线服务",
-      "summary_zh": "巴基斯坦央行表示，随着金融机构在网络威胁日益加剧的情况下升级安全系统，客户的资金和存款仍然安全。",
-      "image_original": "https://dam.mediacorp.sg/image/upload/s--WfycL_J5--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T093038Z_1_LYNXMPEMBT0H8_RTROPTP_3_PAKISTAN-CENBANK.JPG?itok=_iQZ7_dC",
-      "coverage": []
-    },
-    {
-      "id": "3c0052c8419002fc7531",
-      "title": "Korean government backs emergency water aid for Fiji families",
-      "summary": "THE Republic of Korea has pledged $USD500,000 to UNICEF Pacific for emergency water and sanitation support to about 10,000 people in Fiji, where an...",
-      "url": "https://islandsbusiness.com/news-break/korean-government-backs-emergency-water-aid-for-fiji-families/",
-      "source": "Islands Business",
+      "id": "f54fde275049b872f2e3",
+      "title": "Chand warns of wasted votes",
+      "summary": "National Federation Party President Parmod Chand is urging voters to think carefully before backing smaller political parties in the 2027 General Election. He claims many will fail to meet the electoral threshold, resulting in wasted votes. Chand states voters must consider their choices carefully, with about 11 political parties expected to contest the election. He […]",
+      "url": "https://www.fbcnews.com.fj/news/chand-warns-of-wasted-votes/",
+      "source": "FBC News Fiji",
       "category": "大洋洲",
-      "published": "2026-12-30T01:47:37+00:00",
-      "image": "/images/daily/2026-12-30-b3f3b0be4fbca084.webp",
-      "score": 7.5,
-      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "亚洲",
-      "title_zh": "韩国政府支持斐济家庭的紧急水援助",
-      "summary_zh": "大韩民国已经向儿童基金会太平洋办事处认捐50万美元,用于向斐济约10 000人提供紧急水和卫生支助。",
-      "coverage": []
-    },
-    {
-      "id": "95c05b38d2f6d424a1b2",
-      "title": "Ruto Announces New Timelines for Ethanol Fuel Blending",
-      "summary": "President William Ruto says Kenya cannot lag behind countries already blending ethanol with diesel as it seeks to diversify its energy sources.",
-      "url": "https://www.kenyans.co.ke/news/130599-kenya-begin-ethanol-blending-april-2027-ruto-announces",
-      "source": "肯尼亚 · Kenyans",
-      "category": "中东非洲",
-      "published": "2026-12-30T10:45:10+00:00",
-      "image": "",
-      "score": 6.4,
-      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中东非洲",
-      "title_zh": "Ruto 宣布乙醇燃料混合的新时间表",
-      "summary_zh": "总统威廉·鲁托表示，肯尼亚在寻求能源来源多元化的过程中不能落后于已经将乙醇与柴油混合的国家。",
-      "coverage": []
-    },
-    {
-      "id": "9fa4fc7d6ed487159f0e",
-      "title": "Banks and Your Accounts are Under Threat. Cyberattack Alert Using AI.",
-      "summary": "Criminals are massively scanning internal platforms, searching for security vulnerabilities, forging payment orders, and stealing funds from corporate accounts. China warned of thefts of funds from business accounts, the European Central Bank warned of an increase in cyberattacks and recommended holding cash. In Peru, Interbank acknowledged that an AI-powered threat forced it to temporarily disconnect its services. The post Banks and Your Accounts are Unde",
-      "url": "https://newsroompanama.com/2026/12/29/banks-and-your-accounts-are-under-threat-cyberattack-alert-using-ai/",
-      "source": "Newsroom Panama",
-      "category": "美洲",
-      "published": "2026-12-30T01:26:59+00:00",
-      "image": "/images/daily/2026-12-30-f55456005f3b0d3c.webp",
-      "score": 7.5,
-      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "科技",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "美洲",
-      "title_zh": "银行和你的账户受到威胁。网络攻击警报使用AI.",
-      "summary_zh": "犯罪分子正在大规模扫描内部平台,寻找安全漏洞,伪造支付令,从公司账户中窃取资金。 中国警告企业账户资金被盗,欧洲央行警告网络攻击增加,建议持有现金. 在秘鲁,Interbank承认,AI驱动的威胁迫使它暂时中断服务。银行和你的账号是Unde",
-      "image_original": "https://newsroompanama.com/wp-content/uploads/2026/12/Central-Bank-of-China.jpg",
-      "coverage": []
-    },
-    {
-      "id": "14ee5529643abb397992",
-      "title": "NRB caps voluntary savings at Rs 500,000 for microfinance members, restricts new loans above limit",
-      "summary": "Kathmandu, December 30 Members of microfinance financial institutions can now deposit up to Rs 500,000 in voluntary savings accounts. The central bank has introduced a limit on voluntary savings for the first time and has also barred members exceeding the threshold from obtaining new loans. Previously, microfinance members were allowed to make voluntary savings without […] The post NRB caps voluntary savings at Rs 500,000 for microfinance members, restrict",
-      "url": "https://english.onlinekhabar.com/nrb-caps-voluntary-savings-at-rs-500000-for-microfinance-members-restricts-new-loans-above-limit.html",
-      "source": "Onlinekhabar English",
-      "category": "亚洲",
-      "published": "2026-12-30T08:54:53+00:00",
-      "image": "/images/daily/2026-12-30-f4ad96a5b8cccd7e.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "商业",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "NRB 将小额信贷会员的自愿储蓄上限设定为 500,000 卢比，并限制新贷款超过限额",
-      "summary_zh": "加德满都，12 月 30 日 小额信贷金融机构的成员现可在自愿储蓄账户中存入最多 50 万卢比。央行首次对自愿储蓄实行限额，并禁止超过限额的会员获得新贷款。此前，小额信贷成员被允许进行自愿储蓄，而无需 […] NRB 将小额信贷成员的自愿储蓄上限设定为 500,000 卢比，限制",
-      "coverage": []
-    },
-    {
-      "id": "85b1121bd666ca209047",
-      "title": "Yucatán’s history-rich Loltún Caves, closed since 2020, have reopened to the public",
-      "summary": "The pandemic and damage from Hurricane Cristóbal kept the treasured archaeological site shuttered for six years, but now visitors are welcome again to explore evidence of Mexican history from the hunter-gatherer era to the Caste War of the late 19th century. The post Yucatán’s history-rich Loltún Caves, closed since 2020, have reopened to the public appeared first on Mexico News Daily",
-      "url": "https://mexiconewsdaily.com/travel/yucatans-history-rich-loftun-caves-reopened/",
-      "source": "Mexico News Daily",
-      "category": "美洲",
-      "published": "2026-12-29T23:40:18+00:00",
-      "image": "/images/daily/2026-12-30-2834fa7aeb293c51.webp",
-      "score": 7.5,
-      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "美洲",
-      "title_zh": "自2020年起关闭的尤卡坦历史丰富的洛尔顿洞穴向公众开放",
-      "summary_zh": "飓风克里斯托瓦尔的流行和破坏使珍贵的考古遗址被关闭了6年,但现在的游客再次受到欢迎,探索从猎人-采集者时代到19世纪晚期的卡斯特战争的墨西哥历史证据. 自2020年起关闭的尤卡坦历史丰富的洛尔顿洞穴,",
-      "coverage": []
-    },
-    {
-      "id": "5ff216801fe24a3e0377",
-      "title": "港股於期指結算日高收227點 汽車、消費及中資電訊股造好",
-      "summary": "港股期指結算日低開高走，恒生指數低開70點後，最多升逾300點，收報22723點，升227點，升幅1.01%。主板成交額逾1716億元。 內地繼續支持新能源車以舊換新，汽車股普遍造好，比亞迪升逾6%，是表現最好藍籌股。理想汽車亦升逾4%。 消費股、中資電訊股造好，中電信、中聯通、華潤啤酒、海底撈升逾3%至5%。地產、中資金融股亦上升。 科技指數高收近0.4%，報3525點。人工智能相關股份大跌，天數智芯、智譜及MINIMAX跌逾8%至16%。禁售期屆滿的迅策大跌逾43%，是表現最差科指成份股。 兩隻新股首日掛牌，曦華科技收報81.5元，較招股價高近1.1倍。芯天下報81.15元，較招股價高逾1.14倍。 編輯：宋家樑",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883403-20261230.htm",
-      "source": "香港电台",
-      "category": "中国",
-      "published": "2026-12-30T08:45:02+00:00",
-      "image": "/images/daily/2026-12-30-4156f9e0c2cec9ce.webp",
-      "score": 6.4,
-      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "科技",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中国",
-      "title_zh": "港股於期指結算日高收227點 汽車、消費及中資電訊股造好",
-      "summary_zh": "港股期指結算日低開高走，恒生指數低開70點後，最多升逾300點，收報22723點，升227點，升幅1.01%。主板成交額逾1716億元。 內地繼續支持新能源車以舊換新，汽車股普遍造好，比亞迪升逾6%，是表現最好藍籌股。理想汽車亦升逾4%。 消費股、中資電訊股造好，中電信、中聯通、華潤啤酒、海底撈升逾3%至5%。地產、中資金融股亦上升。 科技指數高收近0.4%，報3525點。人工智能相關股份大跌，天數智芯、智譜及MINIMAX跌逾8%至16%。禁售期屆滿的迅策大跌逾43%，是表現最差科指成份股。 兩隻新股首日掛牌，曦華科技收報81.5元，較招股價高近1.1倍。芯天下報81.15元，較招股價高逾1.14倍。 編輯：宋家樑",
-      "coverage": []
-    },
-    {
-      "id": "563b708401fdabcfc7fe",
-      "title": "Uganda in 2027: Let Us Make Money, Create Jobs and Think Bigger",
-      "summary": "The Bank of Uganda projects economic growth of between 5.5 and 6 per cent for the current financial year. That is encouraging under the circumstances, but try explaining GDP growth to a mother in Kikuubo whose business capital is shrinking while school fees are increasing.",
-      "url": "https://nilepost.co.ug/editors-choice/397341/uganda-in-2027-let-us-make-money-create-jobs-and-think-bigger",
-      "source": "乌干达 Nile Post",
-      "category": "中东非洲",
-      "published": "2026-12-30T06:49:29+00:00",
-      "image": "https://nilepost.co.ug/new_cms/wp-content/uploads/2026/12/Kin-Kariisa.png",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "商业",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中东非洲",
-      "title_zh": "2027 年的乌干达：让我们赚钱、创造就业机会、胸怀大志",
-      "summary_zh": "乌干达银行预计本财年经济增长率为 5.5% 至 6%。在这种情况下，这是令人鼓舞的，但请尝试向吉库博的一位母亲解释国内生产总值的增长，她的商业资本正在萎缩，而学费却在增加。",
-      "coverage": []
-    },
-    {
-      "id": "37e0d4abd3c4b8e0f9f9",
-      "title": "VIDEO: Imo was never in a mortuary, Okorocha tackles Uzodimma at APC rally",
-      "summary": "Rochas Okorocha tells Hope Uzodimma Imo was never in a mortuary at an APC rally in Owerri, as he urged support for Tinubu’s 2027 re-election bid. Read More: https://punchng.com/video-imo-was-never-in-a-mortuary-okorocha-tackles-uzodimma-at-apc-rally/",
-      "url": "https://punchng.com/video-imo-was-never-in-a-mortuary-okorocha-tackles-uzodimma-at-apc-rally/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "尼日利亚 · Punch",
-      "category": "中东非洲",
-      "published": "2026-12-30T15:02:47+00:00",
-      "image": "/images/daily/2026-12-30-e52810771af8fb59.webp",
+      "published": "2026-12-30T19:12:28+00:00",
+      "image": "/images/daily/2026-12-30-44c8588b2a22a51b.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中东非洲",
-      "title_zh": "视频：伊莫从未进过太平间，奥科罗查在 APC 拉力赛上铲倒了乌佐迪玛",
-      "summary_zh": "罗查斯·奥科罗查 (Rochas Okorocha) 告诉霍普·乌佐迪玛·伊莫 (Hope Uzodimma Imo)，他在奥韦里 (Owerri) 举行的 APC 集会上从未在太平间待过，因为他敦促支持蒂努布 (Tinubu) 2027 年连任竞选。阅读更多：https://punchng.com/video-imo-was-never-in-a-mortuary-okorocha-tackles-uzodimma-at-apc-rally/",
+      "region": "大洋洲",
+      "title_zh": "钱德警告大家不要浪费选票",
+      "summary_zh": "全国联合会党主席帕尔莫德·钱德(Parmod Chand)敦促选民在2027年大选中支持较小的政党之前仔细考虑. 他声称许多人将达不到选举门槛,结果导致选票浪费.尚德州的选民必须仔细考虑他们的选择,预计约有11个政党会参加竞选. 他[...]",
       "coverage": []
     },
     {
-      "id": "5e8e9d7f0a8a34c1cb76",
-      "title": "Meta AI chief apologises for calling humans 'stupid' and using ableist slur",
-      "summary": "Meta's chief of artificial intelligence Alexandr Wang apologised for using an ableist slur and other \"provocative\" language revealed in a New York Times article.",
-      "url": "https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568",
-      "source": "ABC Australia",
+      "id": "2499e81b3635623d97dc",
+      "title": "China Challenges U.S. AI Dominance With New Global Organization",
+      "summary": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development. The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this past July, held its first plenary meeting on December 19 in Shanghai, bringing together over 300 representatives from 38 nations, including Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan, that have already signed on to the Beijing-led proje",
+      "url": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
+      "source": "能源 · Oilprice",
+      "category": "全球",
+      "published": "2026-12-30T19:00:00+00:00",
+      "image": "/images/daily/2026-12-30-147f8e991be78543.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "科技",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中国",
+      "title_zh": "中国挑战美国.AI 新的全球组织",
+      "summary_zh": "中国已经关闭了2026年,建立了一个旨在帮助北京在AI开发方面获得全球领导地位的组织. 今年7月,世界人工情报合作组织(WAICO)在上海举行了第一次全体会议,聚集了来自哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦和乌兹别克斯坦等38个国家的300多名代表。",
+      "coverage": []
+    },
+    {
+      "id": "03bfd5d09b89eb39740c",
+      "title": "When it comes to AI in health care, some say the future looks utopian. Others see a darker world",
+      "summary": "Health AI risks making corporations and entrepeneurs rich, and excluding people who need the most support. Is there a middle ground?",
+      "url": "https://theconversation.com/when-it-comes-to-ai-in-health-care-some-say-the-future-looks-utopian-others-see-a-darker-world-291288",
+      "source": "The Conversation · 澳洲",
       "category": "大洋洲",
-      "published": "2026-12-30T14:27:46+00:00",
-      "image": "/images/daily/2026-12-30-fa2c5e95805def2e.webp",
+      "published": "2026-12-30T18:38:33+00:00",
+      "image": "/images/daily/2026-12-30-693a9dafae03c258.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "科技",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "大洋洲",
-      "title_zh": "Meta AI 负责人为称人类“愚蠢”并使用体能歧视诽谤而道歉",
-      "summary_zh": "Meta 的人工智能主管 Alexandr Wang 因在《纽约时报》的一篇文章中使用体能歧视诽谤和其他“挑衅性”语言而道歉。",
-      "image_original": "https://live-production.wcms.abc-cdn.net.au/9facfbe7d4cf216da997199c51d507e3?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=223&width=862&height=485",
+      "title_zh": "在卫生保健方面,有人说未来看起来是乌托邦式的。其他人看到一个黑暗的世界",
+      "summary_zh": "卫生研究院有可能使公司和企业家致富,将最需要支持的人排除在外。 有中间地吗?",
+      "image_original": "https://images.theconversation.com/files/777577/original/file-20261210-62-omdn91.png?ixlib=rb-4.1.1&q=45&auto=format&w=237&fit=clip",
+      "coverage": []
+    },
+    {
+      "id": "830971d06cb796f6f8bb",
+      "title": "North Fly El Niño relief supplies reach three more highway communities",
+      "summary": "The North Fly District Development Authority (NFDDA) El Niño relief supplies distribution exercise continued yesterday afternoon, reaching three more communities along the Kiunga-Tabubil Highway under the Kiunga Rural Local Level Government (KRLLG) after weather conditions improved. To access this post, you must purchase Web , Web – One-Day , Web – 14-Day , Web – One-Month , Web – Three-Month , Web – Six-Month , Web – Annual , Web & eBook , Web & eBook – O",
+      "url": "https://www.postcourier.com.pg/north-fly-el-nino-relief-supplies-reach-three-more-highway-communities/",
+      "source": "PNG Post-Courier",
+      "category": "大洋洲",
+      "published": "2026-12-30T18:35:28+00:00",
+      "image": "/images/daily/2026-12-30-7bc0143f6b5108ae.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "大洋洲",
+      "title_zh": "北飞厄尔尼诺救济物资到达三个高速公路社区",
+      "summary_zh": "北飞区发展局(北飞区发展局)厄尔尼诺现象救济物资分发工作昨天下午继续进行,在天气条件改善后,又进入了Kiunga-Tabubil公路沿线的3个社区。 要访问此帖子, 您必须购买 Web, Web – One- Day, Web – 14 Day, Web – One- Month, Web – Three- Month, Web – Six- Month, Web – Annuary, Web & eBook, Web & eBook - O",
+      "image_original": "https://www.postcourier.com.pg/wp-content/uploads/2026/12/Supplies-delivered-to-Rumginae-ECPNG-Mission-Station-1.png?w=1024",
+      "coverage": []
+    },
+    {
+      "id": "b1533e68032632440819",
+      "title": "Has Trump changed US policy on Taiwan?",
+      "summary": "On December 27, President Trump gave five decades of careful American wording on Taiwan a parenthesis. “Remember, almost all Chips are made in China (Taiwan!),” he wrote on Truth Social, while attacking a bill to limit chip exports to Beijing. A message sent to Republican lawmakers on his behalf went farther. It called the island […] The post Has Trump changed US policy on Taiwan? appeared first on Asia Times .",
+      "url": "https://asiatimes.com/2026/12/has-trump-changed-us-policy-on-taiwan/",
+      "source": "Asia Times",
+      "category": "亚洲",
+      "published": "2026-12-30T18:16:42+00:00",
+      "image": "/images/daily/2026-12-30-4a9af29ec843c041.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中国",
+      "title_zh": "川普是否改变了美国对台湾的政策?.",
+      "summary_zh": "12月27日,特朗普总统将美国在台湾的50年谨慎措辞作为括号。 “记住,几乎所有芯片都是在中国制造的(台湾! ) ” , 他在“真理社会”上写道,同时攻击一项限制芯片出口到北京的法案。代表他向共和党立法者发出的信息更进一步。文章“川普是否改变了美国对台湾的政策?",
+      "coverage": []
+    },
+    {
+      "id": "aaa6f6c69655e91b9def",
+      "title": "Iraqi government and powerful Iran-backed militia ease tensions over weapons control",
+      "summary": "Iraq announced progress toward bringing powerful Iran-backed militias under government control amid mounting pressure from Washington.",
+      "url": "https://www.courthousenews.com/iraqi-government-and-powerful-iran-backed-militia-ease-tensions-over-weapons-control/",
+      "source": "Courthouse News 法律",
+      "category": "美洲",
+      "published": "2026-12-30T18:13:15+00:00",
+      "image": "/images/daily/2026-12-30-c8cf1132a27af11c.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中东非洲",
+      "title_zh": "伊拉克政府和伊朗支持的强大民兵缓和武器管制方面的紧张局势",
+      "summary_zh": "伊拉克宣布,在来自华盛顿的压力越来越大的情况下,伊朗支持的强大民兵将置于政府控制之下。",
+      "coverage": [
+        {
+          "direct": true,
+          "report": {
+            "title": "Iraqi government and powerful Iran-backed militia ease tensions over weapons control",
+            "url": "https://apnews.com/article/iraq-kataib-hezbollah-iran-weapons-pmf-commission-999404c786b4b5a9c1024e670b6f3b65?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+            "source": "Associated Press via Flipboard",
+            "published": "2026-12-30T14:13:30+00:00",
+            "title_zh": "伊拉克政府和伊朗支持的强大民兵缓和武器管制方面的紧张局势",
+            "summary_zh": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "960de1bfa849fbf0db6a",
+      "title": "「人類真的很笨！」Meta AI 長 Alexandr Wang 閉門談話曝光，事後為用詞道歉",
+      "summary": "Wang 在事後聲明中表示，他重視 AI 風險，也相信有辦法降低這些風險，這正是團隊每天投入的工作。",
+      "url": "https://www.inside.com.tw/article/43294-meta-ai-chief-alexandr-wang-humans-stupid-leaked-audio-apology",
+      "source": "台湾科技 · Inside",
+      "category": "中国",
+      "published": "2026-12-30T17:24:00+00:00",
+      "image": "/images/daily/2026-12-30-f41581d90fbb9419.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "科技",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "中国",
+      "title_zh": "「人類真的很笨！」Meta AI 長 Alexandr Wang 閉門談話曝光，事後為用詞道歉",
+      "summary_zh": "Wang 在事後聲明中表示，他重視 AI 風險，也相信有辦法降低這些風險，這正是團隊每天投入的工作。",
+      "image_original": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/c7bb8741-a3f2-4d9c-b6d8-d84335271a8c.webp",
+      "coverage": []
+    },
+    {
+      "id": "e65508c15c10af308014",
+      "title": "Today’s News in a Nutshell",
+      "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Corrupt individuals increasingly fearful of government’s actions: Home Minister Gurung Home Minister Sudan Gurung has pledged to uphold the rule of law, tackle corruption and fulfil the commitments made by the government, saying those […]",
+      "url": "https://english.khabarhub.com/2026/30/581592/",
+      "source": "尼泊尔 Khabarhub",
+      "category": "亚洲",
+      "published": "2026-12-30T15:45:49+00:00",
+      "image": "/images/daily/2026-12-30-ff7222804818ff7e.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "亚洲",
+      "title_zh": "今天的新闻在努特谢尔",
+      "summary_zh": "Khabarhub为大家展示了尼泊尔当今的重大发展,包括政治、商业/经济、体育、娱乐等。腐败个人越来越害怕政府的行动:苏丹内政部长Gurung承诺维护法治,打击腐败,履行政府的承诺,说这些[.]。",
+      "image_original": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell-640x360.jpg",
+      "coverage": []
+    },
+    {
+      "id": "4d215c3751e1957c1d8c",
+      "title": "Google AI hack: Did China steal its latest code?",
+      "summary": "",
+      "url": "https://economictimes.indiatimes.com/world/us/google-gemini-ai-hack-could-china-or-russia-get-googles-latest-ai-technology-were-gemini-4-models-and-users-personal-data-compromised/articleshow/137176174.cms",
+      "source": "The Economic Times",
+      "category": "商业经济",
+      "published": "2026-12-30T16:55:04+00:00",
+      "image": "",
+      "score": 5.6,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "科技",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中国",
+      "title_zh": "Google AI黑客:中国偷最新代码了吗?.",
+      "summary_zh": "",
       "coverage": []
     },
     {
@@ -1112,60 +1273,21 @@
       "coverage": []
     },
     {
-      "id": "f500203a36aeae5a4940",
-      "title": "China embraces the skiing boom",
-      "summary": "Skiing is rapidly gaining popularity in China, with the government actively promoting the sport as part of an effort to encourage more citizens to take to the slopes and boost the country's performance in international competitions. France 24’s Solange Mougin and colleagues at France Télévisions report.",
-      "url": "https://www.france24.com/en/china-embraces-the-skiing-boom",
-      "source": "France24 English",
-      "category": "全球",
-      "published": "2026-12-30T13:37:22+00:00",
-      "image": "/images/daily/2026-12-30-aea7c47e335b129f.webp",
+      "id": "2a69101828567363e842",
+      "title": "香港國際航空學院擬申請指定培訓計劃 開放課程予非本地學員",
+      "summary": "政府下季起推出「指定培訓計劃」簽證類別，讓非本地人士短暫留港參加全日制培訓課程，以接受特定界別或行業知識或技能培訓。逗留期限一般不超過12個月。 香港國際航空學院回覆本台查詢時表示，打算向運輸及物流局申請，重點推進將現有見習機師及航空工程專業人員培訓，納入「指定培訓計劃」簽證類別下的指定培訓課程，開放予非本地學員就讀，以配合區內對航空業人才的殷切需求。 航空學院認為，新措施有助促進航空專業人才交流與聯繫，吸引非本地學員就讀，充分發揮和善用香港特區既有的優勢，增強香港航空業的軟實力。 為支援非本地學員來港受訓，航空學院將善用現有的「飛悅居」住宿配套，為有需要的學員提供舒適便利的住宿選擇。 編輯：鍾慧儀",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883436-20261230.htm",
+      "source": "香港电台",
+      "category": "中国",
+      "published": "2026-12-30T13:42:06+00:00",
+      "image": "/images/daily/2026-12-30-7140031ee2ccb8aa.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "title_zh": "中国迎来滑雪热潮",
-      "summary_zh": "滑雪在中国迅速普及，政府积极推广这项运动，以鼓励更多公民滑雪并提高中国在国际比赛中的表现。 France 24 的 Solange Mougin 和 France Télévisions 的同事进行了报道。",
-      "image_original": "https://s.france24.com/media/display/d18ad38c-0455-11f2-b36c-c96e65c7c051/w:1024/p:16x9/EN-20261230-140859-141114-CS.jpg",
-      "coverage": []
-    },
-    {
-      "id": "84a430e4c345b03aef64",
-      "title": "Pokhara’s recognition among Asia’s top destinations for 2027 excites tourism entrepreneurs",
-      "summary": "POKHARA: Tourism entrepreneurs in Pokhara have welcomed the city’s inclusion in Lonely Planet’s list of the 25 best places to visit in Asia in 2027, saying the international recognition will help boost its global tourism appeal. Hari Bhujel, President of the Pokhara Tourism Council, said the recognition by Lonely Planet, a leading international travel media […]",
-      "url": "https://english.khabarhub.com/2026/30/581598/",
-      "source": "尼泊尔 Khabarhub",
-      "category": "亚洲",
-      "published": "2026-12-30T13:34:06+00:00",
-      "image": "/images/daily/2026-12-30-be3c40a7a54543f7.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "亚洲",
-      "title_zh": "博卡拉被评为 2027 年亚洲最佳旅游目的地，令旅游企业家兴奋不已",
-      "summary_zh": "博卡拉：博卡拉的旅游企业家对该城市被《孤独星球》列入 2027 年亚洲 25 个最佳旅游目的地名单表示欢迎，并表示这一国际认可将有助于提升其全球旅游吸引力。博卡拉旅游委员会主席 Hari Bhujel 表示，领先的国际旅游媒体《孤独星球》的认可 [...]",
-      "image_original": "https://english.khabarhub.com/wp-content/uploads/2026/01/Pokhara-FewaLake-Machhapuchre-400x220.jpg",
-      "coverage": []
-    },
-    {
-      "id": "6a86a97982f645f69594",
-      "title": "“Marami ang pangako”: MILF’s ex-combatants await fulfillment of promises (3)",
-      "summary": "Last of three parts SULTAN KUDARAT, Maguindanao del Norte (MindaNews / 30 December 2026) — Addressing President Ferdinand Marcos Jr. at the inaugural session of the Bangsamoro Transition Authority (BTA) on September 15, 2022, Ahod “Al Haj Murad” Ebrahim, chair of the Moro Islamic Liberation Front (MILF) and interim Chief Minister of the Bangsamoro Autonomous […]",
-      "url": "https://mindanews.com/peace-process/2026/12/marami-ang-pangako-milfs-ex-combatants-await-fulfillment-of-promises-3/",
-      "source": "菲律宾 MindaNews",
-      "category": "亚洲",
-      "published": "2026-12-30T13:34:01+00:00",
-      "image": "/images/daily/2026-12-30-a58e3ffc30d441e2.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "摩洛伊斯兰解放阵线的前战斗人员等待兑现承诺 (3)",
-      "summary_zh": "三部分中的最后一部分 北马京达瑙苏丹库达拉特 (MindaNews / 2026 年 12 月 30 日) — 摩洛伊斯兰解放阵线 (MILF) 主席兼摩洛伊斯兰解放阵线临时首席部长阿霍德·“哈吉·穆拉德”·易卜拉欣 (Ahod “Al Haj Murad” Ebrahim) 在 2022 年 9 月 15 日举行的邦萨摩罗过渡当局 (BTA) 成立大会上向小费迪南德·马科斯总统发表讲话邦萨摩罗自治 [...]",
-      "image_original": "https://mindanews.com/wp-content/uploads/2022/09/18nurmarcosmurad11.jpg",
+      "title_zh": "香港國際航空學院擬申請指定培訓計劃 開放課程予非本地學員",
+      "summary_zh": "政府下季起推出「指定培訓計劃」簽證類別，讓非本地人士短暫留港參加全日制培訓課程，以接受特定界別或行業知識或技能培訓。逗留期限一般不超過12個月。 香港國際航空學院回覆本台查詢時表示，打算向運輸及物流局申請，重點推進將現有見習機師及航空工程專業人員培訓，納入「指定培訓計劃」簽證類別下的指定培訓課程，開放予非本地學員就讀，以配合區內對航空業人才的殷切需求。 航空學院認為，新措施有助促進航空專業人才交流與聯繫，吸引非本地學員就讀，充分發揮和善用香港特區既有的優勢，增強香港航空業的軟實力。 為支援非本地學員來港受訓，航空學院將善用現有的「飛悅居」住宿配套，為有需要的學員提供舒適便利的住宿選擇。 編輯：鍾慧儀",
       "coverage": []
     },
     {
@@ -1187,135 +1309,6 @@
       "coverage": []
     },
     {
-      "id": "dfb9bc2d782479de312e",
-      "title": "国台办发布会聚焦特朗普涉台言论遭指责、武汉至台南航线复航等热点",
-      "summary": "中新社北京12月30日电 (记者 张晓曦 陈建新)国务院台办12月30日在北京举行2026年最后一场例行新闻发布会。发言人朱凤莲就民进党当局指责美国总统特朗普发表“错误言论”、武汉至台南航线复航等热点回答记者提问。",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757517.shtml",
-      "source": "中国新闻网·国内",
-      "category": "中国",
-      "published": "2026-12-30T13:21:29+00:00",
-      "image": "/images/daily/2026-12-30-44d0e672ef5485f6.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中国",
-      "title_zh": "国台办发布会聚焦特朗普涉台言论遭指责、武汉至台南航线复航等热点",
-      "summary_zh": "中新社北京12月30日电 (记者 张晓曦 陈建新)国务院台办12月30日在北京举行2026年最后一场例行新闻发布会。发言人朱凤莲就民进党当局指责美国总统特朗普发表“错误言论”、武汉至台南航线复航等热点回答记者提问。",
-      "coverage": []
-    },
-    {
-      "id": "448755133dbb341014ba",
-      "title": "Regime, China Renew Kyaukphyu Port Agreements Despite Rakhine War",
-      "summary": "The signing reaffirmed Beijing’s commitment to the strategic port project, but an analyst questioned the prospects for construction amid Arakan Army advances.",
-      "url": "https://www.irrawaddy.com/news/burma/regime-china-renew-kyaukphyu-port-agreements-despite-rakhine-war.html",
-      "source": "The Irrawaddy",
-      "category": "亚洲",
-      "published": "2026-12-30T11:59:15+00:00",
-      "image": "/images/daily/2026-12-30-6150402cbf3b4a29.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中国",
-      "title_zh": "尽管若开邦战争，政权与中国续签皎漂港口协议",
-      "summary_zh": "此次签署重申了北京对战略港口项目的承诺，但一位分析人士对若开军推进期间的建设前景提出质疑。",
-      "image_original": "https://www.irrawaddy.com/wp-content/uploads/2026/12/Rakhine-War-3012261858-feat.jpg",
-      "coverage": []
-    },
-    {
-      "id": "663aa0da63ea3a157192",
-      "title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
-      "summary": "The United States on Tuesday defended its air strike on Havana before the UN Security Council, insisting Cuba poses a \"growing offensive military threat\". Russia and China, which requested the emergency session, condemned the operation, while the United Kingdom, France and Germany distanced themselves from Washington.",
-      "url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "category": "美洲",
-      "published": "2026-12-30T06:04:00+00:00",
-      "image": "/images/daily/2026-12-30-833b38cfe23f7b1b.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中国",
-      "title_zh": "美国捍卫古巴在联合国的打击 俄国和中国谴责非法攻击",
-      "summary_zh": "美国星期二在联合国安全理事会面前捍卫了对哈瓦那的空袭,坚持古巴构成\"日益严重的进攻性军事威胁\".要求召开紧急会议的俄罗斯和中国谴责这次行动,而英国,法国和德国则与华盛顿保持距离.",
-      "coverage": [
-        {
-          "direct": false,
-          "report": {
-            "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-            "url": "https://nilepost.co.ug/news/397291/us-defends-attack-on-cuba-after-fierce-criticism-from-china-and-russia-at-emergency-un-meeting",
-            "source": "乌干达 Nile Post",
-            "published": "2026-12-30T02:18:23+00:00",
-            "title_zh": "在联合国紧急会议上遭到中国和俄罗斯的猛烈批评后，美国为对古巴的袭击进行辩护",
-            "summary_zh": "在联合国紧急会议上遭到中国和俄罗斯的猛烈批评后，美国为对古巴的袭击进行辩护"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Monroe Doctrine behind U.S. attack on Cuba, analyst in China asserts",
-            "url": "https://www.plenglish.com/news/2026/12/30/monroe-doctrine-behind-u-s-attack-on-cuba-analyst-in-china-asserts/",
-            "source": "拉美通讯社",
-            "published": "2026-12-30T14:30:27+00:00",
-            "title_zh": "中国分析人士称美国袭击古巴背后是门罗主义",
-            "summary_zh": "中国分析人士称美国袭击古巴背后是门罗主义"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Namibians condemn America’s attack on Cuba at UN meeting",
-            "url": "https://www.namibian.com.na/namibians-condemn-americas-attack-on-cuba-at-un-meeting/",
-            "source": "The Namibian",
-            "published": "2026-12-30T13:14:00+00:00",
-            "title_zh": "纳米比亚人在联合国会议上谴责美国对古巴的袭击",
-            "summary_zh": "纳米比亚人在联合国会议上谴责美国对古巴的袭击"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
-            "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
-            "source": "Euronews",
-            "published": "2026-12-30T11:46:27+00:00",
-            "title_zh": "中国和朝鲜批评美国对古巴的袭击，美国盟友则不予谴责",
-            "summary_zh": "中国和朝鲜批评美国对古巴的袭击，美国盟友则不予谴责"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
-            "url": "https://www.straitstimes.com/world/trump-vows-free-cuba-as-he-defends-attack-at-summit-of-latin-american-allies",
-            "source": "The Straits Times World",
-            "published": "2026-12-30T06:07:59+00:00",
-            "title_zh": "特朗普誓言“解放古巴”，为拉丁美洲盟友峰会上的袭击辩护",
-            "summary_zh": "特朗普誓言“解放古巴”，为拉丁美洲盟友峰会上的袭击辩护"
-          }
-        }
-      ]
-    },
-    {
-      "id": "68e2feb8a5b1f7820801",
-      "title": "台湾MyData平台遭攻击 近46万户户籍资料疑外泄",
-      "summary": "台湾政府的个人资料平台MyData遭黑客攻击，近46万户的户籍资料可能外泄。当局研判，黑客利用AI工具绕过身份验证，从11月初起少量多次读取资料，此前多次检测都没发现漏洞。朝野政党质疑，当局发现异常13天后才对外公布。",
-      "url": "https://www.dw.com/zh/台湾mydata平台遭攻击-近46万户户籍资料疑外泄/a-80320004?maca=chi-rss-chi-all-1127-rdf",
-      "source": "DW China",
-      "category": "中国",
-      "published": "2026-12-30T11:42:00+00:00",
-      "image": "/images/daily/2026-12-30-098e2df7650233e3.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中国",
-      "title_zh": "台湾MyData平台遭攻击 近46万户户籍资料疑外泄",
-      "summary_zh": "台湾政府的个人资料平台MyData遭黑客攻击，近46万户的户籍资料可能外泄。当局研判，黑客利用AI工具绕过身份验证，从11月初起少量多次读取资料，此前多次检测都没发现漏洞。朝野政党质疑，当局发现异常13天后才对外公布。",
-      "coverage": []
-    },
-    {
       "id": "041b47c8fc225e23fa17",
       "title": "垃圾車司機倒車時撞斃九旬婦 被判囚14個月停牌5年 官：職業司機屬加刑因素",
       "summary": "2024 年一名垃圾車司機在小西灣富欣道倒車時，涉把 93 歲老婦捲入車底，老婦重傷不治。司機早前承認一項危險駕駛引致他人死亡罪，暫委法官黃雅茵周三（30 日）在區域法院判被告監禁 14 個月、停牌 5 年。 官判刑時指，被告在本案的刑責屬中度偏低，接納他並非故意撞向事主，得知有意外後已立即停車，但他作為職業司機是加刑因素，職業司機的駕駛態度要求理應更嚴格。 官：被告刑責屬中度偏低 官判刑前引述辯方求情指，被告已擔任司機 30 多年，大部分時間任職政府司機，他是家庭經濟支柱。被告認罪及深感悔意，他事發時過於依賴跟車工人，而忽略倒車顯示屏。被告事發時沒有飲酒、超速及使用電話等。被告於倒後鏡可能無法看到事主，而事主清晰出現在倒車顯示屏的時間只有約 5 秒。被告同時要兼顧顯示屏及倒後鏡，事發時亦非任意駛入行人路，而且當聽到有人叫「車到人」後，亦立即停車。 官判刑時指，考慮本案案情、求情、案例等，本案被告的刑責屬中度偏低，被告並非故意撞向事主，得知有意外後已立即停車，他作為職業司機是加刑因素，職業司機的駕駛態度要求",
@@ -1334,105 +1327,31 @@
       "coverage": []
     },
     {
-      "id": "5c42765d76e30e2e633f",
-      "title": "GameChangers 2026: Criminal Groups Stay a Step Ahead in Latin America’s Drone War",
-      "summary": "Organized crime groups are increasingly using First Person View (FPV) drones, which allow the operator to see live video from the drone’s perspective. And they are embracing fiber-optic technology to replace radio controls, as well as getting around the signal jammers used by governments to ground drones.",
-      "url": "https://insightcrime.org/news/gamechangers-2026-criminal-groups-drone-war/",
-      "source": "InSight Crime",
-      "category": "美洲",
-      "published": "2026-12-30T09:00:00+00:00",
-      "image": "https://insightcrime.org/public.flourish.studio/visualisation/30594878/thumbnail",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲",
-      "title_zh": "2026 年游戏规则改变者：犯罪集团在拉丁美洲的无人机战争中领先一步",
-      "summary_zh": "有组织的犯罪团伙越来越多地使用第一人称视角 (FPV) 无人机，操作员可以从无人机的角度观看实时视频。他们正在采用光纤技术来取代无线电控制，并绕过政府用于无人机接地的信号干扰器。",
-      "coverage": []
-    },
-    {
-      "id": "49186fd809468ac6e226",
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "全球",
-      "published": "2026-12-30T07:09:20+00:00",
-      "image": "/images/daily/2026-12-30-7218b87a51fd9c2c.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "科技",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "大洋洲",
-      "title_zh": "大赦国际指控获奖的澳大利亚作家促使杂志删除报道",
-      "summary_zh": "日记说,它拉出凯伦·格雷夫斯的故事,因为\"麻烦\"声称他们是AI生成的.",
-      "image_original": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png",
-      "coverage": []
-    },
-    {
-      "id": "43ad57c0d9cb86ad5519",
-      "title": "NFP warns online bullies",
-      "summary": "The National Federation Party will not tolerate the harassment or bullying of its candidates, especially women, says Party Leader Professor Biman Prasad. The party, he states, will contest the 2027 General Election independently. Prof Prasad said women candidates must be protected from online attacks. Candidates, according to Prof Prasad, must be allowed to present their […]",
-      "url": "https://www.fbcnews.com.fj/news/nfp-warns-online-bullies/",
-      "source": "FBC News Fiji",
-      "category": "大洋洲",
-      "published": "2026-12-30T04:50:11+00:00",
-      "image": "/images/daily/2026-12-30-3787ad814e2b6f64.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "大洋洲",
-      "title_zh": "NFP警告网上的恶霸",
-      "summary_zh": "国家联邦党不会容忍对候选人的骚扰或欺凌,特别是妇女,党领袖比曼·普拉萨德教授说. 他说,该党将独立参加2027年大选。普拉萨德教授说,必须保护妇女候选人不受网上攻击。普拉萨德教授认为,必须允许候选人提出[.]。",
-      "coverage": []
-    },
-    {
-      "id": "b58db1f711356880037d",
-      "title": "22 projects worth K10 million commissioned for Dage Tribe in Kerowagi",
-      "summary": "Hundreds of people from the 12 clans of the Dage tribe in Kerowagi District, Simbu Province, celebrated the commissioning of 22 projects worth K10 million on Tuesday, 29 December 2026. To access this post, you must purchase Web , Web – One-Day , Web – 14-Day , Web – One-Month , Web – Three-Month , Web – Six-Month , Web – Annual , Web & eBook , Web & eBook – One-Day , Web & eBook – 14-Day , Web & eBook – One-Month , Web & eBook – Three-Month , Web & eBook –",
-      "url": "https://www.postcourier.com.pg/22-projects-worth-k10-million-commissioned-for-dage-tribe-in-kerowagi/",
-      "source": "PNG Post-Courier",
-      "category": "大洋洲",
-      "published": "2026-12-30T14:25:46+00:00",
-      "image": "/images/daily/2026-12-30-779f437d5fadb57a.webp",
-      "score": 5.0,
-      "reason": "常规新闻；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "大洋洲",
-      "title_zh": "为 Kerowagi 的 Dage 部落委托了 22 个价值 1000 万基纳的项目",
-      "summary_zh": "来自辛布省 Kerowagi 区 Dage 部落 12 个部落的数百人于 2026 年 12 月 29 日星期二庆祝了价值 1000 万基纳的 22 个项目的投产。要访问此帖子，您必须购买 Web 、Web – 一日、Web – 14 天、Web – 一个月、Web – 三个月、Web – 六个月、Web – 年度、Web 和电子书、Web和电子书 – 一日，网络和电子书 – 14 天，网络和电子书 – 一个月，网络和电子书 – 三个月，网络和电子书 –",
-      "image_original": "https://www.postcourier.com.pg/wp-content/uploads/2026/12/22-projects.png?w=1024",
-      "coverage": []
-    },
-    {
-      "id": "096c0935aeacc0f06d04",
-      "title": "El embajador de Cuba en Irán contradice la promesa de Díaz-Canel de no atacar a EEUU",
-      "summary": "Alina Fernández, hija de Fidel Castro, respalda la presión de Washington contra el régimen cubano. El embajador en Irán, Jorge Fernando Lefebre, dice desde Teherán que EEUU tendrá que matar \"a millones de cubanos\", tras contradecir la promesa de Díaz-Canel de no atacar al país norteño.",
-      "url": "https://diariodecuba.com/cuba/1798638412_70503.html",
-      "source": "古巴 Diario de Cuba",
-      "category": "美洲",
-      "published": "2026-12-30T13:46:52+00:00",
-      "image": "/images/daily/2026-12-30-35fe668dc8e3a98e.webp",
+      "id": "369f1dbcc40b909f0e58",
+      "title": "China claims of Pinoy fisherfolk spies hit",
+      "summary": "Claims that Filipino fisherfolk are being rewarded to provoke China through the Kadiwa livelihood program have been denounced by the Philippine Coast Guard.",
+      "url": "https://www.philstar.com/headlines/2026/12/31/2580123/china-claims-pinoy-fisherfolk-spies-hit",
+      "source": "菲律宾 Philstar",
+      "category": "亚洲",
+      "published": "2026-12-30T16:00:00+00:00",
+      "image": "/images/daily/2026-12-30-c8bf315127f152f7.webp",
       "score": 5.0,
       "reason": "常规新闻；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲",
-      "title_zh": "古巴驻伊朗大使违背迪亚斯-卡内尔不攻击美国的承诺",
-      "summary_zh": "菲德尔·卡斯特罗的女儿阿丽娜·费尔南德斯支持华盛顿对古巴政权施加压力。驻伊朗大使豪尔赫·费尔南多·勒费布雷在德黑兰表示，美国违背了迪亚斯-卡内尔不攻击这个北方国家的承诺，因此将不得不杀死“数百万古巴人”。",
+      "region": "中国",
+      "title_zh": "中国称皮诺伊渔民间谍被击中",
+      "summary_zh": "菲律宾海岸警卫队谴责菲律宾渔民通过卡迪瓦生计计划来激怒中国的说法。",
       "coverage": []
     }
   ],
-  "last_refresh": "2026-12-30T15:06:25.433037+00:00",
-  "last_success": "2026-12-30T15:06:25.433037+00:00",
-  "total_candidates": 6616,
-  "deduplicated_candidates": 3312,
+  "last_refresh": "2026-12-30T21:22:09.071527+00:00",
+  "last_success": "2026-12-30T21:22:09.071527+00:00",
+  "total_candidates": 6465,
+  "deduplicated_candidates": 3292,
   "published_count": 50,
   "translated_count": 50,
-  "translation_characters": 14227,
+  "translation_characters": 25897,
   "translation_errors": [],
   "source_count": 49,
   "region_counts": {
@@ -1441,49 +1360,55 @@
     "欧洲": 9,
     "美洲": 9,
     "中东非洲": 8,
-    "大洋洲": 4,
-    "其他": 0
+    "大洋洲": 3,
+    "其他": 1
   },
   "deduplication_stats": {
-    "same_title": 90,
     "same_url": 118,
-    "same_event_similarity": 33,
-    "same_event_tokens": 59
+    "same_title": 86,
+    "same_event_tokens": 47,
+    "same_event_similarity": 36
   },
   "quality_version": "editorial-rules-v1",
   "mode": "RSS 自动采集 + Argos 离线中文翻译",
   "scoring": "可解释的公共事件优先级规则，非事实可信度评级；不使用付费 AI",
   "feed_errors": [
-    "UN News Chinese: ParseError: not well-formed (invalid token): line 1, column 0",
+    "UN News: ParseError: not well-formed (invalid token): line 1, column 0",
+    "Rappler Philippines: HTTPError: HTTP Error 403: Forbidden",
     "The Times of Israel: HTTPError: HTTP Error 403: Forbidden",
     "36氪: ParseError: not well-formed (invalid token): line 10, column 168",
     "Business Daily Africa: HTTPError: HTTP Error 404: Not Found",
     "Arab News: HTTPError: HTTP Error 403: Forbidden",
-    "The Indian Express: HTTPError: HTTP Error 403: Forbidden",
     "Philippine Daily Inquirer: HTTPError: HTTP Error 403: Forbidden",
     "The New Arab: HTTPError: HTTP Error 403: Forbidden",
+    "The Local Europe: HTTPError: HTTP Error 403: Forbidden",
     "Politico Europe: HTTPError: HTTP Error 403: Forbidden",
-    "中新网·社会: ParseError: not well-formed (invalid token): line 39, column 166",
-    "印度快报·商业: HTTPError: HTTP Error 403: Forbidden",
+    "中新网·社会: ParseError: not well-formed (invalid token): line 59, column 166",
+    "The Register: ParseError: not well-formed (invalid token): line 7, column 22",
+    "The Local Sweden: HTTPError: HTTP Error 403: Forbidden",
     "+972 Magazine: HTTPError: HTTP Error 403: Forbidden",
     "Scroll.in: ParseError: junk after document element: line 1020, column 0",
     "The Japan News: ParseError: no element found: line 1, column 0",
-    "Daily News Tanzania: HTTPError: HTTP Error 500: Internal Server Error",
     "Sixth Tone 第六声: ValueError: No usable articles",
+    "NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
+    "IPS 国际新闻社: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)>",
     "Japan Today: HTTPError: HTTP Error 403: Forbidden",
     "澳大利亚 ABC 国际: HTTPError: HTTP Error 404: Not Found",
     "国际货币基金组织博客: HTTPError: HTTP Error 403: Forbidden",
     "Eurasianet 中亚观察: HTTPError: HTTP Error 404: Not Found",
     "East Asia Forum: HTTPError: HTTP Error 403: Forbidden",
     "The Korea Herald: ValueError: No usable articles",
+    "菲律宾 MindaNews: ParseError: mismatched tag: line 93, column 2",
     "非洲科技 Techpoint Africa: HTTPError: HTTP Error 403: Forbidden",
-    "尼日利亚调查媒体 FIJ: HTTPError: HTTP Error 404: Not Found",
+    "尼日利亚调查媒体 FIJ: ParseError: mismatched tag: line 93, column 2",
     "南非 GroundUp: ParseError: mismatched tag: line 4347, column 14",
     "智利 Chile Today: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "欧洲调查媒体 EUobserver: HTTPError: HTTP Error 410: Gone",
     "英国调查新闻局: HTTPError: HTTP Error 404: Not Found",
-    "耶鲁环境 360: HTTPError: HTTP Error 404: Not Found"
+    "耶鲁环境 360: HTTPError: HTTP Error 404: Not Found",
+    "联合国新闻 · 西语: ParseError: not well-formed (invalid token): line 1, column 0",
+    "柬埔寨 · CamboJA: ParseError: mismatched tag: line 93, column 2"
   ],
   "configured_feeds": 328,
-  "successful_feeds": 299
+  "successful_feeds": 293
 }
