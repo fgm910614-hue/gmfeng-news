@@ -230,15 +230,16 @@
       "source": "西班牙国家报 · 美洲",
       "category": "美洲",
       "published": "2026-12-29T22:25:46+00:00",
-      "image": "https://imagenes.elpais.com/resizer/v2/T3HTBOFEMNJRRJWXX46C4EEYRA.jpg?auth=f4c45723daaadfd3eff14ff789241ca783f44ee696efd51fdff49eeb4b5f60e2",
+      "image": "/images/daily/2026-12-30-6fd09a85717b5268.webp",
       "score": 7.6,
       "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "美洲",
-      "title_zh": "特朗普爆炸案后卡萨布兰卡的恐惧、不确定性和泪水",
+      "title_zh": "特朗普下令空袭后，哈瓦那卡萨布兰卡社区陷入恐惧与不安",
       "summary_zh": "哈瓦那遭受袭击的居民担心再次发生爆炸，并要求流亡者不要庆祝侵略",
-      "coverage": []
+      "coverage": [],
+      "image_original": "https://imagenes.elpais.com/resizer/v2/T3HTBOFEMNJRRJWXX46C4EEYRA.jpg?auth=f4c45723daaadfd3eff14ff789241ca783f44ee696efd51fdff49eeb4b5f60e2"
     },
     {
       "id": "7c241139136c1087a9f5",
@@ -415,7 +416,7 @@
       "source": "乌克兰 · Ukrainska Pravda",
       "category": "欧洲",
       "published": "2026-12-29T19:16:00+00:00",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/6/986625/b67e8e0d29f095e9f1dbd5a527ceac42.jpeg",
+      "image": "/images/daily/2026-12-30-39eb0f6466d414fa.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
@@ -423,7 +424,8 @@
       "region": "欧洲",
       "title_zh": "泽连斯基：情报证实俄罗斯正在准备大规模袭击",
       "summary_zh": "总统弗拉基米尔·泽伦斯基表示，情报证实俄罗斯正在准备另一次袭击，并警告说，在新年停火之前，未来的日子可能会很困难。",
-      "coverage": []
+      "coverage": [],
+      "image_original": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/6/986625/b67e8e0d29f095e9f1dbd5a527ceac42.jpeg"
     },
     {
       "id": "c0343f3b1e9dc4f1b591",
@@ -433,7 +435,7 @@
       "source": "The Washington Post World",
       "category": "全球",
       "published": "2026-12-29T18:00:00+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-30-50f248e1e38b6487.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
@@ -457,8 +459,8 @@
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "加冕礼预计尼日利亚 2027 年 GDP 增长 4.52%，凸显选举和财政风险",
-      "summary_zh": "尼日利亚经济预计 2027 年增长 4.52%，略低于 2026 年预计的 4.6% 增长，因为财政约束、选举相关的不确定性和持续的结构性挑战可能会减缓该国的经济扩张。加冕后预计尼日利亚 2027 年 GDP 将增长 4.52%，这标志着选举和财政风险首先出现在 Nairametrics 上。",
+      "title_zh": "Coronation 预计尼日利亚 2027 年 GDP 增长 4.52%，提示选举与财政风险",
+      "summary_zh": "尼日利亚经济预计 2027 年增长 4.52%，略低于 2026 年预计的 4.6% 增长，因为财政约束、选举相关的不确定性和持续的结构性挑战可能会减缓该国的经济扩张。",
       "coverage": []
     },
     {
@@ -568,7 +570,7 @@
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
-      "title_zh": "对皇家空军机组人员进行考验的皇家飞行",
+      "title_zh": "一次王室专机飞行如何考验马来西亚皇家空军机组",
       "summary_zh": "退休飞行工程师卡利亚潘·阿鲁穆甘 (Kaliappan Arumugam) 回忆起涉及两名马来统治者的空中紧急情况以及将他们安全降落到地面的团队合作。",
       "image_original": "https://media.freemalaysiatoday.com/v3/2026/12/13becb94-a062-4be1-a742-979f70b7dc9f-Cabin-Crew-Lifestyle-291226.jpg",
       "coverage": []
@@ -783,15 +785,16 @@
       "source": "Middle East Monitor",
       "category": "中东非洲",
       "published": "2026-12-29T12:21:20+00:00",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2025/02/GettyImages-472529934-scaled-e1740484568411.jpg",
+      "image": "/images/daily/2026-12-30-89c435d72e392e41.webp",
       "score": 7.5,
       "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "苏丹敦促联合国安理会遏制外国干涉，追究快速支援部队支持者的责任",
-      "summary_zh": "据国家通讯社 SUNA 周二报道，苏丹敦促联合国安理会采取具体行动，解决外国对其正在进行的战争的干涉，并追究那些支持准军事快速支援部队（快速支援部队）的人的责任。苏丹驻联合国特使哈里斯·伊德里斯周一在安理会紧急会议上发表讲话时表示，要求苏丹结束战争，而那些向快速支援部队提供武器、资金和战斗机的人既不合逻辑，也不公平。",
-      "coverage": []
+      "summary_zh": "据苏丹通讯社（SUNA） 周二报道，苏丹敦促联合国安理会采取具体行动，解决外国对其正在进行的战争的干涉，并追究那些支持准军事快速支援部队（RSF）的人的责任。苏丹驻联合国特使哈里斯·伊德里斯周一在安理会紧急会议上发表讲话时表示，要求苏丹结束战争，而那些向快速支援部队提供武器、资金和战斗机的人既不合逻辑，也不公平。",
+      "coverage": [],
+      "image_original": "https://www.middleeastmonitor.com/wp-content/uploads/2025/02/GettyImages-472529934-scaled-e1740484568411.jpg"
     },
     {
       "id": "8d3e5807b398daa2f443",
@@ -912,7 +915,7 @@
       "source": "The Irrawaddy",
       "category": "亚洲",
       "published": "2026-12-29T09:29:35+00:00",
-      "image": "https://www.irrawaddy.com/wp-content/uploads/2026/12/Peace-talks-2912261626-feat.jpg",
+      "image": "/images/daily/2026-12-30-1f224c95ced20113.webp",
       "score": 7.6,
       "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
       "topic": "综合",
@@ -920,7 +923,8 @@
       "region": "亚洲",
       "title_zh": "空袭袭击平民，缅甸政权启动和平谈判",
       "summary_zh": "该国最大的民族武装组织——包括克钦独立军、克伦民族联盟、佤联军、民族民主同盟和德民族解放军——都远离为期三天的会议，因为持续的攻势掩盖了该政权推动和平的努力。",
-      "coverage": []
+      "coverage": [],
+      "image_original": "https://www.irrawaddy.com/wp-content/uploads/2026/12/Peace-talks-2912261626-feat.jpg"
     },
     {
       "id": "dbfd5a5f54ff35d4f68a",
@@ -1104,7 +1108,7 @@
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
-      "title_zh": "分析师：2027 年预算案将萧杰弗里 (Jeffrey Siow) 日益增长的政治地位置于聚光灯下，所有人的目光都集中在萧杰弗里 (Jeffrey Siow) 身上",
+      "title_zh": "新加坡 2027 年预算案引关注，分析人士聚焦 Jeffrey Siow 的政坛角色",
       "summary_zh": "政治观察家表示，交付预算是内阁中最明显的职责之一，将其交给在政治生涯早期的第二任财政部长表明了总理对他的相当大的信心。",
       "image_original": "https://dam.mediacorp.sg/image/upload/s--nphGAQeX--/c_crop,h_1125,w_2000,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/03/ayt_9159.jpg?itok=OXP28ixt",
       "coverage": []
@@ -1301,13 +1305,13 @@
       "source": "菲律宾 Philstar",
       "category": "亚洲",
       "published": "2026-12-29T16:00:00+00:00",
-      "image": "",
+      "image": "/images/daily/2026-12-30-10e57ebc4bfb9151.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
-      "title_zh": "宫：促进团结并不意味着削弱DDS阵营",
+      "title_zh": "菲律宾总统府：推动团结并非为了削弱杜特尔特支持者阵营",
       "summary_zh": "总统府对政府寻求与批评者和解以削弱与杜特尔特结盟的反对派的说法提出质疑，坚称马科斯总统不会为了关系而放弃促进问责的努力。",
       "coverage": []
     },
@@ -1356,7 +1360,7 @@
       "source": "Smithsonian Magazine",
       "category": "科学环境",
       "published": "2026-12-29T20:00:54+00:00",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/M7_LsUnnq2P99DfRi3KkRt_bmb4=/420x240/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg",
+      "image": "/images/daily/2026-12-30-dd8276d02d903554.webp",
       "score": 5.0,
       "reason": "常规新闻；规则优先级估计，非事实可信度评级",
       "topic": "科学",
@@ -1364,7 +1368,8 @@
       "region": "中国",
       "title_zh": "“太神奇了”：认识中国稀有的全白大熊猫，野生动物研究人员在它成年后对其进行了七年的追踪",
       "summary_zh": "这种不寻常的动物生活在中国四川省，是已知唯一存活到成年的白色熊猫。科学家们不确定是什么导致了这种惊人的变色，尽管他们怀疑这是白化病",
-      "coverage": []
+      "coverage": [],
+      "image_original": "https://th-thumbnailer.cdn-si-edu.com/M7_LsUnnq2P99DfRi3KkRt_bmb4=/420x240/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg"
     }
   ],
   "last_refresh": "2026-12-29T23:36:11.844706+00:00",

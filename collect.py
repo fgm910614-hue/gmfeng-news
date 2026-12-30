@@ -18,7 +18,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 from perplexity_news import discover
-from prepare_edition import prepare_edition
+from prepare_edition import prepare_edition, correct_names
 from collector_core import FEEDS, fetch_feed, score as fallback_score
 from translate_news import translate_items, ready
 from news_quality import editorial_score, region_for, topic_for, deduplicate, attach_coverage
@@ -491,6 +491,11 @@ def main():
     extra = attach_coverage(final_items, candidates)
     if extra:
         translate_items(extra[:60], previous)
+    for item in final_items:
+        for entry in item.get("coverage", []):
+            report=entry["report"]
+            if report.get("title_zh"):
+                report["title_zh"]=correct_names(report.get("title"), report["title_zh"])
     save_json(payload)
 
     print()

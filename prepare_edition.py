@@ -59,7 +59,7 @@ ARTICLE_HOSTS.update({'havanatimes.org','www.axios.com','diariodecuba.com','www.
 
 ARTICLE_HOSTS.update(['cambojanews.com', 'civil.ge', 'ictnews.org', 'islandsbusiness.com', 'nairametrics.com', 'news.pts.org.tw', 'oilprice.com', 'punchng.com', 'techcabal.com', 'thewitnesshk.com', 'www.bulatlat.com', 'www.desmog.com', 'www.icelandreview.com', 'www.inside.com.tw', 'www.kyivpost.com', 'www.myjoyonline.com', 'www.pravda.com.ua', 'www.rappler.com'])
 
-ARTICLE_HOSTS.add("www.freemalaysiatoday.com")
+ARTICLE_HOSTS.update({"www.freemalaysiatoday.com","www.philstar.com","thecradle.co","www.irrawaddy.com","www.middleeastmonitor.com","elpais.com"})
 
 def permitted_image(parsed):
     return parsed.hostname in IMAGE_HOSTS or (
@@ -193,6 +193,18 @@ def guardian_photo(article, thumbnail):
 
 
 def cache_photo(url, directory, day, thumbnail=False):
+    result = download_photo(url, directory, day, thumbnail)
+    if result:
+        return result
+    parsed = urlsplit(url)
+    if parsed.hostname == "th-thumbnailer.cdn-si-edu.com" and "/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/" in url:
+        return download_photo(url[url.index("https://tf-cmsv2"):],directory,day,thumbnail)
+    if parsed.hostname == "www.washingtonpost.com" and parsed.path == "/wp-apps/imrs.php":
+        src = urllib.parse.parse_qs(parsed.query).get("src",[""])[0]
+        if src.startswith("https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/"):
+            return download_photo(src,directory,day,thumbnail)
+
+def download_photo(url, directory, day, thumbnail=False):
     try:
         parsed = urlsplit(url)
         if (parsed.scheme != "https" or not permitted_image(parsed)
@@ -223,6 +235,19 @@ def cache_photo(url, directory, day, thumbnail=False):
 
 
 def correct_names(original, value):
+    original=original or ""
+    if re.search(r'\bCoronation\b',original) and re.search(r'Nigeria|GDP|securities|research',original,re.I):
+        value=re.sub(r'加冕礼|加冕典礼|加冕后(?=预计)','Coronation',value)
+    if re.search(r'\bRMAF\b',original) and re.search('Malay|royal flight',original,re.I):
+        value=re.sub(r'(?<!马来西亚)(?<!马来西亚皇家)皇家空军|RMAF','马来西亚皇家空军',value)
+    if original.startswith('Palace:') and re.search(r'\bDDS\b|Marcos|Duterte',original):
+        value=re.sub(r'^(?:宫|王宫|宫殿|总统府)[:：]','菲律宾总统府：',value)
+    if 'Jeffrey Siow' in original:
+        value=re.sub(r'萧杰弗里(?:\s*\(Jeffrey Siow\))?', 'Jeffrey Siow',value)
+    if 'SUNA' in original and 'Sudan' in original:
+        value=re.sub(r'国家通讯社\s*SUNA','苏丹通讯社（SUNA）',value)
+    if 'Bloom Energy' in original:
+        value=re.sub(r'布鲁姆能源|绽放能源|盛开能源','Bloom Energy',value)
     if re.search(r'\bRSF\b',original) and re.search(r'Sudan|Darfur|Khartoum',original,re.I) and not re.search(r'MSF|Doctors Without Borders|Reporters Without Borders',original,re.I):
         value=re.sub(r'无国界(?:医生|记者)(?:组织)?|\bRSF\b','快速支援部队',value)
     for source,wrong,right in [
@@ -233,7 +258,7 @@ def correct_names(original, value):
         (r'Jensen\s+Huang',r'詹森\s*黄先生|Jensen\s+Huang','黄仁勋')]:
         if re.search(source,original,re.I):
             value=re.sub(wrong,right,value,flags=re.I)
-    return value
+    return re.sub(r'快速支援部队[（(]快速支援部队[）)]','快速支援部队（RSF）',value)
 
 
 def prepare_edition(items, site, day):
@@ -246,7 +271,7 @@ def prepare_edition(items, site, day):
             item["title_zh"] = HEADLINES[item["title"]]
         for key in ("title_zh", "summary_zh"):
             if item.get(key):
-                value = re.sub(r"Jensen\\s+Huang|黃仁勳|詹森\\s*黄先生", "黄仁勋", correct_names(item.get(key[:-3],""), item[key]), flags=re.I)
+                value = re.sub(r"Jensen\s+Huang|黃仁勳|詹森\s*黄先生", "黄仁勋", correct_names(item.get(key[:-3],""), item[key]), flags=re.I)
                 item[key] = re.sub(r"NVIDIA|恩维迪亚|輝達|英偉達", "英伟达", value, flags=re.I)
         url = item.get("image")
         if url and re.search(r"/cb-plus-banner|/ebc[.]png[?]|^https?://counter\.|/(?:count|pixel|tracking)\.gif(?:[?#]|$)", url, re.I):

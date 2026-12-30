@@ -29,7 +29,7 @@ export async function onRequestGet(context){
       upstream=await fetch(url.href,{redirect:'manual',signal:controller.signal,headers:{Accept:'image/avif,image/webp,image/*'}});
       if(![301,302,303,307,308].includes(upstream.status))break;
       const location=upstream.headers.get('location');
-      if(!location||hops===3)return new Response(null,{status:502});
+      if(!location||hops===3)return direct('redirect');
       url=new URL(location,url);
       if(url.protocol!=='https:'||!permitted(url)||url.username||url.password||url.port)return new Response(null,{status:400});
     }
