@@ -229,8 +229,32 @@ def news_region(item):
     return region_for(item)[0]
 
 
-SOURCE_LENS = {f['name']: f.get('lens') for f in json.loads(
-    (ROOT / 'feeds.json').read_text(encoding='utf8'))['feeds']}
+FEED_REGISTRY = json.loads((ROOT / 'feeds.json').read_text(encoding='utf8'))['feeds']
+SOURCE_LENS = {f['name']: f.get('lens') for f in FEED_REGISTRY}
+
+FINTECH_DESKS = {f["name"] for f in FEED_REGISTRY if f.get("focus") == "fintech"}
+FINTECH_TOPICS = [
+    ('安全与权益', r'\b(?:payment|banking|bank|credit card|upi|fintech|crypto|wallet|wire transfer|atm|debit card|online banking)\b.{0,50}\b(?:fraud|scams?|breach|hacks?|phishing|theft|refunds?|outage|penalty|fined)\b|(?:支付|银行卡|网银|数字钱包).{0,14}(?:盗刷|诈骗|泄露|故障|赔偿)'),
+    ('支付', r'\b(?:digital payments?|instant payments?|cross[- ]border payments?|payments? (?:systems?|networks?|processors?|gateways?)|mobile money|digital wallets?|remittances?|real.time payments?|upi|pix(?: payments?)?|pagamentos? (?:instantâneos?|digitais|eletrônicos?)|sistema de pagamentos|carteiras? digitais|swift payments?|paynow|alipay|apple pay|google pay|wechat pay|paypal|stripe)\b|移动支付|跨境支付|数字支付|支付宝|微信支付|支付清算'),
+    ('信贷与银行', r'\b(?:open banking|digital banks?|digital banking|neobanks?|mobile banking|embedded finance|online lending|digital lending|buy now.pay later|bnpl|credit scoring|banking as a service|bancos? digitais|crédito digital|ai (?:in|for) banking)\b|开放银行|数字银行|数字信贷|智能风控|先买后付|网络借贷'),
+    ('数字货币', r'\b(?:stablecoins?|cbdcs?|drex|moedas? digitais|digital (?:euro|yuan|rupee|currenc(?:y|ies))|tokeni[sz]ed (?:assets?|deposits?|bonds?)|crypto (?:regulation|licen[cs]ing|custody))\b|数字人民币|稳定币|央行数字货币|资产代币化'),
+    ('金融技术', r'\b(?:fintechs?|insurtech|regtech|wealthtech|robo.advisors?)\b|金融科技|保险科技|监管科技|智能投顾'),
+]
+FINTECH_TOPICS = [(k,re.compile(v,re.I)) for k,v in FINTECH_TOPICS]
+PROMOTION = re.compile(r'\b(?:sponsored|advertorial|promo code|price prediction|webinar|press release|giveaway|(?:top|best) (?:\d+|five|ten)|roundup|year in review)\b|价格预测|推广合作',re.I)
+
+def fintech_angle(item):
+    title = item['title']
+    if PROMOTION.search(title):
+        return None
+    if re.search(r'\b(?:fraud|scams?|breach|phishing|fraudes?|golpes?)\b', title, re.I) and re.search(r'\b(?:pix|banking|upi|payments?|bank accounts?|wire transfers?|debit cards?|credit cards?|digital wallets?)\b', title, re.I):
+        return '安全与权益'
+    for angle, pattern in FINTECH_TOPICS:
+        if pattern.search(title):
+            return angle
+    return None
+
+
 DIVERSITY_TARGETS = {'地方与区域': 9, '调查报道': 4, '专业媒体': 6}
 
 def priority_score(item):
@@ -297,6 +321,21 @@ def balanced_pick(items, limit):
     for lens in ('调查报道','专业媒体'):
         pool = [x for x in items if SOURCE_LENS.get(x['source'])==lens and priority_score(x)>=5.5]
         fill(pool, max(0, 2-lenses[lens]))
+    # A soft target, never a ceiling. Preserve the lead, score and 36-hour window.
+    angles = {a for x in chosen if (a := fintech_angle(x))}
+    need = min(3, limit // 15) - sum(bool(fintech_angle(x)) for x in chosen)
+    for _ in range(need):
+        eligible = [(x, fintech_angle(x)) for x in items if id(x) not in used
+                    and not counts[publisher(x)] and x['score'] >= 5 and priority_score(x) >= 2.5]
+        options = [(x,a) for x,a in eligible if a and a not in angles]
+        if not options or len(chosen) >= limit:
+            break
+        regions = {x["region"] for x in chosen if fintech_angle(x)}
+        story, angle = max(options, key=lambda pair: priority_score(pair[0])
+                           + (0.8 if pair[0]["region"] not in regions else 0))
+        fill([story], 1)
+        angles.add(angle)
+
     for region, target in REGION_TARGETS.items():
         fill(pools[region], target - sum(x["region"] == region for x in chosen))
     fill(items, limit - len(chosen))
@@ -409,6 +448,8 @@ def main():
             item.get("category") or "综合"
         )
 
+        if item['source'] in FINTECH_DESKS and not fintech_angle(item):
+            continue
         item["score"], item["reason"] = editorial_score(item)
         item["topic"] = topic_for(item)
         item["region_confidence"] = region_for(item)[1]
