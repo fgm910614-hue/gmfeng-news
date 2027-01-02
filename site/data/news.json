@@ -2,74 +2,52 @@
   "items": [
     {
       "id": "06a0b50bc41e2942fae6",
-      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "source": "CNBC World",
       "category": "商业经济",
-      "published": "2027-01-02T01:47:44+00:00",
+      "published": "2027-01-02T08:02:15+00:00",
       "image": "/images/daily/2027-01-02-0d31e61df5707c11.webp",
       "score": 9.3,
       "reason": "公共政策或产业影响；公共利益相关；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "特朗普称美国已对伊朗发动空袭",
+      "title_zh": "特朗普称美国对伊朗发动新的空袭，德黑兰予以报复",
       "summary_zh": "特朗普警告伊朗，如果伊朗袭击该地区的能源设施作为报复，美国将摧毁伊朗的基础设施。",
-      "coverage": []
-    },
-    {
-      "id": "cfb87c87ded2ed94a7f3",
-      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-      "summary": "US president Donald Trump warns that Iran's energy infrastructure and economy will be obliterated if Iran attacks regional energy targets.",
-      "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
-      "source": "马来西亚 Free Malaysia Today",
-      "category": "亚洲",
-      "published": "2027-01-02T00:16:00+00:00",
-      "image": "/images/daily/2027-01-02-5f35ab5d8d6613fb.webp",
-      "score": 9.3,
-      "reason": "公共政策或产业影响；公共利益相关；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲",
-      "title_zh": "战事沉寂数月后，美以再次对伊朗发动空袭",
-      "summary_zh": "特朗普警告称，若伊朗袭击地区能源目标，伊朗的能源基础设施和经济将遭到毁灭性打击。",
-      "image_original": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/9b27852c-donald-trump-1.jpg",
       "coverage": [
         {
           "direct": true,
           "report": {
-            "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-            "url": "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
-            "source": "Rappler Philippines",
-            "published": "2027-01-02T01:22:14+00:00",
-            "title_zh": "战事沉寂数月后，美以再次对伊朗发动空袭",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": true,
-          "report": {
-            "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-            "url": "https://e.vnexpress.net/news/news/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-5162737.html",
-            "source": "VnExpress Vietnam",
-            "published": "2027-01-02T00:15:56+00:00",
-            "title_zh": "战事沉寂数月后，美以再次对伊朗发动空袭",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": true,
-          "report": {
-            "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-            "url": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/",
-            "source": "GMA News Philippines",
-            "published": "2027-01-01T23:50:51+00:00",
-            "title_zh": "战事沉寂数月后，美以再次对伊朗发动空袭",
-            "summary_zh": ""
+            "title": "Trump says the U.S. has launched airstrikes against Iran",
+            "url": "https://www.myjoyonline.com/trump-says-the-u-s-has-launched-airstrikes-against-iran/",
+            "source": "加纳 · MyJoyOnline",
+            "published": "2027-01-02T02:02:00+00:00",
+            "title_zh": "特朗普称美国已对伊朗发动空袭",
+            "summary_zh": "特朗普称美国已对伊朗发动空袭"
           }
         }
       ]
+    },
+    {
+      "id": "4c3e5152d4ff4a744bd4",
+      "title": "EE.UU. e Israel lanzan una nueva ola de bombardeos masivos contra Irán",
+      "summary": "Teherán respondió con ataques, en una reanudación del conflicto en Oriente Medio iniciado hace casi un año. Trump apunta con sus bombardeos al líder supremo iraní, Mojtaba Jameiní y a otros altos cargos del país. Irán demandó una reunión de emergencia del Consejo de Seguridad de la ONU para discutir los ataques contra su territorio.",
+      "url": "https://www.rfi.fr/es/oriente-medio/20270102-ee-uu-e-israel-lanzan-una-nueva-ola-de-bombardeos-masivos-contra-ir%C3%A1n",
+      "source": "法国国际广播 · 西语",
+      "category": "全球",
+      "published": "2027-01-02T07:56:39+00:00",
+      "image": "/images/daily/2027-01-02-9083f5e6c31a0df5.webp",
+      "score": 9.3,
+      "reason": "军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中东非洲",
+      "title_zh": "美国和以色列对伊朗发动新一轮大规模爆炸",
+      "summary_zh": "德黑兰以袭击作为回应，导致近一年前开始的中东冲突再度爆发。特朗普的爆炸袭击目标是伊朗最高领袖哈梅尼和该国其他高级官员。伊朗要求联合国安理会召开紧急会议，讨论针对其领土的袭击事件。",
+      "image_original": "https://s.rfi.fr/media/display/ddd9822a-0642-11f2-99bf-595a5dbdf734/w:1024/p:16x9/6c6eb9d99df8d0e100f8d0322f450b1c85a1d3af.jpg",
+      "coverage": []
     },
     {
       "id": "d65942bb9d18b8491449",
@@ -78,7 +56,7 @@
       "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
       "source": "CBS News World",
       "category": "全球",
-      "published": "2027-01-02T03:07:01+00:00",
+      "published": "2027-01-02T07:51:56+00:00",
       "image": "/images/daily/2027-01-02-67f0bc414467d2c4.webp",
       "score": 9.3,
       "reason": "公共政策或产业影响；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
@@ -90,58 +68,124 @@
       "coverage": []
     },
     {
-      "id": "e537754688db1c0e1193",
-      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-      "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting a barrage of missiles launched by Tehran at Israel. Donald Trump confirmed the new offensive on social media. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-      "source": "Guardian World",
-      "category": "全球",
-      "published": "2027-01-02T02:14:50+00:00",
-      "image": "/images/daily/2027-01-02-d55fc655163a82be.webp",
+      "id": "8c8b3899db8b88a2b377",
+      "title": "US and Israel launch air strikes against Iran, Trump says ‘it will go on a long time’",
+      "summary": "‘This was double Epic Fury in terms of firepower,’ says US president",
+      "url": "https://www.irishtimes.com/world/middle-east/2027/01/02/us-and-israel-launch-air-strikes-against-iran-as-trump-reignites-conflict/",
+      "source": "The Irish Times",
+      "category": "欧洲",
+      "published": "2027-01-02T07:15:58+00:00",
+      "image": "/images/daily/2027-01-02-261fc258a61a8bfa.webp",
       "score": 9.3,
       "reason": "公共政策或产业影响；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "美国和以色列空袭伊朗，特朗普重燃战火",
-      "summary_zh": "美国总统宣布发动导弹、空中和无人机袭击。伊朗方面报告称，德黑兰和马什哈德传出爆炸声。",
-      "image_original": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=4193f78973679773446102f4e3f25319",
+      "title_zh": "美国和以色列对伊朗发动空袭，特朗普称“这将持续很长时间”",
+      "summary_zh": "美国总统表示：“就火力而言，这是双倍的史诗之怒”",
+      "image_original": "https://www.irishtimes.com/resizer/v2/S7THXFAJC5PX3RPKST2LE67TMY.jpg?auth=31c530345892605f59aca7b356bb2044c31acee593c4523b4ad98a08adab97f0&smart=true&width=1200&height=800",
       "coverage": [
         {
-          "direct": true,
+          "direct": false,
           "report": {
-            "title": "U.S. and Israel Launch Airstrikes Against Iran",
-            "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
-            "source": "The Wall Street Journal World",
-            "published": "2027-01-01T23:17:00+00:00",
-            "title_zh": "美国和以色列对伊朗发动空袭",
-            "summary_zh": ""
+            "title": "US and Israel strikes on Iran mean the war will go on for a long time, and at great cost",
+            "url": "https://theconversation.com/us-and-israel-strikes-on-iran-mean-the-war-will-go-on-for-a-long-time-and-at-great-cost-299714",
+            "source": "The Conversation · 澳洲",
+            "published": "2027-01-02T07:14:39+00:00",
+            "title_zh": "美国和以色列对伊朗的打击意味着战争将持续很长时间，并且代价高昂"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "U.S. and Israel launch major strikes against Iran",
+            "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+            "source": "美国 Axios",
+            "published": "2027-01-02T06:27:51+00:00",
+            "title_zh": "美国和以色列对伊朗发动大规模打击"
           }
         }
       ]
     },
     {
-      "id": "4a0581aa065335a97942",
-      "title": "特朗普说对伊军事打击动用了B-1轰炸机 B-2轰炸机已准备就绪",
-      "summary": "美国总统特朗普1日对美国媒体说，对伊朗的军事打击“远未结束”。行动动用了B-1轰炸机，B-2轰炸机已准备就绪，如有需要随时出动。他说，打败伊朗比达成协议更容易。",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758860.shtml",
-      "source": "中国新闻网·国际",
-      "category": "全球",
-      "published": "2027-01-02T02:01:54+00:00",
-      "image": "",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "id": "07f1a4ebb00b2904e85b",
+      "title": "U.S. and Israel launch major strikes against Iran",
+      "summary": "The U.S. and Israeli militaries conducted strikes against multiple targets in Iran on Friday, U.S. and Israeli officials said. Why it matters: The resumption of major combat — dubbed \"Operation True Alliance,\" according to an Israeli official — comes after months of economic pressure and diplomatic efforts failed to end the war. Iranian state media reported the strikes took place in Tehran, Qom, Isfahan, Karaj and several other cities. The strikes came aft",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "source": "美国 Axios",
+      "category": "美洲",
+      "published": "2027-01-02T06:27:51+00:00",
+      "image": "/images/daily/2027-01-02-b9528b7cdf168c9a.webp",
+      "score": 9.3,
+      "reason": "已报道军事行动；规则优先级估计，非事实可信度评级",
       "topic": "政治",
-      "region_confidence": "地区未确定",
-      "region": "其他",
-      "title_zh": "特朗普说对伊军事打击动用了B-1轰炸机 B-2轰炸机已准备就绪",
-      "summary_zh": "美国总统特朗普1日对美国媒体说，对伊朗的军事打击“远未结束”。行动动用了B-1轰炸机，B-2轰炸机已准备就绪，如有需要随时出动。他说，打败伊朗比达成协议更容易。",
-      "coverage": []
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中东非洲",
+      "title_zh": "美国和以色列对伊朗发动大规模打击",
+      "summary_zh": "美国和以色列官员表示，美国和以色列军队周五对伊朗的多个目标进行了袭击。为什么重要：在数月的经济压力和外交努力未能结束战争之后，以色列官员称，重大战斗的恢复被称为“真正联盟行动”。伊朗官方媒体报道称，袭击发生在德黑兰、库姆、伊斯法罕、卡拉季和其他几个城市。罢工发生在船尾",
+      "image_original": "https://images.axios.com/2TxUrYP-JIsMPZnXCLlZboxhib8=/0x0:6000x3375/1366x768/2027/01/01/1798836121488.jpeg",
+      "coverage": [
+        {
+          "direct": true,
+          "report": {
+            "title": "US, Israel launch major new strikes against Iran",
+            "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
+            "source": "美国 The Hill",
+            "published": "2027-01-01T23:26:13+00:00",
+            "title_zh": "美国和以色列对伊朗发动新的重大打击",
+            "summary_zh": "美国和以色列对伊朗发动新的重大打击"
+          }
+        },
+        {
+          "direct": true,
+          "report": {
+            "title": "Source: US and Israel launch major strikes against Iran",
+            "url": "https://www.cnn.com/2027/01/01/world/video/us-strikes-iran-israel-treene-intl?cid=external-feeds_iluminar_flipboard",
+            "source": "CNN via Flipboard",
+            "published": "2027-01-01T23:19:54+00:00",
+            "title_zh": "资料来源：美国和以色列对伊朗发动大规模打击",
+            "summary_zh": "资料来源：美国和以色列对伊朗发动大规模打击"
+          }
+        },
+        {
+          "direct": true,
+          "report": {
+            "title": "Live updates: U.S., Israel launch new strikes against Iran",
+            "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+            "source": "PBS NewsHour",
+            "published": "2027-01-02T00:00:21+00:00",
+            "title_zh": "实时更新：美国和以色列对伊朗发动新的打击",
+            "summary_zh": "实时更新：美国和以色列对伊朗发动新的打击"
+          }
+        },
+        {
+          "direct": true,
+          "report": {
+            "title": "US and Israel launch massive new wave of joint strikes against Iran",
+            "url": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-joint-strikes-against-iran_6816899_4.html",
+            "source": "Le Monde English",
+            "published": "2027-01-01T23:41:36+00:00",
+            "title_zh": "美国和以色列对伊朗发动新一波大规模联合打击",
+            "summary_zh": "美国和以色列对伊朗发动新一波大规模联合打击"
+          }
+        },
+        {
+          "direct": true,
+          "report": {
+            "title": "US and Israel launch strikes on Iran",
+            "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+            "source": "France24 English",
+            "published": "2027-01-02T02:29:23+00:00",
+            "title_zh": "美国和以色列对伊朗发动袭击",
+            "summary_zh": "美国和以色列对伊朗发动袭击"
+          }
+        }
+      ]
     },
     {
       "id": "d25069aa8c16dfaa1722",
       "title": "US, Israel Resume Large-Scale Airstrikes on Iran",
-      "summary": "[Politics] : The United States and Israel have resumed large-scale airstrikes against Iran, with U.S. President Donald Trump officially confirming the resumption of military operations on Friday, US local time. Citing multiple U.S. officials, Fox News reported that Trump had ordered renewed military action against ... [more...]",
+      "summary": "[Politics] : The United States and Israel have carried out large-scale airstrikes against Iran, with U.S. President Donald Trump officially confirming the resumption of military operations on Friday, US local time. Citing multiple U.S. officials, Fox News reported that Trump had ordered renewed military action against ... [more...]",
       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206500",
       "source": "KBS WORLD English",
       "category": "亚洲",
@@ -153,125 +197,76 @@
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
       "title_zh": "美以恢复对伊朗的大规模空袭",
-      "summary_zh": "[政治]:美国和以色列恢复了对伊朗的大规模空袭,与美国一起进行.唐纳德·特朗普总统正式确认美国当地时间星期五恢复军事行动.福克斯新闻援引多位美国官员的说法,报道称特朗普已经下令对.[更多.]重新采取军事行动.",
+      "summary_zh": "【政坛】：美国和以色列对伊朗实施大规模空袭，美国总统特朗普于美国当地时间周五正式确认恢复军事行动。福克斯新闻援引多位美国官员的话说，特朗普已下令对...... [更多...]",
       "image_original": "https://worldimg.kbs.co.kr/src/images/news/202609/260926060507_60_k.jpg",
       "coverage": []
     },
     {
-      "id": "c9bded64b8fdabcb656e",
-      "title": "Colombia Air Strike on Armed Group Kills 31",
-      "summary": "Colombia's president says a pre-dawn air strike on a drug-trafficking gang in La Guajira killed 31 on New Year's Day, with two captured. The post Colombia Air Strike on Armed Group Kills 31 appeared first on The Rio Times .",
-      "url": "https://www.riotimesonline.com/colombia-air-strike-kills-31-la-guajira/",
-      "source": "The Rio Times",
-      "category": "美洲",
-      "published": "2027-01-02T00:06:57+00:00",
-      "image": "/images/daily/2027-01-02-6b6218f8acaa3e16.webp",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲",
-      "title_zh": "哥伦比亚空袭武装组织，造成31人死亡",
-      "summary_zh": "哥伦比亚总统表示,在黎明前空袭拉瓜吉拉贩毒团伙,元旦31人遇难,两人被俘. 哥伦比亚空袭武装组织杀31事件后,",
-      "coverage": []
-    },
-    {
-      "id": "4ae260e79d36e7fa9813",
-      "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-      "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-      "source": "Al Jazeera All",
-      "category": "全球",
-      "published": "2027-01-02T00:00:00+00:00",
-      "image": "/images/daily/2027-01-02-06a7ad557fd6258d.webp",
+      "id": "86c2be57fae83f017d4d",
+      "title": "US, Israel launch new airstrikes against Iran in major escalation of conflict",
+      "summary": "The US and Israel struck targets in Iran on Friday, a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran's nuclear program.",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/",
+      "source": "GMA News Philippines",
+      "category": "亚洲",
+      "published": "2027-01-01T23:50:51+00:00",
+      "image": "/images/daily/2027-01-02-a59376dca741d89d.webp",
       "score": 9.3,
       "reason": "公共政策或产业影响；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "伊朗战事实时更新：美以发动空袭，伊朗多地传出爆炸声",
-      "summary_zh": "美国和以色列对伊朗发动空袭，包括德黑兰在内的多座城市传出爆炸声。",
-      "coverage": []
-    },
-    {
-      "id": "f306eba6be85c32d32a3",
-      "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
-      "summary": "Jan 1 (Reuters) - Eleven people were killed and 17 wounded in what Yemen's Houthi-run Al Masirah TV said was a Saudi airstrike on housing at a cement factory north of the capital, Sanaa, on Friday. The Saudi government media office did not immediately respond to a request for comment. Video from Al Masirah verified by Reuters showed the aftermath of a strike in Amran, Yemen, with bodies visible and crowds gathered around heavily damaged structures and debr",
-      "url": "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa",
-      "source": "Al-Monitor",
-      "category": "中东非洲",
-      "published": "2027-01-01T23:46:31+00:00",
-      "image": "/images/daily/2027-01-02-bbad910e67cf5c3a.webp",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲",
-      "title_zh": "也门胡塞武装运营的马西拉电视台称，沙特在萨那以北空袭致11人死亡",
-      "summary_zh": "据胡塞武装运营的马西拉电视台报道，沙特在萨那以北发动空袭，造成11人死亡、17人受伤。",
-      "coverage": [
-        {
-          "direct": true,
-          "report": {
-            "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
-            "url": "https://www.straitstimes.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-in-saudi-airstrike-north-of-sanaa",
-            "source": "The Straits Times World",
-            "published": "2027-01-01T18:44:56+00:00",
-            "title_zh": "也门胡塞武装运营的马西拉电视台称，沙特在萨那以北空袭致11人死亡",
-            "summary_zh": ""
-          }
-        }
-      ]
-    },
-    {
-      "id": "78ab688282fd65e07237",
-      "title": "Los Lobos co-founder Louie Perez dead at 73",
-      "summary": "Perez was one of the band's main songwriters. Los Lobos are best known for 'La Bamba,' a version of a Mexican folk song, which topped charts in the late 1980s and earned the band international stardom.",
-      "url": "https://www.lemonde.fr/en/culture/article/2027/01/02/los-lobos-co-founder-louie-perez-dead-at-73_6816898_30.html",
-      "source": "Le Monde English",
-      "category": "欧洲",
-      "published": "2027-01-01T23:17:58+00:00",
-      "image": "/images/daily/2027-01-02-6f3e01a9b9b85ad1.webp",
-      "score": 6.2,
-      "reason": "文娱人物讣闻；规则优先级估计，非事实可信度评级",
-      "topic": "娱乐",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "欧洲",
-      "title_zh": "Los Lobos 乐队联合创始人路易·佩雷斯去世，享年73岁",
-      "summary_zh": "佩雷斯是乐队的主要作曲家之一.Los Lobos以\"La Bamba\"最为知名,这是墨西哥民歌的版本,该曲在20世纪80年代后期位居榜首,并赢得了乐队的国际星座.",
-      "image_original": "https://img.lemde.fr/2027/01/01/304/0/3696/1848/644/322/60/0/7d56e14_ftp-1-xyiaspzy3cyx-d6b33a53afbd428b91f15d50b3eec618-0-6cc43f1dca0548ae9b2c8b85068d1122.jpg",
-      "coverage": []
-    },
-    {
-      "id": "15f609253293bf6d377c",
-      "title": "Los Lobos co-founder and ‘La Bamba’ songwriter Louie Perez dies aged 73",
-      "summary": "Louie Perez died on New Year's Eve, the band announced on its website, without disclosing the location or cause of death.",
-      "url": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/los-lobos-co-founder-and-la-bamba-songwriter-louie-perez-dies-aged-73",
-      "source": "马来西亚 Free Malaysia Today",
-      "category": "亚洲",
-      "published": "2027-01-01T21:35:14+00:00",
-      "image": "/images/daily/2027-01-02-eedfd51ea9755897.webp",
-      "score": 6.2,
-      "reason": "文娱人物讣闻；规则优先级估计，非事实可信度评级",
-      "topic": "娱乐",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "Los Lobos 联合创始人兼“La Bamba”歌曲作者 Louie Perez 去世，享年 73 岁",
-      "summary_zh": "乐队在其网站上宣布，路易·佩雷斯于新年前夜去世，但没有透露死亡地点或死因。",
-      "image_original": "https://media.freemalaysiatoday.com/v3/2027/01/d82078ed-7098-404c-ace7-3eb1531a82f0-AFP__20270101__E3TB4ZR__v2__MidRes__FilesUsEntertainmentMusicPerez_cropped_1.webp",
+      "title_zh": "美国和以色列对伊朗发动新的空袭，冲突严重升级",
+      "summary_zh": "美国和以色列周五袭击了伊朗境内的目标，这是在霍尔木兹海峡和德黑兰核计划问题谈判陷入僵局数月之后，军事敌对行动的重大恢复。",
+      "image_original": "https://images.gmanews.tv/webpics/2026/04/2026-04-13T145931Z_1896614719_RC2BOKADW497_RTRMADP_3_IRAN-CRISIS_2026_04_15_23_00_56.JPG",
       "coverage": [
         {
           "direct": false,
           "report": {
-            "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-            "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC US Canada",
-            "published": "2027-01-01T13:48:33+00:00",
-            "title_zh": "La Bamba肇事主Los Lobos的创始人Louie Pérez73岁时去世。",
-            "summary_zh": ""
+            "title": "U.S. and Israel launch major strikes against Iran",
+            "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+            "source": "美国 Axios",
+            "published": "2027-01-02T06:27:51+00:00",
+            "title_zh": "美国和以色列对伊朗发动大规模打击"
           }
         }
       ]
+    },
+    {
+      "id": "6e7f58bca5e24242a90e",
+      "title": "31 killed in Colombian military strike on drug-trafficking group",
+      "summary": "Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump.",
+      "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+      "source": "Euronews",
+      "category": "欧洲",
+      "published": "2027-01-02T07:02:46+00:00",
+      "image": "/images/daily/2027-01-02-10dac528c2ae0a4d.webp",
+      "score": 8.5,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "欧洲",
+      "title_zh": "哥伦比亚军事打击贩毒集团 31人死亡",
+      "summary_zh": "哥伦比亚总统阿韦拉多·德拉埃斯普里埃拉自8月上任以来承诺严厉打击毒贩，并得到了美国总统唐纳德·特朗普的支持。",
+      "coverage": []
+    },
+    {
+      "id": "c572713bfba63fe8521e",
+      "title": "Virginia governor declares state of emergency to tackle cyber threats",
+      "summary": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidl",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "source": "Guardian US",
+      "category": "美洲",
+      "published": "2027-01-01T17:41:06+00:00",
+      "image": "/images/daily/2027-01-02-c60173b4a191cd7d.webp",
+      "score": 9.3,
+      "reason": "重大公共事件；公共政策或产业影响；重大应急措施或停火进展；规则优先级估计，非事实可信度评级",
+      "topic": "科技",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "美洲",
+      "title_zh": "弗吉尼亚州州长宣布进入紧急状态以应对网络威胁",
+      "summary_zh": "阿比盖尔·斯潘伯格 (Abigail Spanberger) 使弗吉尼亚州成为上个月第五个采取行动打击针对机构的人工智能攻击的州。弗吉尼亚州州长阿比盖尔·斯潘伯格 (Abigail Spanberger) 宣布进入紧急状态，以应对“不断升级的网络威胁”，使其成为美国上个月第五个采取行动打击针对政府机构的人工智能攻击的州。民主党人于 12 月 31 日发表了该声明，并在新闻稿中表示，这一行动“确保弗吉尼亚州能够迅速",
+      "image_original": "https://i.guim.co.uk/img/media/48c56a811bf6d62062d36dff2069cf0cbc155856/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=de8e68db8a146c2c1f9bb791329c9b77",
+      "coverage": []
     },
     {
       "id": "4a370cc4bb4e71137950",
@@ -293,39 +288,40 @@
       "coverage": []
     },
     {
-      "id": "f14112cea90a2524b33d",
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "source": "CNBC World",
-      "category": "商业经济",
-      "published": "2027-01-01T21:01:48+00:00",
-      "image": "/images/daily/2027-01-02-e1399c1f8a8d8b72.webp",
-      "score": 7.8,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；行动尚未确定；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "特朗普考虑实施重大军事打击，英国从伊朗撤回使馆工作人员",
-      "summary_zh": "一名美国官员告诉 Axios，唐纳德·特朗普总统预计将于周五会见他的国家安全团队，讨论伊朗问题。",
+      "id": "a72050b0e7118eb294e8",
+      "title": "Zambia Inflation Climbs to 6.9% in December",
+      "summary": "Zambia's annual inflation reached 6.9% in December, a third monthly rise, mainly on non-food prices, ZamStats said; the central bank meets on 8 and 9 February. The post Zambia Inflation Climbs to 6.9% in December appeared first on The Rio Times .",
+      "url": "https://www.riotimesonline.com/zambia-inflation-6-9-percent-december-2026/",
+      "source": "The Rio Times",
+      "category": "美洲",
+      "published": "2027-01-02T06:09:33+00:00",
+      "image": "/images/daily/2027-01-02-4579ba6f4c90bfd9.webp",
+      "score": 7.5,
+      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "美洲",
+      "title_zh": "赞比亚 12 月份通货膨胀率攀升至 6.9%",
+      "summary_zh": "ZamStats称，赞比亚12月份的年通胀率达到6.9%，这是连续第三个月上涨，主要是非食品价格上涨；央行于 2 月 8 日至 9 日举行会议。 《里约时报》首先报道了赞比亚 12 月份通货膨胀率攀升至 6.9% 后的情况。",
       "coverage": []
     },
     {
-      "id": "90b71963a3cfeef82044",
-      "title": "川普：美國以飛彈、空襲與無人機攻擊伊朗",
-      "summary": "（中央社華盛頓1日綜合外電報導）美國總統川普今天表示，美國以飛彈、空襲與無人機攻擊伊朗，並警告若伊朗攻擊區域能源設施，將「同時遭到徹底摧毀」。",
-      "url": "https://www.cna.com.tw/news/aopl/202701020016.aspx",
-      "source": "中央社",
-      "category": "全球",
-      "published": "2027-01-01T23:49:28+00:00",
-      "image": "/images/daily/2027-01-02-435fdda790eabe3d.webp",
-      "score": 8.1,
-      "reason": "公共利益相关；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "id": "387c1492eb74e8b7d853",
+      "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja al menos “31 narcoterroristas muertos” en La Guajira",
+      "summary": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero",
+      "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
+      "source": "西班牙国家报 · 美洲",
+      "category": "美洲",
+      "published": "2027-01-02T03:53:55+00:00",
+      "image": "/images/daily/2027-01-02-918305b26988433f.webp",
+      "score": 7.6,
+      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
       "topic": "综合",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲",
-      "title_zh": "川普：美國以飛彈、空襲與無人機攻擊伊朗",
-      "summary_zh": "（中央社華盛頓1日綜合外電報導）美國總統川普今天表示，美國以飛彈、空襲與無人機攻擊伊朗，並警告若伊朗攻擊區域能源設施，將「同時遭到徹底摧毀」。",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "美洲",
+      "title_zh": "德拉埃斯普列利亚称，哥伦比亚在拉瓜希拉空袭准军事组织，至少31名被其称为“毒品恐怖分子”的人员死亡",
+      "summary_zh": "总统(Colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero)",
+      "image_original": "https://imagenes.elpais.com/resizer/v2/BKADQNNILZF5RP4ELVWIXOUX3M.jpg?auth=68fb44d1f20b83b91e0c1bb48752fb26c23387301d297b16de8d5797a56ab3dd",
       "coverage": []
     },
     {
@@ -344,120 +340,19 @@
       "region": "中国",
       "title_zh": "美国对华芯片限制措施即将成为法律，贸易紧张局势或再升级",
       "summary_zh": "其影响将扩展到半导体工业。",
-      "coverage": [],
-      "image_original": ""
-    },
-    {
-      "id": "5d61222f47adca709c15",
-      "title": "Inside the Cuban military drone facility hit by US airstrikes",
-      "summary": "Havana — The bombs punched holes through concrete walls, in some places narrowly missing faded propaganda posters of Fidel and Raul Castro adorned with revolutionary slogans. This week’s US airstrikes on a military installation in Havana have thrust the US and Cuba as close as they’ve been to open …",
-      "url": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam?cid=external-feeds_iluminar_flipboard",
-      "source": "CNN via Flipboard",
-      "category": "全球",
-      "published": "2027-01-02T00:41:56+00:00",
-      "image": "/images/daily/2027-01-02-faf820c14fa93fc3.webp",
-      "score": 7.6,
-      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲",
-      "title_zh": "探访遭美国空袭的古巴军用无人机设施",
-      "summary_zh": "哈瓦那——炸弹打洞穿水泥墙,有些地方微小缺失,菲德尔和劳尔·卡斯特罗的宣传海报被淡化,标上革命口号。 美国本周空袭哈瓦那的军事设施,",
-      "image_original": "https://ic-cdn.flipboard.com/cnn.com/ae5099a15de10af5c6d7210bec74c9a00c347085/_large.jpeg",
       "coverage": [
         {
           "direct": false,
           "report": {
-            "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
-            "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
-            "source": "Guardian Americas",
-            "published": "2027-01-01T19:55:31+00:00",
-            "title_zh": "对特朗普袭击的古巴军事基地的参观表明,美国没有什么可担心的。",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Cuba says drones built at bombed military site were strictly for defense",
-            "url": "https://www.gmanetwork.com/news/topstories/world/1014342/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/story/",
-            "source": "GMA News Philippines",
-            "published": "2027-01-01T21:01:33+00:00",
-            "title_zh": "古巴说,在被轰炸的军事地点建造的无人机是完全用于防御的",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Jamaica Council of Churches condemns ‘ungodly and unjust’ US military strike on Cuba",
-            "url": "https://www.jamaicaobserver.com/2027/01/01/jamaica-council-churches-condemns-ungodly-unjust-us-military-strike-cuba/",
-            "source": "Jamaica Observer",
-            "published": "2027-01-01T19:55:25+00:00",
-            "title_zh": "牙买加教会理事会谴责美国对古巴的军事打击“不敬虔且不公正”"
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Cuba says drones built at bombed military site were strictly for defense",
-            "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
-            "source": "印度教徒报 · 国际",
-            "published": "2027-01-01T18:58:23+00:00",
-            "title_zh": "古巴说,在被轰炸的军事地点建造的无人机是完全用于防御的",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "Cuba says drones at military site bombed by U.S. were defensive",
-            "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
-            "source": "CBS News World",
-            "published": "2027-01-01T18:11:32+00:00",
-            "title_zh": "古巴说,美国轰炸的军用地点的无人机是防御性的",
-            "summary_zh": ""
+            "title": "US tightens curbs on China’s access to AI chips following Nvidia scandal",
+            "url": "https://www.freemalaysiatoday.com/category/business/2027/01/02/trump-allows-law-tightening-curbs-on-china-s-access-to-ai-chips-after-nvidia-scandal",
+            "source": "马来西亚 Free Malaysia Today",
+            "published": "2027-01-02T06:29:42+00:00",
+            "title_zh": "英伟达丑闻后，美国收紧对中国获取人工智能芯片的限制",
+            "summary_zh": "英伟达丑闻后，美国收紧对中国获取人工智能芯片的限制"
           }
         }
       ]
-    },
-    {
-      "id": "bd8d1fcbada787b708ef",
-      "title": "EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán",
-      "summary": "Los ataques, ordenados por el presidente de EEUU, Donald Trump, suponen la reanudación de los ataques a gran escala y reavivan una guerra costosa e impopular, y están siendo respondidos por Irán con bombardeos de ciudades israelíes, como Tel Aviv ANÁLISIS - De EEUU a Israel: la ley del más fuerte se apodera de la esfera internacional, por Jesús Núñez Estados Unidos e Israel han lanzado este sábado una nueva ronda de ataques contra Irán. Los ataques, ordena",
-      "url": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
-      "source": "西班牙 · elDiario",
-      "category": "欧洲",
-      "published": "2027-01-01T23:27:20+00:00",
-      "image": "/images/daily/2027-01-02-4e598c6861d644a9.webp",
-      "score": 9.3,
-      "reason": "军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中东非洲",
-      "title_zh": "美国和以色列对伊朗发动新一轮轰炸",
-      "summary_zh": "Los ataques, Or dedenados por el Presidente de EUU, Donald Trump, supunen la reanudación de los ataques a gran escala y reavion una guerra costosa e impoular, y están siendos por Irán con bombardeos de cionades israelíes, Como Telav ANALISIS- De EU a Israel: la ley del más fuerte se apodera de la esfera internacional, por Jesús Núez Estados Unidos e Israelian han lanzado e es anbado unna randa randa randa de ataques an.洛斯阿塔克,奥尔德纳",
-      "coverage": [],
-      "image_original": "https://static.eldiario.es/clip/8252020b-0683-4e80-8ceb-c3d22f37bb7c_16-9-discover-aspect-ratio_default_1158964.jpg"
-    },
-    {
-      "id": "387c1492eb74e8b7d853",
-      "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja al menos “31 narcoterroristas muertos” en La Guajira",
-      "summary": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero",
-      "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
-      "source": "西班牙国家报 · 美洲",
-      "category": "美洲",
-      "published": "2027-01-01T23:26:21+00:00",
-      "image": "/images/daily/2027-01-02-c03720ad80d85ce4.webp",
-      "score": 7.6,
-      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "美洲",
-      "title_zh": "德拉埃斯普列利亚称，哥伦比亚在拉瓜希拉空袭准军事组织，至少31名被其称为“毒品恐怖分子”的人员死亡",
-      "summary_zh": "总统(Colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero)",
-      "image_original": "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd",
-      "coverage": []
     },
     {
       "id": "01b226a10cb2097762e3",
@@ -479,9 +374,28 @@
       "coverage": []
     },
     {
+      "id": "1c206f17a5da98cd73f5",
+      "title": "Colombia inicia 2027 entre bombardeos y atentados: la seguridad, bajo presión",
+      "summary": "Colombia comenzó el 2027 marcada por dos episodios de violencia. Un bombardeo ordenado por el presidente Abelardo de la Espriella contra las Autodefensas Conquistadoras de la Sierra Nevada, en La Guajira, dejó más de 20 muertos. Horas después, un atentado con explosivos atribuido por el Ejército a la guerrilla del ELN dejó víctimas civiles y varios heridos. Los ataques ponen nuevamente en el centro del debate la estrategia de seguridad del Gobierno y su al",
+      "url": "https://www.france24.com/es/video/20270101-colombia-inicia-2027-entre-bombardeos-y-atentados-la-seguridad-bajo-presi%C3%B3n",
+      "source": "法国24台 · 西语",
+      "category": "全球",
+      "published": "2027-01-01T23:08:56+00:00",
+      "image": "/images/daily/2027-01-02-b79cc055fa08db07.webp",
+      "score": 7.6,
+      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "美洲",
+      "title_zh": "哥伦比亚2027年伊始，爆炸和袭击频发：安全面临压力",
+      "summary_zh": "2027 年伊始，哥伦比亚就发生了两起暴力事件。阿韦拉多·德拉埃斯普里埃拉总统下令对拉瓜希拉的内华达山脉征服者自卫队进行轰炸，造成 20 多人死亡。数小时后，军方认为民族解放军游击队使用爆炸物发动袭击，造成平民伤亡，多人受伤。这些袭击事件再次将政府的安全战略及其忠诚度置于辩论的中心。",
+      "image_original": "https://s.france24.com/media/display/b2cc7a8a-0636-11f2-93d0-595a5dbdf734/w:1024/p:16x9/ES-20270101-170136-170333-CS.jpg",
+      "coverage": []
+    },
+    {
       "id": "23ca755c81a1ec07226e",
-      "title": "Colombia: De la Espriella ordena un bombardeo contra un grupo paramilitar que deja al menos 29 muertos",
-      "summary": "El presidente colombiano, Abelardo de la Espriella, ha anunciado un balance preliminar de 29 muertos en una operación militar contra las Autodefensas Conquistadoras de la Sierra Nevada. El bombardeo se produce en medio de un recrudecimiento de la violencia en el país.",
+      "title": "De la Espriella ordena un bombardeo contra un grupo paramilitar que deja al menos 29 muertos en Colombia",
+      "summary": "El presidente colombiano ha anunciado un balance preliminar de 29 muertos en una operación militar contra las Autodefensas Conquistadoras de la Sierra Nevada. El bombardeo se produce en medio de un recrudecimiento de la violencia en el país.",
       "url": "https://es.euronews.com/2027/01/01/colombia-de-la-espriella-ordena-un-bombardeo-contra-un-grupo-paramilitar",
       "source": "欧洲 Euronews 西语",
       "category": "全球",
@@ -492,10 +406,156 @@
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "哥伦比亚：德拉埃斯普列利亚下令空袭准军事组织，至少29人死亡",
-      "summary_zh": "哥伦比亚总统阿韦拉多·德拉埃斯普里埃拉宣布，在针对内华达山脉自卫队的军事行动中，初步死亡人数为 29 人。这起爆炸事件正值该国暴力事件激增之际。",
-      "coverage": [],
-      "image_original": ""
+      "title_zh": "德拉埃斯普里埃拉下令对哥伦比亚一个准军事组织进行爆炸，造成至少 29 人死亡",
+      "summary_zh": "哥伦比亚总统宣布，在针对征服内华达山脉自卫队的军事行动中，初步死亡人数为 29 人。这起爆炸事件正值该国暴力事件激增之际。",
+      "coverage": []
+    },
+    {
+      "id": "5965307d425231b0dd3d",
+      "title": "Why Were Khortytsia’s Ships Destroyed?",
+      "summary": "Once the stronghold of the Zaporizhian Cossacks, feared by the armies of the Ottoman Empire and the Polish-Lithuanian Commonwealth, Khortytsia has lost three historic vessels to Russian bombardment. Why were they still there nearly five years into the full-scale invasion?",
+      "url": "https://www.kyivpost.com/opinion/94150",
+      "source": "独立媒体 · Kyiv Post",
+      "category": "欧洲",
+      "published": "2027-01-02T07:09:00+00:00",
+      "image": "/images/daily/2027-01-02-ff3faaa5f1619b07.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "欧洲",
+      "title_zh": "霍尔蒂齐亚的船只为何被毁？",
+      "summary_zh": "霍尔蒂察曾经是扎波罗热哥萨克的据点，令奥斯曼帝国和波兰立陶宛联邦的军队感到恐惧，但在俄罗斯的轰炸中，霍尔蒂察失去了三艘历史悠久的船只。为什么在全面入侵近五年后他们还留在那里？",
+      "image_original": "https://static.kyivpost.com/storage/2026/12/29/9856bc3cef70435160bfb5d3d61f6c99.jpeg?w=640&q=90&f=jpg",
+      "coverage": []
+    },
+    {
+      "id": "0ae543da02145d8ab93f",
+      "title": "Russia attacks Ukraine with missiles and over 100 drones after New Year ceasefire",
+      "summary": "Russian forces launched Kh-59/69 guided air-to-surface missiles and 107 drones, including 46 jet-powered Shaheds, following the New Year ceasefire. Strikes were recorded at nine locations.",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070418/",
+      "source": "乌克兰 · Ukrainska Pravda",
+      "category": "欧洲",
+      "published": "2027-01-02T06:27:00+00:00",
+      "image": "/images/daily/2027-01-02-ffee03249299a08a.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "新年停火后俄罗斯用导弹和100多架无人机攻击乌克兰",
+      "summary_zh": "新年停火后，俄罗斯军队发射了 Kh-59/69 制导空对地导弹和 107 架无人机，其中包括 46 架喷气式“沙希德”无人机。九个地点发生了罢工。",
+      "image_original": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/c/988596/fc66a816e70d09be9024079efc01ab93.jpeg",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+            "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+            "source": "Al Jazeera All",
+            "published": "2027-01-01T23:37:25+00:00",
+            "title_zh": "新年停火结束后在乌克兰各地发布导弹警报"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+            "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+            "source": "Meduza",
+            "published": "2027-01-01T16:07:02+00:00",
+            "title_zh": "俄罗斯和乌克兰新年休战期间，美军没有记录到远程袭击，但基辅称俄罗斯的袭击仍造成六名平民死亡",
+            "summary_zh": "俄罗斯和乌克兰新年休战期间，美军没有记录到远程袭击，但基辅称俄罗斯的袭击仍造成六名平民死亡"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+            "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+            "source": "NBC News World",
+            "published": "2027-01-01T21:27:18+00:00",
+            "title_zh": "在美国斡旋的新年停火结束几分钟后，乌克兰各地出现导弹警报",
+            "summary_zh": "在美国斡旋的新年停火结束几分钟后，乌克兰各地出现导弹警报"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Russia Doubles Ballistic Missile Strikes on Ukraine in 2026, Analyst Says",
+            "url": "https://www.kyivpost.com/post/94323",
+            "source": "独立媒体 · Kyiv Post",
+            "published": "2027-01-01T08:11:45+00:00",
+            "title_zh": "分析人士称，俄罗斯2026年将对乌克兰的弹道导弹袭击次数增加一倍",
+            "summary_zh": "分析人士称，俄罗斯2026年将对乌克兰的弹道导弹袭击次数增加一倍"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+            "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+            "source": "德国 · Tagesschau",
+            "published": "2027-01-02T05:47:44+00:00",
+            "title_zh": "对乌克兰战争：停火结束——导弹警报触发"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f5dc591666f4880b8ef7",
+      "title": "Uruguay floods leave nearly 2,900 displaced and two dead",
+      "summary": "Heavy rain and storms in recent days have left 2,879 people displaced from their homes in six of Uruguay's departments, according to the latest report from the National Emergency System (Sinae), with data as of 1 January. Wednesday's rains also left two people dead in Salto.",
+      "url": "https://en.mercopress.com/2027/01/02/uruguay-floods-leave-nearly-2-900-displaced-and-two-dead?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "MercoPress",
+      "category": "美洲",
+      "published": "2027-01-02T05:47:00+00:00",
+      "image": "/images/daily/2027-01-02-0a08f07bcefc16cf.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "美洲",
+      "title_zh": "乌拉圭洪水导致近 2,900 人流离失所，两人死亡",
+      "summary_zh": "根据国家应急系统 (Sinae) 的最新报告（截至 1 月 1 日的数据），最近几天的大雨和暴风雨导致乌拉圭六个省份的 2,879 人流离失所。周三的降雨还导致萨尔托两人死亡。",
+      "coverage": []
+    },
+    {
+      "id": "2d48bf4a1a7ca602c8c2",
+      "title": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says",
+      "summary": "Russia's ceasefire violations led to the deaths of 16 civilians, while 44 others were injured, Ukraine's General Staff reported after the end of the second holiday truce.",
+      "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
+      "source": "The Kyiv Independent",
+      "category": "欧洲",
+      "published": "2027-01-02T05:08:41+00:00",
+      "image": "/images/daily/2027-01-02-daeb8f0f9a53ae06.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "军方表示，尽管莫斯科违反停火协议达 9,775 次，但俄罗斯并未对新年进行大规模袭击",
+      "summary_zh": "乌克兰总参谋部在第二次假期休战结束后报告称，俄罗斯违反停火协议导致 16 名平民死亡，另有 44 人受伤。",
+      "image_original": "https://assets.kyivindependent.com/content/images/2027/01/GettyImages-2311675768_20270102-050227_20270102-050825.jpg",
+      "coverage": []
+    },
+    {
+      "id": "50051ae208e3d2d592ae",
+      "title": "Over 2.5 million litres delivered as El Niño persists",
+      "summary": "More than 2.5 million litres of water have been delivered to maritime communities in the Western Division as prolonged El Niño conditions continue to put pressure on limited water sources. A total of 2,532,440 litres has been distributed through ongoing emergency water carting operations involving the MLC Vunilagi and Sealink. The deliveries have reached villages, […]",
+      "url": "https://www.fbcnews.com.fj/news/over-2-5-million-litres-delivered-as-el-nino-persists/",
+      "source": "FBC News Fiji",
+      "category": "大洋洲",
+      "published": "2027-01-02T05:02:01+00:00",
+      "image": "/images/daily/2027-01-02-3851db074ec67d7e.webp",
+      "score": 6.6,
+      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "topic": "综合",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "大洋洲",
+      "title_zh": "厄尔尼诺现象持续存在，已输送超过 250 万升",
+      "summary_zh": "由于长期的厄尔尼诺现象继续给有限的水源带来压力，已向西部地区的海事社区输送了超过 250 万升水。 MLC Vunilagi 和 Sealink 正在进行的紧急运水行动已分发了总计 2,532,440 升的水。货物已到达村庄，[...]",
+      "coverage": []
     },
     {
       "id": "41777d9953e253f26e2a",
@@ -522,8 +582,8 @@
             "url": "https://www.gmanetwork.com/news/topstories/world/1014342/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/story/",
             "source": "GMA News Philippines",
             "published": "2027-01-01T21:01:33+00:00",
-            "title_zh": "古巴说,在被轰炸的军事地点建造的无人机是完全用于防御的",
-            "summary_zh": ""
+            "title_zh": "古巴称在被轰炸的军事地点建造的无人机严格用于防御",
+            "summary_zh": "古巴称在被轰炸的军事地点建造的无人机严格用于防御"
           }
         },
         {
@@ -533,8 +593,8 @@
             "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
             "source": "印度教徒报 · 国际",
             "published": "2027-01-01T18:58:23+00:00",
-            "title_zh": "古巴说,在被轰炸的军事地点建造的无人机是完全用于防御的",
-            "summary_zh": ""
+            "title_zh": "古巴称在被轰炸的军事地点建造的无人机严格用于防御",
+            "summary_zh": "古巴称在被轰炸的军事地点建造的无人机严格用于防御"
           }
         },
         {
@@ -544,51 +604,110 @@
             "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
             "source": "CBS News World",
             "published": "2027-01-01T18:11:32+00:00",
-            "title_zh": "古巴说,美国轰炸的军用地点的无人机是防御性的",
-            "summary_zh": ""
+            "title_zh": "古巴称被美国轰炸的军事地点的无人机是出于防御目的",
+            "summary_zh": "古巴称被美国轰炸的军事地点的无人机是出于防御目的"
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "Cuba says drones built at military site bombed by US were strictly for defence",
-            "url": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence",
-            "source": "Dawn Pakistan",
-            "published": "2027-01-01T16:29:12+00:00",
-            "title_zh": "古巴说,美国轰炸的军用地点制造的无人机 完全是为了防御",
-            "summary_zh": ""
+            "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+            "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+            "source": "PBS NewsHour 国际",
+            "published": "2027-01-01T14:05:55+00:00",
+            "title_zh": "随着哈瓦那加强军事存在，古巴在美国袭击后表示有可能进行对话",
+            "summary_zh": "随着哈瓦那加强军事存在，古巴在美国袭击后表示有可能进行对话"
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "Drones built at bombed military site were strictly for defence, says Cuba",
-            "url": "https://www.straitstimes.com/world/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense",
-            "source": "The Straits Times World",
-            "published": "2027-01-01T16:20:02+00:00",
-            "title_zh": "古巴说,在被轰炸的军事地点建造的无人驾驶飞机严格是为了防御。",
-            "summary_zh": ""
+            "title": "(LEAD) U.S., Israel launch fresh strikes against Iran days after U.S. attack on Cuba",
+            "url": "https://en.yna.co.kr/view/AEN20270102001151315",
+            "source": "Yonhap News Agency",
+            "published": "2027-01-02T03:11:44+00:00",
+            "title_zh": "在美国袭击古巴几天后，美国和以色列对伊朗发动新的打击",
+            "summary_zh": "在美国袭击古巴几天后，美国和以色列对伊朗发动新的打击"
           }
         }
       ]
     },
     {
-      "id": "37c848856d8a7fc338ad",
-      "title": "Russia rang in 2027 with higher taxes, costlier iPhones, a ban on Telegram ads, and a central bank that reports suspicious transfers to the tax authorities",
-      "summary": "In December, nothing worried Russians more than across-the-board increases in prices and taxes, judging by both opinion polls and countless discussions on social media. That anxiety has fueled expectations of high inflation in 2027, a rush to buy certain goods, and endless lists of unpopular government decisions. Not all of these decisions will affect consumers directly, but many could put a strain on household budgets. Meduza has rounded up some of the ma",
-      "url": "https://meduza.io/en/slides/russia-rang-in-2027-with-higher-taxes-costlier-iphones-a-ban-on-telegram-ads-and-a-central-bank-that-reports-suspicious-transfers-to-the-tax-authorities",
-      "source": "Meduza",
-      "category": "欧洲",
-      "published": "2027-01-01T17:08:34+00:00",
-      "image": "/images/daily/2027-01-02-f2db87d7f5b3e464.webp",
-      "score": 7.5,
-      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "id": "37c8530c00fc588d56e6",
+      "title": "US restricts China’s access to AI chips following Nvidia scandal",
+      "summary": "Trump allows legislation tightening Chinese access to US chip technology to become law, risking renewed trade tensions and potential retaliation from Beijing",
+      "url": "https://www.rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal/",
+      "source": "Rappler Philippines",
+      "category": "亚洲",
+      "published": "2027-01-02T07:19:49+00:00",
+      "image": "",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
+      "topic": "科技",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中国",
+      "title_zh": "英伟达丑闻后，美国限制中国获得人工智能芯片",
+      "summary_zh": "特朗普允许收紧中国获取美国芯片技术的立法成为法律，这可能会导致贸易紧张局势再度紧张，并可能遭到北京方面的报复",
+      "coverage": [
+        {
+          "direct": true,
+          "report": {
+            "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
+            "url": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+            "source": "印度教徒报 · 国际",
+            "published": "2027-01-02T06:50:11+00:00",
+            "title_zh": "英伟达丑闻后，美国限制中国获得人工智能芯片",
+            "summary_zh": "英伟达丑闻后，美国限制中国获得人工智能芯片"
+          }
+        },
+        {
+          "direct": true,
+          "report": {
+            "title": "US tightens curbs on China’s access to AI chips following Nvidia scandal",
+            "url": "https://www.freemalaysiatoday.com/category/business/2027/01/02/trump-allows-law-tightening-curbs-on-china-s-access-to-ai-chips-after-nvidia-scandal",
+            "source": "马来西亚 Free Malaysia Today",
+            "published": "2027-01-02T06:29:42+00:00",
+            "title_zh": "英伟达丑闻后，美国收紧对中国获取人工智能芯片的限制",
+            "summary_zh": "英伟达丑闻后，美国收紧对中国获取人工智能芯片的限制"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5b75daac8c8d507f9362",
+      "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+      "summary": "The Prime Minister disbursed employment incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+      "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
+      "source": "The Hindu National",
+      "category": "亚洲",
+      "published": "2027-01-02T06:52:57+00:00",
+      "image": "/images/daily/2027-01-02-41ada9d1816dd659.webp",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "俄罗斯在 2027 年迎来了更高的税收、更昂贵的 iPhone、Telegram 广告禁令以及向税务机关报告可疑转账的央行",
-      "summary_zh": "从民意调查和社交媒体上无数的讨论来看，12月份最让俄罗斯人担心的莫过于价格和税收的全面上涨。这种焦虑加剧了人们对 2027 年高通胀的预期、某些商品的抢购热潮以及无数不受欢迎的政府决策。并非所有这些决定都会直接影响消费者，但许多决定可能会给家庭预算带来压力。 Meduza 围捕了一些主要的",
-      "image_original": "https://meduza.io/image/attachments/images/013/171/011/small/fZc1TU4rTQdb9I-vwjPsgQ",
+      "region": "亚洲",
+      "title_zh": "印度总理莫迪：印度的贸易协议意味着海外市场、国内就业",
+      "summary_zh": "总理根据 Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) 发放了价值约 390 亿卢比的就业激励措施。",
+      "image_original": "https://th-i.thgim.com/public/incoming/mjsb75/article71882832.ece/alternates/LANDSCAPE_1200/PTI01_02_2027_000105B.jpg",
+      "coverage": []
+    },
+    {
+      "id": "1577f2f5056aa57afce8",
+      "title": "Modi calls de-escalation as India braces for renewed Iran war impact",
+      "summary": "PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.",
+      "url": "https://www.dw.com/en/modi-calls-de-escalation-as-india-braces-for-renewed-iran-war-impact/live-80334337?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "category": "全球",
+      "published": "2027-01-02T05:35:00+00:00",
+      "image": "",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "亚洲",
+      "title_zh": "印度准备应对伊朗战争的新影响，莫迪呼吁缓和紧张局势",
+      "summary_zh": "印度总理纳伦德拉·莫迪呼吁保持克制，因为中东冲突可能会提高能源成本，威胁数百万移民工人，并打击世界最大经济体之一的关键出口行业。 DW还有更多。",
       "coverage": []
     },
     {
@@ -610,40 +729,59 @@
       "coverage": []
     },
     {
-      "id": "cf0828bdf9259a99242e",
-      "title": "Six die in Russian attacks on Ukraine",
-      "summary": "Six civilians died and 15 were wounded in Russian attacks since the Ukraine ceasefire began, Kyiv says, as both sides accuse each other of violations. Read More: https://punchng.com/six-die-in-russian-attacks-on-ukraine/",
-      "url": "https://punchng.com/six-die-in-russian-attacks-on-ukraine/?utm_source=rss.punchng.com&utm_medium=web",
-      "source": "尼日利亚 · Punch",
-      "category": "中东非洲",
-      "published": "2027-01-02T02:07:43+00:00",
-      "image": "/images/daily/2027-01-02-d0c090d904f5a1d5.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "id": "d92a0b880583c1b11359",
+      "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+      "summary": "India’s two largest carriers, IndiGo and Air India Ltd., reported disruptions to international flights Saturday as renewed hostilities in the Middle East raised concerns over the safety of millions of Indians living in the region and the country’s energy security.",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+      "source": "Bloomberg Markets",
+      "category": "商业经济",
+      "published": "2027-01-02T03:45:19+00:00",
+      "image": "",
+      "score": 6.4,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "六人死于俄国对乌克兰的攻击",
-      "summary_zh": "基辅说,自乌克兰停火开始以来,俄罗斯发动攻击,造成6名平民死亡,15人受伤,双方都指责对方违反停火。更多信息:https://punchng.com/six-die-in-Russian-attacks-on-ukraine/ 互联网档案馆的存檔,存档日期2013-03-02.",
+      "region": "亚洲",
+      "title_zh": "伊朗冲突加剧，印度航空公司面临中断",
+      "summary_zh": "印度最大的两家航空公司靛蓝航空和印度航空周六报告称，由于中东重新爆发的敌对行动引发了人们对生活在该地区的数百万印度人的安全以及该国能源安全的担忧，国际航班受到干扰。",
       "coverage": []
     },
     {
-      "id": "350783a1fc1a01b0d24c",
-      "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
-      "summary": "Cuban officials and military experts say unmanned weapons are part of a doctrine of asymmetric warfare against an invasion.",
-      "url": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews",
-      "source": "The Wall Street Journal World",
-      "category": "全球",
-      "published": "2027-01-02T02:00:00+00:00",
-      "image": "/images/daily/2027-01-02-932744382fb966f0.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
+      "id": "d25f6b7fd6b2776000d4",
+      "title": "South Korea expects limited immediate energy supply impact from Iran war",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611",
+      "source": "CNA Business",
+      "category": "商业经济",
+      "published": "2027-01-02T07:20:17+00:00",
+      "image": "/images/daily/2027-01-02-2fa91eec65081ebe.webp",
+      "score": 6.1,
+      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲",
-      "title_zh": "古巴无人机计划折射出其领导层游击战思维的变化",
-      "summary_zh": "古巴官员和军事专家说,无人驾驶武器是对抗入侵的非对称战争理论的一部分。",
-      "image_original": "https://images.wsj.net/im-32960944",
+      "region": "亚洲",
+      "title_zh": "韩国预计伊朗战争对能源供应的直接影响有限",
+      "summary_zh": "韩国预计伊朗战争对能源供应的直接影响有限",
+      "image_original": "https://dam.mediacorp.sg/image/upload/s--eJz20LNr--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2027-01-02T072017Z_1_LYNXMPEN0109P_RTROPTP_3_IRAN-CRISIS-IRAQ.JPG?itok=zg13C02_",
+      "coverage": []
+    },
+    {
+      "id": "37c848856d8a7fc338ad",
+      "title": "Russia rang in 2027 with higher taxes, costlier iPhones, a ban on Telegram ads, and a central bank that reports suspicious transfers to the tax authorities",
+      "summary": "In December, nothing worried Russians more than across-the-board increases in prices and taxes, judging by both opinion polls and countless discussions on social media. That anxiety has fueled expectations of high inflation in 2027, a rush to buy certain goods, and endless lists of unpopular government decisions. Not all of these decisions will affect consumers directly, but many could put a strain on household budgets. Meduza has rounded up some of the ma",
+      "url": "https://meduza.io/en/slides/russia-rang-in-2027-with-higher-taxes-costlier-iphones-a-ban-on-telegram-ads-and-a-central-bank-that-reports-suspicious-transfers-to-the-tax-authorities",
+      "source": "Meduza",
+      "category": "欧洲",
+      "published": "2027-01-01T17:08:34+00:00",
+      "image": "/images/daily/2027-01-02-f2db87d7f5b3e464.webp",
+      "score": 7.5,
+      "reason": "重大公共事件；公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "俄罗斯在 2027 年迎来了更高的税收、更昂贵的 iPhone、Telegram 广告禁令以及向税务机关报告可疑转账的央行",
+      "summary_zh": "从民意调查和社交媒体上无数的讨论来看，12月份最让俄罗斯人担心的莫过于价格和税收的全面上涨。这种焦虑加剧了人们对 2027 年高通胀的预期、某些商品的抢购热潮以及无数不受欢迎的政府决策。并非所有这些决定都会直接影响消费者，但许多决定可能会给家庭预算带来压力。 Meduza 围捕了一些主要的",
+      "image_original": "https://meduza.io/image/attachments/images/013/171/011/small/fZc1TU4rTQdb9I-vwjPsgQ",
       "coverage": []
     },
     {
@@ -663,25 +801,6 @@
       "title_zh": "现今NRB发行的外币汇率",
       "summary_zh": "尼泊尔拉斯特拉银行(NRB)公布了今天的外汇汇率。 据中央银行称,1美元的购买率定为149.40卢比,而销售率则为150.00卢比。 同样,1欧元的购买率为157.48卢比,销售额[.]。",
       "image_original": "https://english.khabarhub.com/wp-content/uploads/2024/04/FOREX-e1764984075308-400x220.webp",
-      "coverage": []
-    },
-    {
-      "id": "cef31cf666666afad11a",
-      "title": "Police at scene of incident in Adelaide's north-east",
-      "summary": "Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.",
-      "url": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
-      "source": "ABC Australia",
-      "category": "大洋洲",
-      "published": "2027-01-02T00:27:18+00:00",
-      "image": "/images/daily/2027-01-02-db23591b54a079de.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "大洋洲",
-      "title_zh": "警察在阿德莱德东北的 事发现场",
-      "summary_zh": "警方称,在周六凌晨凌晨,紧急服务机构接到了一起家庭事件的报告.",
-      "image_original": "https://live-production.wcms.abc-cdn.net.au/e6d877eec8091b1b26417ecd4926cf90?impolicy=wcms_crop_resize&cropH=2669&cropW=4745&xPos=0&yPos=247&width=862&height=485",
       "coverage": []
     },
     {
@@ -708,8 +827,28 @@
             "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
             "source": "NBC News World",
             "published": "2027-01-01T21:27:18+00:00",
-            "title_zh": "在美国调停下新年停火结束几分钟后,乌克兰各地的导弹警报",
-            "summary_zh": ""
+            "title_zh": "在美国斡旋的新年停火结束几分钟后，乌克兰各地出现导弹警报",
+            "summary_zh": "在美国斡旋的新年停火结束几分钟后，乌克兰各地出现导弹警报"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Russia attacks Ukraine with missiles and over 100 drones after New Year ceasefire",
+            "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070418/",
+            "source": "乌克兰 · Ukrainska Pravda",
+            "published": "2027-01-02T06:27:00+00:00",
+            "title_zh": "新年停火后俄罗斯用导弹和100多架无人机攻击乌克兰"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+            "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+            "source": "德国 · Tagesschau",
+            "published": "2027-01-02T05:47:44+00:00",
+            "title_zh": "对乌克兰战争：停火结束——导弹警报触发"
           }
         },
         {
@@ -719,8 +858,8 @@
             "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
             "source": "Meduza",
             "published": "2027-01-01T16:07:02+00:00",
-            "title_zh": "美国军方在俄罗斯和乌克兰新年停战期间没有记录到远程攻击,但基辅说俄罗斯的攻击仍然杀害了6名平民.",
-            "summary_zh": ""
+            "title_zh": "俄罗斯和乌克兰新年休战期间，美军没有记录到远程袭击，但基辅称俄罗斯的袭击仍造成六名平民死亡",
+            "summary_zh": "俄罗斯和乌克兰新年休战期间，美军没有记录到远程袭击，但基辅称俄罗斯的袭击仍造成六名平民死亡"
           }
         },
         {
@@ -730,19 +869,8 @@
             "url": "https://www.kyivpost.com/post/94323",
             "source": "独立媒体 · Kyiv Post",
             "published": "2027-01-01T08:11:45+00:00",
-            "title_zh": "2026年俄罗斯对乌克兰的弹道导弹双击,分析师说",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": false,
-          "report": {
-            "title": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
-            "url": "https://kyivindependent.com/what-ukrainian-norwegian-desna-air-defense-system-could-mean-for-russian-strikes/",
-            "source": "The Kyiv Independent",
-            "published": "2027-01-01T14:55:53+00:00",
-            "title_zh": "乌克兰-挪威德斯纳防空系统对俄罗斯的打击可能意味着什么",
-            "summary_zh": ""
+            "title_zh": "分析人士称，俄罗斯2026年将对乌克兰的弹道导弹袭击次数增加一倍",
+            "summary_zh": "分析人士称，俄罗斯2026年将对乌克兰的弹道导弹袭击次数增加一倍"
           }
         }
       ]
@@ -772,8 +900,8 @@
             "url": "https://en.yna.co.kr/view/AEN20270102001151315",
             "source": "Yonhap News Agency",
             "published": "2027-01-02T03:11:44+00:00",
-            "title_zh": "(LEAD)美国,以色列在美国袭击古巴数日后对伊朗发动新一轮打击.",
-            "summary_zh": ""
+            "title_zh": "在美国袭击古巴几天后，美国和以色列对伊朗发动新的打击",
+            "summary_zh": "在美国袭击古巴几天后，美国和以色列对伊朗发动新的打击"
           }
         },
         {
@@ -783,18 +911,19 @@
             "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
             "source": "PBS NewsHour",
             "published": "2027-01-01T23:35:02+00:00",
-            "title_zh": "Brooks和Capehart关于美国对古巴的打击和对伊朗的新袭击",
-            "summary_zh": ""
+            "title_zh": "布鲁克斯和卡普哈特谈美国对古巴的袭击和对伊朗的新袭击",
+            "summary_zh": "布鲁克斯和卡普哈特谈美国对古巴的袭击和对伊朗的新袭击"
           }
         },
         {
           "direct": false,
           "report": {
-            "title": "Inside the Cuban military drone facility hit by US airstrikes",
-            "url": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam?cid=external-feeds_iluminar_flipboard",
+            "title": "Cuban officials display damaged military facility after US strikes",
+            "url": "https://www.cnn.com/2027/01/01/world/video/cuba-strikes-drone?cid=external-feeds_iluminar_flipboard",
             "source": "CNN via Flipboard",
-            "published": "2027-01-02T00:41:56+00:00",
-            "title_zh": "探访遭美国空袭的古巴军用无人机设施"
+            "published": "2027-01-01T22:23:39+00:00",
+            "title_zh": "古巴官员展示美国袭击后受损的军事设施",
+            "summary_zh": "古巴官员展示美国袭击后受损的军事设施"
           }
         },
         {
@@ -804,8 +933,8 @@
             "url": "https://www.gmanetwork.com/news/topstories/world/1014342/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/story/",
             "source": "GMA News Philippines",
             "published": "2027-01-01T21:01:33+00:00",
-            "title_zh": "古巴说,在被轰炸的军事地点建造的无人机是完全用于防御的",
-            "summary_zh": ""
+            "title_zh": "古巴称在被轰炸的军事地点建造的无人机严格用于防御",
+            "summary_zh": "古巴称在被轰炸的军事地点建造的无人机严格用于防御"
           }
         },
         {
@@ -821,151 +950,13 @@
       ]
     },
     {
-      "id": "13f538759a27be2fd72f",
-      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-      "summary": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026",
-      "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
-      "source": "印度教徒报 · 国际",
-      "category": "全球",
-      "published": "2027-01-01T11:14:25+00:00",
-      "image": "/images/daily/2027-01-02-f1d53abdc9819796.webp",
-      "score": 8.0,
-      "reason": "重大公共事件；公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "乌克兰说,俄罗斯的攻击造成6人死亡,因为双方都有违反停火的指控。",
-      "summary_zh": "乌克兰总统沃洛季米尔·泽连斯基在新年对全国的讲话中谈到“背叛和不公正”,他说乌克兰在2026年“在袭击中被蒙蔽”。",
-      "image_original": "https://th-i.thgim.com/public/incoming/fdwoub/article71879975.ece/alternates/LANDSCAPE_1200/2026-12-31T182517Z_723332585_RC2XIPAYO8RY_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE.JPG",
-      "coverage": [
-        {
-          "direct": true,
-          "report": {
-            "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-            "url": "https://abcnews.com/International/wireStory/ukraine-russian-attacks-kill-6-sides-trade-accusations-139296576",
-            "source": "ABC News US",
-            "published": "2027-01-01T17:20:55+00:00",
-            "title_zh": "乌克兰说,俄罗斯的攻击造成6人死亡,因为双方都有违反停火的指控。",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": true,
-          "report": {
-            "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-            "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
-            "source": "PBS NewsHour 国际",
-            "published": "2027-01-01T17:15:55+00:00",
-            "title_zh": "乌克兰说,俄罗斯的攻击造成6人死亡,因为双方都有违反停火的指控。",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": true,
-          "report": {
-            "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-            "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
-            "source": "CBC 加拿大国际",
-            "published": "2027-01-01T15:45:47+00:00",
-            "title_zh": "乌克兰说,俄罗斯的攻击造成6人死亡,因为双方都有违反停火的指控。",
-            "summary_zh": ""
-          }
-        },
-        {
-          "direct": true,
-          "report": {
-            "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-            "url": "https://apnews.com/article/russia-ukraine-war-new-year-ceasefire-kyiv-fb1f9355495cc735fd996a8810320e53?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-            "source": "Associated Press via Flipboard",
-            "published": "2027-01-01T17:33:59+00:00",
-            "title_zh": "乌克兰说,俄罗斯袭击造成6人死亡,因为双方都有违反停火的指控。",
-            "summary_zh": ""
-          }
-        }
-      ]
-    },
-    {
-      "id": "096fe4139aa022f85e45",
-      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-      "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
-      "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-      "source": "France24 English",
-      "category": "全球",
-      "published": "2027-01-01T21:59:01+00:00",
-      "image": "/images/daily/2027-01-02-333212c0030ad684.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "脆弱的新年停火结束后，俄罗斯和乌克兰互相指责对方违反规定",
-      "summary_zh": "乌克兰和俄罗斯周五互相指责对方数千次通过无人机袭击和炮击违反了新年停火协议，尽管在似乎基本维持的48小时休战期间没有发生大规模空袭的报道。",
-      "image_original": "https://s.france24.com/media/display/f186f84e-0628-11f2-8193-dda51d11c6f2/w:1024/p:16x9/AFP-20270101-E3TA8KG-v1-MidRes-UkraineRussiaConflictWarNewYear.jpg",
-      "coverage": []
-    },
-    {
-      "id": "05a50e2f6b056e71aa4e",
-      "title": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
-      "summary": "The U.S. strike on Cuba has brought into sharp focus the Cuba-China trade in critical minerals and energy as analysts question whether Cuba’s cobalt and nickel deposits may have played a role in the Trump Administration’s decision to hit a naval shipyard and military facility in Havana. US President Donald Trump said after Monday’s strikes that he wanted to see “ideally, a free Cuba, and that’s what it’s all about.” The Trump Administration is reportedly s",
-      "url": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
-      "source": "能源 · Oilprice",
-      "category": "全球",
-      "published": "2027-01-01T23:00:00+00:00",
-      "image": "/images/daily/2027-01-02-6e9d892765fe1d2e.webp",
-      "score": 6.4,
-      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "商业",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "美洲",
-      "title_zh": "美国发动打击后，古巴关键矿产受到关注",
-      "summary_zh": "美国对古巴的打击使得古巴-中国的关键矿物和能源贸易变得十分突出,成为分析家质疑古巴的钴和镍矿藏是否在川普政府打击哈瓦那一家海军造船厂和军事设施的决定中起了作用.美国总统特朗普在星期一罢工后说,他希望看到“一个理想的,自由的古巴,而这正是它的目的。 ”据报道,特朗普政府是S.",
-      "coverage": []
-    },
-    {
-      "id": "3fa72e4e26f1c254fda9",
-      "title": "Sri Lanka central bank introduces new dollar exchange rate benchmark",
-      "summary": "The USD/LKR Spot Reference Exchange Rate will be published on the central bank's website around 3 pm each business day",
-      "url": "https://economynext.com/sri-lanka-central-bank-introduces-new-dollar-exchange-rate-benchmark-294435/",
-      "source": "EconomyNext Sri Lanka",
-      "category": "亚洲",
-      "published": "2027-01-01T19:17:10+00:00",
-      "image": "/images/daily/2027-01-02-2408c0ecb748605f.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "商业",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "斯里兰卡央行推出新的美元汇率基准",
-      "summary_zh": "美元/斯里兰卡卢比即期参考汇率将于每个工作日下午3点左右在央行网站公布",
-      "coverage": []
-    },
-    {
-      "id": "4ed445ff7232ea549b5d",
-      "title": "Russia Doubles Attacks on Naftogaz Facilities to 506 in 2026",
-      "summary": "Russia attacked facilities of Ukraine’s state energy company Naftogaz 506 times in 2026, up 121% from 229 in 2025, acting CEO Serhii Fedorenko said. Emergency crews responded more than 4,000 times and restored gas to over 105,000 households. Naftogaz imported 2.1 billion cubic meters of gas in 2026. Nearly 400 million cubic meters came through LNG terminals in Poland, Lithuania and Greece.",
-      "url": "https://www.kyivpost.com/post/94344",
-      "source": "独立媒体 · Kyiv Post",
-      "category": "欧洲",
-      "published": "2027-01-01T14:31:01+00:00",
-      "image": "/images/daily/2027-01-02-a7afc7120d74557d.webp",
-      "score": 7.1,
-      "reason": "重大公共事件；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "欧洲",
-      "title_zh": "2026年俄罗斯对乌克兰国家石油天然气公司设施的袭击增至506次，较上年翻了一倍多",
-      "summary_zh": "据该公司代理首席执行官介绍，俄罗斯对公司设施的袭击从2025年的229次增至2026年的506次，增幅约121%。",
-      "image_original": "https://static.kyivpost.com/storage/2026/11/10/cbca03838ac0cb810f87a3897cc306cc.png?w=640&q=90&f=jpg",
-      "coverage": []
-    },
-    {
       "id": "42e2c134748d1a9c57a0",
       "title": "A brief, unnecessarily detailed examination of Korean rice cake soup",
       "summary": "My nephew is currently doing his mandatory military service up at the border, holding a gun, keeping an eye out for landmines and, when not messaging his girlfriend, presumably hoping that the latest batch of wars being started by the current American president don't somehow spill over into Gangwondo. Even he, with all that going on, was given a bowl of \"tteokguk,\" rice cake soup, in the barracks to eat on New Year’s Day. Quite simply, it’s what Koreans do",
       "url": "https://www.koreatimes.co.kr/opinion/20270102/a-brief-unnecessarily-detailed-examination-of-korean-rice-cake-soup?utm_source=rss",
       "source": "The Korea Times",
       "category": "亚洲",
-      "published": "2027-01-02T03:22:03+00:00",
+      "published": "2027-01-02T07:57:02+00:00",
       "image": "/images/daily/2027-01-02-a78650177ba97d5e.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
@@ -978,78 +969,272 @@
       "coverage": []
     },
     {
-      "id": "587635790c0a0909f481",
-      "title": "AI Film Festival New Zealand offers $5000 prize for AI-made films",
-      "summary": "Films compete for a $5000 prize on April 17 and 18.",
-      "url": "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/",
-      "source": "NZ Herald",
-      "category": "大洋洲",
-      "published": "2027-01-02T03:20:43+00:00",
-      "image": "/images/daily/2027-01-02-a2d093ad388642b4.webp",
+      "id": "75e0606e10a5760648dc",
+      "title": "花 2,000 美元用 Kling 搶拍〈鬼滅之刃〉結局，AI 侵權成日本動漫界惡夢",
+      "summary": "看過〈鬼滅之刃〉漫畫的人，早就知道炭治郎最後怎麼了，既然如此，為什麼還願意花錢進戲院，看一個早就知道的結局？ […]",
+      "url": "https://technews.tw/2027/01/02/fan-spends-2000-on-kling-to-animate-demon-slayer-finale-ahead-of-official-release-as-ai-copyright-infringement-becomes-a-nightmare-for-japans-anime-industry/",
+      "source": "科技新报",
+      "category": "科技AI",
+      "published": "2027-01-02T07:45:10+00:00",
+      "image": "/images/daily/2027-01-02-ff69e1abf348a237.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "娱乐",
+      "topic": "科技",
       "region_confidence": "标题地点关键词（启发式）",
+      "region": "亚洲",
+      "title_zh": "花 2,000 美元用 Kling 搶拍〈鬼滅之刃〉結局，AI 侵權成日本動漫界惡夢",
+      "summary_zh": "看過〈鬼滅之刃〉漫畫的人，早就知道炭治郎最後怎麼了，既然如此，為什麼還願意花錢進戲院，看一個早就知道的結局？ […]",
+      "coverage": []
+    },
+    {
+      "id": "e87b1b5cc859d2a733d5",
+      "title": "Arappor Iyakkam says TN govt scrapped paddy transport contracts after DVAC complaint",
+      "summary": "The Tamil Nadu government has decided not to extend the ration transport contracts awarded to companies allegedly associated with businessman TS Kumarasamy, and has instead directed district-level arrangements involving local lorry operators until fresh tenders are finalised, anti-corruption NGO Arappor Iyakkam said on Thursday, January 1. In a video statement released on New Year's Day, Arappor convenor Jayaram Venkatesan said the contracts awarded to Zin",
+      "url": "https://www.thenewsminute.com/tamil-nadu/arappor-iyakkam-says-tn-govt-scrapped-paddy-transport-contracts-after-dvac-complaint",
+      "source": "印度 The News Minute",
+      "category": "亚洲",
+      "published": "2027-01-02T07:38:43+00:00",
+      "image": "/images/daily/2027-01-02-c181cb76ec074b26.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "亚洲",
+      "title_zh": "Arappor Iyakkam 表示田纳西州政府在 DVAC 投诉后取消了稻谷运输合同",
+      "summary_zh": "反腐败非政府组织 Arappor Iyakkam 于 1 月 1 日星期四表示，泰米尔纳德邦政府已决定不再延长授予据称与商人 TS Kumarasamy 有关联的公司的口粮运输合同，而是指示了涉及当地卡车运营商的地区级安排，直到新的招标完成。Arappor Iyakkam 在元旦发布的视频声明中表示，合同授予了 Zin",
+      "image_original": "https://cf-images.assettype.com/thenewsminute/2027-01-02/iain4pxt/thenewsminute2026-12-24y4cctzdfWhatsApp-Image-2026-12-24-at-8.43.04-AM.avif",
+      "coverage": []
+    },
+    {
+      "id": "97e973e2e6cf3f6c2872",
+      "title": "Jamaat leaders, activists gather at Suhrawardy Udyan for rally",
+      "summary": "The rally is scheduled to begin at 2pm today at Suhrawardy Udyan, with Jamaat-e-Islami Ameer and Leader of the Opposition in parliament Dr Shafiqur Rahman presiding over the programme.",
+      "url": "https://www.tbsnews.net/bangladesh/politics/jamaat-leaders-activists-gather-suhrawardy-udyan-rally-1649351",
+      "source": "The Business Standard Bangladesh",
+      "category": "亚洲",
+      "published": "2027-01-02T07:25:00+00:00",
+      "image": "/images/daily/2027-01-02-822a8f8c5ed37149.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "亚洲",
+      "title_zh": "Jamaat 领导人和活动人士聚集在 Suhrawardy Udyan 举行集会",
+      "summary_zh": "集会定于今天下午 2 点在 Suhrawardy Udyan 开始，由 Jamaat-e-Islami Ameer 和议会反对党领袖 Shafiqur Ra​​hman 博士主持。",
+      "image_original": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2027/01/02/983143921_1968750237831488_7076437811790407806_n.jpg",
+      "coverage": []
+    },
+    {
+      "id": "b63cd3f80a0729ebd081",
+      "title": "Nigeria’s N69.38 trillion 2027 budget only works if the revenue arrives",
+      "summary": "On Tuesday, December 29, President Bola Tinubu presented the 2027 Appropriation Bill to a joint session of the National Assembly. The post Nigeria’s N69.38 trillion 2027 budget only works if the revenue arrives appeared first on Nairametrics .",
+      "url": "https://nairametrics.com/2027/01/02/nigerias-n69-38-trillion-2027-budget-only-works-if-the-revenue-arrives/",
+      "source": "尼日利亚 · Nairametrics",
+      "category": "中东非洲",
+      "published": "2027-01-02T07:22:19+00:00",
+      "image": "",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中东非洲",
+      "title_zh": "尼日利亚 2027 年 69.38 万亿奈拉的预算只有在收入到位的情况下才能发挥作用",
+      "summary_zh": "12 月 29 日星期二，博拉·蒂努布总统向国民议会联席会议提交了 2027 年拨款法案。尼日利亚 2027 年 69.38 万亿奈拉的预算只有在收入到位的情况下才能发挥作用，这一消息首先出现在 Nairametrics 上。",
+      "coverage": []
+    },
+    {
+      "id": "5938ace9e6164f01c437",
+      "title": "US and Israel strikes on Iran mean the war will go on for a long time, and at great cost",
+      "summary": "US and Israel target the Iranian leadership, nuclear sites and military capability in an effort to finish the war they began at the start of 2026.",
+      "url": "https://theconversation.com/us-and-israel-strikes-on-iran-mean-the-war-will-go-on-for-a-long-time-and-at-great-cost-299714",
+      "source": "The Conversation · 澳洲",
+      "category": "大洋洲",
+      "published": "2027-01-02T07:14:39+00:00",
+      "image": "/images/daily/2027-01-02-772e5c682fd498d6.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "中东非洲",
+      "title_zh": "美国和以色列对伊朗的打击意味着战争将持续很长时间，并且代价高昂",
+      "summary_zh": "美国和以色列瞄准伊朗的领导层、核设施和军事能力，努力结束他们于 2026 年初开始的战争。",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "US and Israel launch air strikes against Iran, Trump says ‘it will go on a long time’",
+            "url": "https://www.irishtimes.com/world/middle-east/2027/01/02/us-and-israel-launch-air-strikes-against-iran-as-trump-reignites-conflict/",
+            "source": "The Irish Times",
+            "published": "2027-01-02T07:15:58+00:00",
+            "title_zh": "美国和以色列对伊朗发动空袭，特朗普称“这将持续很长时间”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8a07f4eb65c8315d7189",
+      "title": "Anwar secure even without BN, Pakatan open to new alliances, says PKR Youth chief",
+      "summary": "KUALA KANGSAR, Jan 2 — Members of Parliament (MPs) remain firmly behind Prime Minister Datuk Seri Anwar Ibrahim, whose p...",
+      "url": "https://www.malaymail.com/news/malaysia/2027/01/02/anwar-secure-even-without-bn-pakatan-open-to-new-alliances-says-pkr-youth-chief/249301",
+      "source": "Malay Mail",
+      "category": "亚洲",
+      "published": "2027-01-02T06:56:00+00:00",
+      "image": "/images/daily/2027-01-02-703675046bc5c009.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "来源栏目推断（低置信度）",
+      "region": "亚洲",
+      "title_zh": "公正党青年主席表示，即使没有国阵，安华也能保住，希盟对新联盟持开放态度",
+      "summary_zh": "吉隆坡江沙，1月2日——国会议员仍然坚定支持首相拿督斯里安瓦尔易卜拉欣，他的...",
+      "image_original": "https://www.malaymail.com/malaymail/uploads/images/2027/01/02/382626.webp",
+      "coverage": []
+    },
+    {
+      "id": "c50d361c2c4a481ab398",
+      "title": "Union boss outraged at 'appalling' rush to condemn police over death in custody",
+      "summary": "The president of the Police Association of SA has released a statement defending members after a man died during an arrest on Boxing Day.",
+      "url": "https://www.abc.net.au/news/2027-01-02/sa-police-union-president-supports-members-after-custody-death/107551378",
+      "source": "ABC Australia",
+      "category": "大洋洲",
+      "published": "2027-01-02T06:03:55+00:00",
+      "image": "/images/daily/2027-01-02-dcd3caff19b4a70d.webp",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
+      "region_confidence": "来源栏目推断（低置信度）",
       "region": "大洋洲",
-      "title_zh": "AI Film Festival 新西兰为AI制作的电影提供5000美元奖金.",
-      "summary_zh": "电影在4月17日和18日争夺5000美元奖金.",
-      "coverage": [],
-      "image_original": "https://www.nzherald.co.nz/resizer/v2/HH3DHNNJEFDMRLTBRGUE3HZH3A.jpg?auth=3fda8dddea6af5907f43979d92d3ae4e2627fd844ee07c62bbb24e3ac66bcd85&smart=true&width=300&height=300"
+      "title_zh": "工会主席对警方在拘留期间死亡事件的“令人震惊”的匆忙谴责感到愤怒",
+      "summary_zh": "节礼日一名男子在逮捕过程中死亡后，南澳警察协会主席发表声明为会员辩护。",
+      "image_original": "https://live-production.wcms.abc-cdn.net.au/c2f29910723c656446489c11c12b6ef2?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+      "coverage": []
     },
     {
-      "id": "17696f92e93729cd96dd",
-      "title": "LIST: January 2027 special non-working days in PH provinces, cities, towns",
-      "summary": "Here are the January 2027 special non-working days in various localities, as proclaimed by the President",
-      "url": "https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/",
-      "source": "Rappler Philippines",
-      "category": "亚洲",
-      "published": "2027-01-02T03:19:10+00:00",
-      "image": "/images/daily/2027-01-02-02815427e1e22e1d.webp",
+      "id": "0da4e71dfede2a4bbc36",
+      "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+      "summary": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+      "source": "德国 · Tagesschau",
+      "category": "欧洲",
+      "published": "2027-01-02T05:47:44+00:00",
+      "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "对乌克兰战争：停火结束——导弹警报触发",
+      "summary_zh": "停火是脆弱的——截至今晚，俄罗斯和乌克兰之间的停火已正式结束。乌克兰防空立即触发导弹警报。",
+      "coverage": [
+        {
+          "direct": false,
+          "report": {
+            "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+            "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+            "source": "Al Jazeera All",
+            "published": "2027-01-01T23:37:25+00:00",
+            "title_zh": "新年停火结束后在乌克兰各地发布导弹警报"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Russia attacks Ukraine with missiles and over 100 drones after New Year ceasefire",
+            "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070418/",
+            "source": "乌克兰 · Ukrainska Pravda",
+            "published": "2027-01-02T06:27:00+00:00",
+            "title_zh": "新年停火后俄罗斯用导弹和100多架无人机攻击乌克兰"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+            "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+            "source": "NBC News World",
+            "published": "2027-01-01T21:27:18+00:00",
+            "title_zh": "在美国斡旋的新年停火结束几分钟后，乌克兰各地出现导弹警报",
+            "summary_zh": "在美国斡旋的新年停火结束几分钟后，乌克兰各地出现导弹警报"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+            "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+            "source": "Meduza",
+            "published": "2027-01-01T16:07:02+00:00",
+            "title_zh": "俄罗斯和乌克兰新年休战期间，美军没有记录到远程袭击，但基辅称俄罗斯的袭击仍造成六名平民死亡",
+            "summary_zh": "俄罗斯和乌克兰新年休战期间，美军没有记录到远程袭击，但基辅称俄罗斯的袭击仍造成六名平民死亡"
+          }
+        },
+        {
+          "direct": false,
+          "report": {
+            "title": "Russia Doubles Ballistic Missile Strikes on Ukraine in 2026, Analyst Says",
+            "url": "https://www.kyivpost.com/post/94323",
+            "source": "独立媒体 · Kyiv Post",
+            "published": "2027-01-01T08:11:45+00:00",
+            "title_zh": "分析人士称，俄罗斯2026年将对乌克兰的弹道导弹袭击次数增加一倍",
+            "summary_zh": "分析人士称，俄罗斯2026年将对乌克兰的弹道导弹袭击次数增加一倍"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0fe12a74277b0f26ef16",
+      "title": "地方加碼生育津貼 嘉縣3萬、高雄5萬、竹市6萬",
+      "summary": "不少縣市加碼育兒福利，高市府針對育兒部份推出加碼福利，生育津貼從3萬元，增加到5萬元，另外，嘉義縣、新竹市也分別調高到3萬元及6萬元。對於政府加碼補助，大多數家長認為有幫助，但也坦言養育孩子成本太高，光靠補助恐怕難以提高生育意願。",
+      "url": "https://news.pts.org.tw/article/842792",
+      "source": "台湾公视新闻",
+      "category": "中国",
+      "published": "2027-01-02T05:44:16+00:00",
+      "image": "/images/daily/2027-01-02-58887e2aa9a44a23.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "列表:2027年1月,在菲律宾各省,市,镇设立特殊非工作日.",
-      "summary_zh": "以下是总统宣布的2027年1月各地特别非工作日。",
+      "region": "中国",
+      "title_zh": "地方加碼生育津貼 嘉縣3萬、高雄5萬、竹市6萬",
+      "summary_zh": "不少縣市加碼育兒福利，高市府針對育兒部份推出加碼福利，生育津貼從3萬元，增加到5萬元，另外，嘉義縣、新竹市也分別調高到3萬元及6萬元。對於政府加碼補助，大多數家長認為有幫助，但也坦言養育孩子成本太高，光靠補助恐怕難以提高生育意願。",
       "coverage": []
     },
     {
-      "id": "2fd5e70a62d11709a791",
-      "title": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
-      "summary": "GILGIT/MUZAF­F­ARABAD: Landslides and avalanches blocked the Karakoram Highway (KKH) again on Friday, leaving large numbers of tourists and local passengers stranded in Gilgit-Baltistan, as authorities there and in Azad Jammu and Kashmir (AJK) war­ned against unnecessary travel ahead of more snowfall. GB police said the KKH, which had reopened on Thursday, was blocked at Tatapani in Diamer and near Hassanabad in Hunza. Travellers, including women, children",
-      "url": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
-      "source": "Dawn Pakistan",
-      "category": "亚洲",
-      "published": "2027-01-02T03:17:25+00:00",
-      "image": "/images/daily/2027-01-02-051bfcddd972812e.webp",
+      "id": "8b9aa7e8c2c0a399a0d1",
+      "title": "A new state-funded film in Russia is a hit with Putin but even state media says it sanitizes history",
+      "summary": "The Western box office may have been dominated by the “Dunesday” phenomenon in recent weeks, but in Russia a film about the country’s first emperor with blatant echoes of the war in Ukraine has been pulling in the crowds. Yet even state media says it sanitizes history. The state-funded film, titled …",
+      "url": "https://www.cnn.com/2027/01/02/europe/russia-peter-the-great-movie-intl?cid=external-feeds_iluminar_flipboard",
+      "source": "CNN via Flipboard",
+      "category": "全球",
+      "published": "2027-01-02T05:01:20+00:00",
+      "image": "/images/daily/2027-01-02-0217d87400d47bfb.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "KKH再度封锁, 因为更多大雪预测, GB, AJK",
-      "summary_zh": "GILGIT/MUZAF'F'ARABAD:星期五,山崩和雪崩再次封锁了卡拉科拉姆高速公路(KKH),使大批游客和当地乘客滞留在吉尔吉特-巴尔蒂斯坦,因为那里和阿扎德查谟和克什米尔(AJK)的当局在更多的降雪之前就与不必要的旅行开战。GB警方表示,星期四重新开放的KKH在迪亚默的Tatapani和洪扎的Hassanabad附近被封锁.游民,包括妇女、儿童",
-      "image_original": "https://i.dawn.com/large/2027/01/020344589d88cb1.webp",
+      "topic": "安全",
+      "region_confidence": "标题地点关键词（启发式）",
+      "region": "欧洲",
+      "title_zh": "俄罗斯一部由国家资助的新电影受到普京的欢迎，但就连官方媒体也表示它抹杀了历史",
+      "summary_zh": "最近几周，西方票房可能一直被“沙丘日”现象所主导，但在俄罗斯，一部关于该国第一位皇帝的电影与乌克兰战争公然相呼应，吸引了观众。然而，就连官方媒体也表示，它对历史进行了净化。这部国家资助的电影，名为……",
+      "image_original": "https://ic-cdn.flipboard.com/cnn.com/8c99075c9b8613e893651bd9fd663d18002a0056/_large.jpeg",
       "coverage": []
     },
     {
-      "id": "e60dbb6961ead1885fdb",
-      "title": "Comelec: Sara Duterte can file COC for 2028, but conviction stands",
-      "summary": "Commission on Elections (Comelec) Chairman George Garcia said former vice president Sara Duterte--or anyone else, for that matter--can file a certificate of candidacy (COC) for the 2028 elections, but this does not automatically mean that she is allowed to run for public office.",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1014356/comelec-sara-duterte-can-file-coc-for-2028-but-conviction-stands/story/",
-      "source": "GMA News Philippines",
-      "category": "亚洲",
-      "published": "2027-01-02T03:13:23+00:00",
-      "image": "/images/daily/2027-01-02-0e5266104fe44759.webp",
+      "id": "dda58b58e3ab05ba087c",
+      "title": "Google TPU 加速追趕 NVIDIA，單季 AI 晶片出貨算力占比首破 25%",
+      "summary": "Google 自研 AI 晶片 TPU 的新增算力占比首度突破 25%，與 NVIDIA 的差距持續縮小。不過，即使 NVIDIA 的占比下滑，其新增算力仍季增 16.8%，Google 則大增 74.1%，顯示出整體 AI 算力需求仍在快速擴張。",
+      "url": "https://www.inside.com.tw/article/43307-google-tpu-nvidia-ai-compute-market-share-2026",
+      "source": "台湾科技 · Inside",
+      "category": "中国",
+      "published": "2027-01-02T04:57:00+00:00",
+      "image": "/images/daily/2027-01-02-73586aab5b24bb72.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
+      "topic": "科技",
       "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "菲律宾选举委员会：萨拉·杜特尔特可提交2028年参选资格文件，但定罪判决仍有效",
-      "summary_zh": "选举委员会主席乔治·加西亚说,前副总统萨拉·杜特尔特(Sara Duterte)或任何其他人,因为此事——可以提交2028年选举的候选人资格证书(COC),但这并不自动意味着她被允许竞选公职。",
-      "image_original": "https://images.gmanews.tv/webpics/2026/12/Sara_Duterte_in_The_Hague_2026_12_30_06_55_35.jpg",
+      "region": "中国",
+      "title_zh": "Google TPU 加速追趕 英伟达，單季 AI 晶片出貨算力占比首破 25%",
+      "summary_zh": "Google 自研 AI 晶片 TPU 的新增算力占比首度突破 25%，與 英伟达 的差距持續縮小。不過，即使 英伟达 的占比下滑，其新增算力仍季增 16.8%，Google 則大增 74.1%，顯示出整體 AI 算力需求仍在快速擴張。",
+      "image_original": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2027/01/86ae467c-5032-4afc-b73a-05b0801a93c5.webp",
       "coverage": []
     },
     {
@@ -1068,25 +1253,6 @@
       "region": "中国",
       "title_zh": "專營巴士票價調整明日生效 陳美寶鼓勵營辦商推出更多優惠措施",
       "summary_zh": "新一輪專營巴士票價調整明日生效，運輸及物流局局長陳美寶表示，加價的決定從不容易，政府在審批專營巴士加價申請時，一直審慎平衡乘客負擔能力、營辦商的財務可持續性，以及維持和提升服務質素的需要。 陳美寶在網誌表示，為減輕加價對乘客的影響，會繼續推動巴士營辦商提供更多票價優惠，專營巴士營辦商亦會繼續提升候車設施和車隊，並開拓更多收入來源。當局會與公共交通營辦商保持緊密溝通，鼓勵業界善用科技、提升營運效率，並推出更多切合乘客需要的優惠措施。 另外，陳美寶在本周初與運輸署、土木工程拓展署及建築署人員，一同實地視察古洞北及馬鞍山市中心兩個公共運輸交匯處。她說，北部都會區發展正全速推進，不單是未來發展的新引擎，更是實踐嶄新城市規劃及智慧出行理念的重要舞台。上月20日啟用的古洞北公共運輸交匯處，鄰近預計今年啟用的港鐵古洞站，配合區內首批房屋項目即將入伙，提前為居民提供公共交通配套。 至於啟用逾30年的馬鞍山市中心公共交通總站，正逐步推進第二期改善工程。陳美寶說，第一期升級工程經已完成，包括將傳統並排式巴士停車灣改為鋸齒式設計",
-      "coverage": []
-    },
-    {
-      "id": "6ec283347ebeb2b335d3",
-      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "category": "亚洲",
-      "published": "2027-01-02T02:33:52+00:00",
-      "image": "/images/daily/2027-01-02-dd0d13d74a930e8c.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "亚洲",
-      "title_zh": "缅甸在新年与Rain合作,这是自政变以来最大的K-pop行动",
-      "summary_zh": "由于缅甸政府多年来基本上一直被避而不谈,",
-      "image_original": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
       "coverage": []
     },
     {
@@ -1114,30 +1280,11 @@
             "url": "https://www.straitstimes.com/asia/taiwan-vice-president-made-rare-visit-to-austria-senior-official",
             "source": "The Straits Times Asia",
             "published": "2027-01-02T01:32:37+00:00",
-            "title_zh": "台湾副总统很少访问奥地利,",
-            "summary_zh": ""
+            "title_zh": "官员称台湾副总统罕见访问奥地利",
+            "summary_zh": "官员称台湾副总统罕见访问奥地利"
           }
         }
       ]
-    },
-    {
-      "id": "5ff99c51223d5fa10c85",
-      "title": "Tarique sends New Year wishes to Trump, Xi and other world leaders, hopes for stronger ties",
-      "summary": "Prime Minister Tarique Rahman conveyed his greetings and best wishes through separate messages posted on his official X (formerly Twitter) account last night.",
-      "url": "https://www.tbsnews.net/foreign-policy/tarique-sends-new-year-wishes-trump-xi-and-other-world-leaders-hopes-stronger-ties",
-      "source": "The Business Standard Bangladesh",
-      "category": "亚洲",
-      "published": "2027-01-02T02:05:00+00:00",
-      "image": "/images/daily/2027-01-02-3e6fb894f852219f.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "塔里克向特朗普,习近平和其他世界领导人发了新年祝愿,希望他们加强联系.",
-      "summary_zh": "总理塔里克·拉赫曼昨晚在官方X(前Twitter)账户上分别留言,表达他的问候和最良好的祝愿。",
-      "image_original": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/08/15/6b8a0530-5bd3-4bda-a951-5daa99fc6fc7.jpg",
-      "coverage": []
     },
     {
       "id": "545d11511d782827369d",
@@ -1159,125 +1306,70 @@
       "coverage": []
     },
     {
-      "id": "5a58ec80df25e35f9b53",
-      "title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
-      "summary": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies. After spending much of the past two years with limited influence under a Republican-controlled Congress, Democrats are preparing to use their n",
-      "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
-      "source": "能源 · Oilprice",
-      "category": "全球",
-      "published": "2027-01-01T22:00:00+00:00",
-      "image": "/images/daily/2027-01-02-53c44d67506defd9.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "地区未确定",
-      "region": "其他",
-      "title_zh": "民主党人准备挑战特朗普对美国外交政策的掌控",
-      "summary_zh": "当第 120 届美国国会于 1 月 3 日宣誓就职时，民主党将控制参众两院，获得数十年来最大的众议院多数席位以及自 2009 年以来最大的参议院多数席位，为华盛顿围绕唐纳德·特朗普总统的外交和国防政策日益激烈的辩论开辟一条新战线。在过去两年的大部分时间里，民主党在共和党控制的国会的影响力有限，现在正准备利用他们的力量",
-      "coverage": []
-    },
-    {
-      "id": "0fd00a0cfdef1ec634d6",
-      "title": "Air quality hits emergency levels on New Year",
-      "summary": "The country reached “emergency” levels of air quality on the first day of 2027, according to the Department of Environment and Natural Resources.",
-      "url": "https://www.philstar.com/headlines/2027/01/02/2580438/air-quality-hits-emergency-levels-new-year",
-      "source": "菲律宾 Philstar",
+      "id": "6ebcc4ee1fc2e6a3e14f",
+      "title": "China’s fit-again Zheng has ‘big expectations’ for 2027",
+      "summary": "Zheng Qinwen returned to form late last year after elbow surgery sidelined her for nearly eight months, winning the China Open following a US Open quarter-final run.",
+      "url": "https://www.freemalaysiatoday.com/category/sports/2027/01/02/china-s-fit-again-zheng-has-big-expectations-for-2027",
+      "source": "马来西亚 Free Malaysia Today",
       "category": "亚洲",
-      "published": "2027-01-01T16:00:00+00:00",
-      "image": "/images/daily/2027-01-02-9abfad612175b29c.webp",
-      "score": 6.6,
-      "reason": "重大公共事件；规则优先级估计，非事实可信度评级",
-      "topic": "科学",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "亚洲",
-      "title_zh": "新年空气质量达到紧急水平",
-      "summary_zh": "据环境和自然资源部称，2027 年第一天，该国空气质量达到“紧急”水平。",
-      "coverage": []
-    },
-    {
-      "id": "4fd5f630519be943885d",
-      "title": "为防非洲猪瘟传染 今年元旦起台湾禁用厨馀养猪",
-      "summary": "台湾的台中去年爆发首例非洲猪瘟案例后，政府逐步让厨馀养猪退场，并将于2027年年元旦起全面禁止厨馀养猪，如果违规使用厨馀首次最高可裁罚100万元台币。",
-      "url": "https://www.rfi.fr/cn/%E7%94%9F%E6%80%81/20270101-%E4%B8%BA%E9%98%B2%E9%9D%9E%E6%B4%B2%E7%8C%AA%E7%98%9F%E4%BC%A0%E6%9F%93-%E4%BB%8A%E5%B9%B4%E5%85%83%E6%97%A6%E8%B5%B7%E5%8F%B0%E6%B9%BE%E7%A6%81%E7%94%A8%E5%8E%A8%E9%A6%80%E5%85%BB%E7%8C%AA",
-      "source": "RFI 中文",
-      "category": "全球",
-      "published": "2027-01-01T21:46:32+00:00",
-      "image": "/images/daily/2027-01-02-58da91d59baf66a4.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中国",
-      "title_zh": "为防非洲猪瘟传染 今年元旦起台湾禁用厨馀养猪",
-      "summary_zh": "台湾的台中去年爆发首例非洲猪瘟案例后，政府逐步让厨馀养猪退场，并将于2027年年元旦起全面禁止厨馀养猪，如果违规使用厨馀首次最高可裁罚100万元台币。",
-      "image_original": "https://s.rfi.fr/media/display/13532ed2-712f-11ec-ad0d-005056bf30b7/w:1024/p:16x9/twtwtw.png",
-      "coverage": []
-    },
-    {
-      "id": "5e47dca86b845796280b",
-      "title": "中国称将反制美国汽车禁令 措施“适时公布”",
-      "summary": "中国商务部周五说，美国禁止中国汽车的法案“性质极其恶劣”，将“坚决采取反制措施”，但没有透露内容。特朗普在跨年夜则说，美中关系“非常好”。汽车之外，芯片法案也在引发争端，中美贸易休战面临考验。",
-      "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-rdf",
-      "source": "DW China",
-      "category": "中国",
-      "published": "2027-01-01T14:55:00+00:00",
-      "image": "",
-      "score": 6.4,
-      "reason": "公共政策或产业影响；公共利益相关；规则优先级估计，非事实可信度评级",
-      "topic": "商业",
-      "region_confidence": "标题地点关键词（启发式）",
-      "region": "中国",
-      "title_zh": "中国称将反制美国汽车禁令 措施“适时公布”",
-      "summary_zh": "中国商务部周五说，美国禁止中国汽车的法案“性质极其恶劣”，将“坚决采取反制措施”，但没有透露内容。特朗普在跨年夜则说，美中关系“非常好”。汽车之外，芯片法案也在引发争端，中美贸易休战面临考验。",
-      "coverage": []
-    },
-    {
-      "id": "d73ead38a190f5016959",
-      "title": "印屬喀什米爾雪崩村莊遭埋 釀65死、多人失蹤",
-      "summary": "印屬喀什米爾接連發生雪崩，除了有旅客受困，更傳出一處村莊慘遭掩埋，已知至少造成65人死亡，還有多人失蹤。目前大雪阻礙直升機救援，當局正積極剷雪搶通道路，希望趕快救出受困民眾。但有人譴責政府動作太慢。另外在美國洛杉磯，因為遭到冬季風暴侵襲，除了跨年晚會被迫取消，已經有100多年歷史的「元旦玫瑰花車遊行」首度因為惡劣天氣而宣布延期。",
-      "url": "https://news.pts.org.tw/article/842766",
-      "source": "台湾公视新闻",
-      "category": "中国",
-      "published": "2027-01-01T13:10:16+00:00",
-      "image": "/images/daily/2027-01-02-a43d8651140ea6bd.webp",
-      "score": 5.9,
-      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
-      "topic": "政治",
-      "region_confidence": "来源栏目推断（低置信度）",
-      "region": "中国",
-      "title_zh": "印屬喀什米爾雪崩村莊遭埋 釀65死、多人失蹤",
-      "summary_zh": "印屬喀什米爾接連發生雪崩，除了有旅客受困，更傳出一處村莊慘遭掩埋，已知至少造成65人死亡，還有多人失蹤。目前大雪阻礙直升機救援，當局正積極剷雪搶通道路，希望趕快救出受困民眾。但有人譴責政府動作太慢。另外在美國洛杉磯，因為遭到冬季風暴侵襲，除了跨年晚會被迫取消，已經有100多年歷史的「元旦玫瑰花車遊行」首度因為惡劣天氣而宣布延期。",
-      "coverage": []
-    },
-    {
-      "id": "36d3385168213c19ea04",
-      "title": "China threatens countermeasures after Trump signs car import ban",
-      "summary": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for the Chinese Commerce Ministry slammed the new measure as an example of unilateralism and protectionism, arguing it violates the fundamental principles of the World Trade Organization. China plans…",
-      "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
-      "source": "美国 The Hill",
-      "category": "美洲",
-      "published": "2027-01-01T20:08:26+00:00",
-      "image": "/images/daily/2027-01-02-eddc3023ab585594.webp",
+      "published": "2027-01-02T07:06:38+00:00",
+      "image": "/images/daily/2027-01-02-8b1769b1b23a1fd4.webp",
       "score": 5.0,
       "reason": "常规新闻；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "title_zh": "特朗普签署汽车进口禁令后中国威胁采取反制措施",
-      "summary_zh": "中国周五威胁要对美国一项新法律采取反制措施，该法律禁止进口、制造和销售中国汽车15年。中国商务部发言人批评这一新措施是单边主义和保护主义的典范，称其违反了世界贸易组织的基本原则。中国计划...",
-      "image_original": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6ab555623d6542.71130144-e1798833553791.jpeg?w=900",
+      "title_zh": "中国康复者郑对2027年抱有“远大期望”",
+      "summary_zh": "郑沁文在肘部手术休战近八个月后于去年年底恢复状态，继美网四分之一决赛后又夺得中国公开赛冠军。",
+      "image_original": "https://media.freemalaysiatoday.com/v3/2026/09/ec837bc8-0b59-430b-9410-8e9230e368e4-EPA-Images-Zheng-Qinwen.webp",
+      "coverage": []
+    },
+    {
+      "id": "70544ba3afe8b6865719",
+      "title": "After a year of announcements, stablecoins face a volume test",
+      "summary": "After a year of announcements, stablecoins face a volume test ai_editor Wed, 23 Dec 2026 - 17:00",
+      "url": "https://thefintechtimes.com/payments/after-year-announcements-stablecoins-face-volume-test",
+      "source": "金融科技 · The Fintech Times",
+      "category": "商业经济",
+      "published": "2027-01-01T16:02:02+00:00",
+      "image": "",
+      "score": 5.9,
+      "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
+      "topic": "科技",
+      "region_confidence": "地区未确定",
+      "region": "其他",
+      "title_zh": "发布一年后，稳定币面临交易量考验",
+      "summary_zh": "ai_editor 2026 年 12 月 23 日星期三 - 17:00",
+      "coverage": []
+    },
+    {
+      "id": "e0c57be42c5780b18c70",
+      "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+      "summary": "The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to…",
+      "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+      "source": "印度创投 · Inc42",
+      "category": "商业经济",
+      "published": "2027-01-01T15:28:42+00:00",
+      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/ftr-40.jpg",
+      "score": 5.0,
+      "reason": "常规新闻；规则优先级估计，非事实可信度评级",
+      "topic": "商业",
+      "region_confidence": "地区未确定",
+      "region": "其他",
+      "title_zh": "NPCI 延长 UPI 市场份额上限截止日期，12 月交易量创历史新高 2,585 Cr",
+      "summary_zh": "印度国家支付公司 (NPCI) 已给现有第三方 UPI 应用程序再延长一年时间，直至 2027 年 12 月 31 日……",
       "coverage": []
     }
   ],
-  "last_refresh": "2027-01-02T03:29:17.995780+00:00",
-  "last_success": "2027-01-02T03:29:17.995780+00:00",
-  "total_candidates": 6578,
-  "deduplicated_candidates": 2571,
+  "last_refresh": "2027-01-02T08:02:53.593637+00:00",
+  "last_success": "2027-01-02T08:02:53.593637+00:00",
+  "total_candidates": 6683,
+  "deduplicated_candidates": 2561,
   "published_count": 50,
   "translated_count": 50,
-  "translation_characters": 19502,
+  "translation_characters": 9926,
   "translation_errors": [],
-  "source_count": 45,
+  "source_count": 49,
   "region_counts": {
     "中国": 10,
     "亚洲": 10,
@@ -1288,49 +1380,57 @@
     "其他": 2
   },
   "deduplication_stats": {
-    "same_url": 86,
-    "same_title": 77,
-    "same_event_similarity": 40,
-    "same_event_tokens": 55
+    "same_url": 91,
+    "same_event_tokens": 56,
+    "same_title": 73,
+    "same_event_similarity": 52
   },
   "quality_version": "editorial-rules-v1",
   "mode": "RSS 自动采集 + Argos 离线中文翻译",
   "scoring": "可解释的公共事件优先级规则，非事实可信度评级；不使用付费 AI",
   "feed_errors": [
+    "Dawn Pakistan: HTTPError: HTTP Error 403: Forbidden",
+    "Bangkok Post: HTTPError: HTTP Error 451: ",
     "Premium Times Nigeria: ParseError: mismatched tag: line 37, column 2",
     "The Times of Israel: HTTPError: HTTP Error 403: Forbidden",
     "36氪: ParseError: not well-formed (invalid token): line 10, column 168",
-    "Rest of World: HTTPError: HTTP Error 429: Too Many Requests",
     "Business Daily Africa: HTTPError: HTTP Error 404: Not Found",
-    "Arab News: HTTPError: HTTP Error 403: Forbidden",
-    "The Indian Express: HTTPError: HTTP Error 403: Forbidden",
     "The New Arab: HTTPError: HTTP Error 403: Forbidden",
     "Buenos Aires Times: HTTPError: HTTP Error 504: Gateway Timeout",
+    "The Local Europe: HTTPError: HTTP Error 403: Forbidden",
     "Politico Europe: HTTPError: HTTP Error 403: Forbidden",
+    "Colombia Reports: URLError: <urlopen error timed out>",
     "MIT Technology Review: ParseError: not well-formed (invalid token): line 262, column 245",
-    "印度快报·商业: HTTPError: HTTP Error 403: Forbidden",
+    "The Local Sweden: HTTPError: HTTP Error 403: Forbidden",
     "+972 Magazine: HTTPError: HTTP Error 403: Forbidden",
+    "香港獨立媒體: HTTPError: HTTP Error 403: Forbidden",
     "Scroll.in: ParseError: junk after document element: line 1020, column 0",
     "The Japan News: ParseError: no element found: line 1, column 0",
     "Daily News Tanzania: HTTPError: HTTP Error 500: Internal Server Error",
     "Sixth Tone 第六声: ValueError: No usable articles",
     "肯尼亚 The Elephant: ParseError: mismatched tag: line 37, column 61",
+    "NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
+    "IPS 国际新闻社: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)>",
     "Japan Today: HTTPError: HTTP Error 403: Forbidden",
     "澳大利亚 ABC 国际: HTTPError: HTTP Error 404: Not Found",
     "国际货币基金组织博客: HTTPError: HTTP Error 403: Forbidden",
     "Eurasianet 中亚观察: HTTPError: HTTP Error 404: Not Found",
     "East Asia Forum: HTTPError: HTTP Error 403: Forbidden",
     "The Korea Herald: ValueError: No usable articles",
-    "印度 The News Minute: ValueError: No usable articles",
+    "菲律宾 MindaNews: ParseError: mismatched tag: line 93, column 2",
     "非洲科技 Techpoint Africa: HTTPError: HTTP Error 403: Forbidden",
-    "尼日利亚调查媒体 FIJ: HTTPError: HTTP Error 404: Not Found",
+    "尼日利亚调查媒体 FIJ: ParseError: mismatched tag: line 93, column 2",
     "南非 GroundUp: ParseError: mismatched tag: line 4347, column 14",
     "智利 Chile Today: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "欧洲调查媒体 EUobserver: HTTPError: HTTP Error 410: Gone",
     "英国调查新闻局: HTTPError: HTTP Error 404: Not Found",
     "耶鲁环境 360: HTTPError: HTTP Error 404: Not Found",
-    "菲律宾 · Bulatlat: ParseError: mismatched tag: line 37, column 123"
+    "柬埔寨 · CamboJA: ParseError: mismatched tag: line 93, column 2",
+    "菲律宾 · Bulatlat: ParseError: mismatched tag: line 37, column 123",
+    "北欧 · Iceland Review: ParseError: not well-formed (invalid token): line 1, column 119",
+    "美国消费者金融保护局 CFPB: HTTPError: HTTP Error 403: Forbidden",
+    "曼谷邮报 · 商业: HTTPError: HTTP Error 451: "
   ],
-  "configured_feeds": 328,
-  "successful_feeds": 295
+  "configured_feeds": 341,
+  "successful_feeds": 300
 }
