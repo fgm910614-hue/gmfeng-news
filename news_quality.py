@@ -52,7 +52,11 @@ def region_for(item):
  if category in REGIONS:return category,'来源栏目推断（低置信度）'
  return '其他','地区未确定'
 
+from editorial_checks import music, phase
+
 def topic_for(item):
+ if music(item['title']):return '娱乐'
+ if phase(item['title'])=='strike':return '政治' 
  if item.get('category') == '娱乐' or re.search(r'\b(?:box office|film festival|grammys?|oscars?|cinema|concert tour|music awards|film premiere)\b|票房|電影節|电影节|演唱會|演唱会|金馬獎|金马奖|金曲獎|金曲奖', str(item.get('title') or ''), re.I):
   return '娱乐'
  text=str(item.get('title') or '')+' '+str(item.get('summary') or '')[:180]
@@ -104,6 +108,12 @@ def editorial_score(item,now=None):
  if not summary:score-=0.3
  if re.search(r'(?i)\b(?:opinion|editorial|review|horoscope|celebrity gossip|live blog)\b|星座|娱乐八卦|评论文章',title):score-=1.1;reasons.append('观点或轻资讯降权')
  # Avoid equating a publisher, geography, or repeated keywords with importance.
+ if music(title):
+  score=min(score,6.2);reasons=['文娱人物讣闻']
+ elif phase(title)=='strike':
+  score=max(score,9.3);reasons.append('已报道军事行动')
+ elif phase(title)=='preview':
+  score=min(score,7.8);reasons.append('行动尚未确定')
  score=max(0,min(9.5,round(score,1)))
  return score,('；'.join(reasons) if reasons else '常规新闻')+'；规则优先级估计，非事实可信度评级'
 

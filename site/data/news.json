@@ -9,13 +9,13 @@
       "category": "商业经济",
       "published": "2027-01-02T01:47:44+00:00",
       "image": "/images/daily/2027-01-02-0d31e61df5707c11.webp",
-      "score": 9.0,
-      "reason": "公共政策或产业影响；公共利益相关；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "score": 9.3,
+      "reason": "公共政策或产业影响；公共利益相关；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "特朗普说美国对伊朗发动空袭",
-      "summary_zh": "如果美国政权以区域能源资产为目标进行报复,",
+      "title_zh": "特朗普称美国已对伊朗发动空袭",
+      "summary_zh": "特朗普警告伊朗，如果伊朗袭击该地区的能源设施作为报复，美国将摧毁伊朗的基础设施。",
       "coverage": []
     },
     {
@@ -27,13 +27,13 @@
       "category": "亚洲",
       "published": "2027-01-02T00:16:00+00:00",
       "image": "/images/daily/2027-01-02-5f35ab5d8d6613fb.webp",
-      "score": 9.0,
-      "reason": "公共政策或产业影响；公共利益相关；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "score": 9.3,
+      "reason": "公共政策或产业影响；公共利益相关；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "美国,以色列对伊朗发动了新的空袭,经过几个月的战斗休战。",
-      "summary_zh": "美国总统唐纳德·特朗普警告说,如果伊朗袭击区域能源目标,伊朗的能源基础设施和经济将会被消灭.",
+      "title_zh": "战事沉寂数月后，美以再次对伊朗发动空袭",
+      "summary_zh": "特朗普警告称，若伊朗袭击地区能源目标，伊朗的能源基础设施和经济将遭到毁灭性打击。",
       "image_original": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/9b27852c-donald-trump-1.jpg",
       "coverage": [
         {
@@ -43,7 +43,7 @@
             "url": "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
             "source": "Rappler Philippines",
             "published": "2027-01-02T01:22:14+00:00",
-            "title_zh": "美国,以色列对伊朗发动了新的空袭,经过几个月的战斗休战。",
+            "title_zh": "战事沉寂数月后，美以再次对伊朗发动空袭",
             "summary_zh": ""
           }
         },
@@ -54,7 +54,7 @@
             "url": "https://e.vnexpress.net/news/news/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-5162737.html",
             "source": "VnExpress Vietnam",
             "published": "2027-01-02T00:15:56+00:00",
-            "title_zh": "美国,以色列对伊朗发动了新的空袭,经过几个月的战斗休战。",
+            "title_zh": "战事沉寂数月后，美以再次对伊朗发动空袭",
             "summary_zh": ""
           }
         },
@@ -65,7 +65,7 @@
             "url": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/",
             "source": "GMA News Philippines",
             "published": "2027-01-01T23:50:51+00:00",
-            "title_zh": "美国,以色列对伊朗发动了新的空袭,经过几个月的战斗休战。",
+            "title_zh": "战事沉寂数月后，美以再次对伊朗发动空袭",
             "summary_zh": ""
           }
         }
@@ -80,13 +80,13 @@
       "category": "全球",
       "published": "2027-01-02T03:07:01+00:00",
       "image": "/images/daily/2027-01-02-67f0bc414467d2c4.webp",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "score": 9.3,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "美国,以色列针对伊朗最高领导人发动空袭.",
-      "summary_zh": "马什哈德和德黑兰的罢工是在特朗普总统说伊朗\"行为不当\"之后发生的,他正在考虑进一步的军事行动.",
+      "title_zh": "美以空袭伊朗，目标包括伊朗最高领袖",
+      "summary_zh": "此次空袭涉及马什哈德和德黑兰。此前特朗普称伊朗“行为不当”，并表示正在考虑进一步行动。",
       "coverage": []
     },
     {
@@ -98,13 +98,13 @@
       "category": "全球",
       "published": "2027-01-02T02:14:50+00:00",
       "image": "/images/daily/2027-01-02-d55fc655163a82be.webp",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
+      "score": 9.3,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "美国和以色列发动空袭伊朗 特朗普再次挑起冲突",
-      "summary_zh": "美国总统宣布“导弹、空中和无人驾驶飞机攻击”伊朗报导德黑兰和马什哈德中东危机的爆炸现场。 美国和以色列星期六早上对伊朗发动了新的空袭行动,在长达10个月的冲突中恢复了重大军事行动,并促使德黑兰向以色列发射大量导弹。唐纳德·特朗普确认社交媒体新攻势.继续读...",
+      "title_zh": "美国和以色列空袭伊朗，特朗普重燃战火",
+      "summary_zh": "美国总统宣布发动导弹、空中和无人机袭击。伊朗方面报告称，德黑兰和马什哈德传出爆炸声。",
       "image_original": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=4193f78973679773446102f4e3f25319",
       "coverage": [
         {
@@ -147,12 +147,12 @@
       "category": "亚洲",
       "published": "2027-01-02T01:25:14+00:00",
       "image": "/images/daily/2027-01-02-3f76afd9243e3c4c.webp",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "score": 9.3,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "美国、以色列恢复对伊朗的大规模空袭",
+      "title_zh": "美以恢复对伊朗的大规模空袭",
       "summary_zh": "[政治]:美国和以色列恢复了对伊朗的大规模空袭,与美国一起进行.唐纳德·特朗普总统正式确认美国当地时间星期五恢复军事行动.福克斯新闻援引多位美国官员的说法,报道称特朗普已经下令对.[更多.]重新采取军事行动.",
       "image_original": "https://worldimg.kbs.co.kr/src/images/news/202609/260926060507_60_k.jpg",
       "coverage": []
@@ -171,7 +171,7 @@
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "哥伦比亚空袭武装组织 歼灭31",
+      "title_zh": "哥伦比亚空袭武装组织，造成31人死亡",
       "summary_zh": "哥伦比亚总统表示,在黎明前空袭拉瓜吉拉贩毒团伙,元旦31人遇难,两人被俘. 哥伦比亚空袭武装组织杀31事件后,",
       "coverage": []
     },
@@ -184,13 +184,13 @@
       "category": "全球",
       "published": "2027-01-02T00:00:00+00:00",
       "image": "/images/daily/2027-01-02-06a7ad557fd6258d.webp",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "安全",
+      "score": 9.3,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "伊朗战争现场直播:美国,以色列发动空袭,以震撼伊朗.",
-      "summary_zh": "美以双方对伊朗发动空袭,成为包括德黑兰在内的全国爆炸性岩石城市.",
+      "title_zh": "伊朗战事实时更新：美以发动空袭，伊朗多地传出爆炸声",
+      "summary_zh": "美国和以色列对伊朗发动空袭，包括德黑兰在内的多座城市传出爆炸声。",
       "coverage": []
     },
     {
@@ -207,8 +207,8 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "也门Houthi经营的Al Masirah电视台表示, 在萨那以北的沙特空袭中,",
-      "summary_zh": "也门Houthi经营的Al Masirah电视台说, 星期五沙特空袭首都萨那北部水泥厂房屋, 造成11人死亡, 17人受伤。沙特政府媒体办公室没有立即回复征求意见的请求.路透社核实的Al Masirah录像显示,也门Amran遭到袭击后,尸体可见,人群聚集在严重受损的建筑物周围,并被拆卸。",
+      "title_zh": "也门胡塞武装运营的马西拉电视台称，沙特在萨那以北空袭致11人死亡",
+      "summary_zh": "据胡塞武装运营的马西拉电视台报道，沙特在萨那以北发动空袭，造成11人死亡、17人受伤。",
       "coverage": [
         {
           "direct": true,
@@ -217,7 +217,7 @@
             "url": "https://www.straitstimes.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-in-saudi-airstrike-north-of-sanaa",
             "source": "The Straits Times World",
             "published": "2027-01-01T18:44:56+00:00",
-            "title_zh": "也门Houthi经营的Al Masirah电视台表示, 在萨那以北的沙特空袭中,",
+            "title_zh": "也门胡塞武装运营的马西拉电视台称，沙特在萨那以北空袭致11人死亡",
             "summary_zh": ""
           }
         }
@@ -232,12 +232,12 @@
       "category": "欧洲",
       "published": "2027-01-01T23:17:58+00:00",
       "image": "/images/daily/2027-01-02-6f3e01a9b9b85ad1.webp",
-      "score": 8.5,
-      "reason": "重要公共或商业人物逝世报道；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
+      "score": 6.2,
+      "reason": "文娱人物讣闻；规则优先级估计，非事实可信度评级",
+      "topic": "娱乐",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "欧洲",
-      "title_zh": "洛斯·洛沃斯联合创始人Louie Perez73岁去世",
+      "title_zh": "Los Lobos 乐队联合创始人路易·佩雷斯去世，享年73岁",
       "summary_zh": "佩雷斯是乐队的主要作曲家之一.Los Lobos以\"La Bamba\"最为知名,这是墨西哥民歌的版本,该曲在20世纪80年代后期位居榜首,并赢得了乐队的国际星座.",
       "image_original": "https://img.lemde.fr/2027/01/01/304/0/3696/1848/644/322/60/0/7d56e14_ftp-1-xyiaspzy3cyx-d6b33a53afbd428b91f15d50b3eec618-0-6cc43f1dca0548ae9b2c8b85068d1122.jpg",
       "coverage": []
@@ -251,9 +251,9 @@
       "category": "亚洲",
       "published": "2027-01-01T21:35:14+00:00",
       "image": "/images/daily/2027-01-02-eedfd51ea9755897.webp",
-      "score": 8.5,
-      "reason": "重要公共或商业人物逝世报道；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
+      "score": 6.2,
+      "reason": "文娱人物讣闻；规则优先级估计，非事实可信度评级",
+      "topic": "娱乐",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
       "title_zh": "Los Lobos 联合创始人兼“La Bamba”歌曲作者 Louie Perez 去世，享年 73 岁",
@@ -287,7 +287,7 @@
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "总统表示, 哥伦比亚打击毒品恐怖分子时, 有29人死亡或受伤。",
+      "title_zh": "哥伦比亚总统称打击“毒品恐怖主义”目标造成29人死伤",
       "summary_zh": "哥伦比亚星期五上午轰炸了总统所称的“高价值战略毒品恐怖主义目标”,以回应全国各地武装团体的一系列致命袭击。 在拉瓜吉拉省的罢工中,阿贝拉尔多·德拉总统约29人丧生或受伤. .",
       "image_original": "https://ic-cdn.flipboard.com/cnn.com/e090de5d4df98d219d0ac4c87fbcc275a1672b8a/_large.jpeg",
       "coverage": []
@@ -301,8 +301,8 @@
       "category": "商业经济",
       "published": "2027-01-01T21:01:48+00:00",
       "image": "/images/daily/2027-01-02-e1399c1f8a8d8b72.webp",
-      "score": 8.5,
-      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
+      "score": 7.8,
+      "reason": "公共政策或产业影响；军事行动或外交关系重大变化；行动尚未确定；规则优先级估计，非事实可信度评级",
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
@@ -336,15 +336,16 @@
       "source": "The Straits Times World",
       "category": "全球",
       "published": "2027-01-01T22:36:05+00:00",
-      "image": "",
+      "image": "/images/daily/2027-01-02-fd102dc30bcdd118.webp",
       "score": 8.2,
       "reason": "公共政策或产业影响；公共利益相关；产业监管或宏观政策变化；规则优先级估计，非事实可信度评级",
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "title_zh": "美国芯片抑制中国 定成为法律,冒着贸易再度紧张的风险",
+      "title_zh": "美国对华芯片限制措施即将成为法律，贸易紧张局势或再升级",
       "summary_zh": "其影响将扩展到半导体工业。",
-      "coverage": []
+      "coverage": [],
+      "image_original": ""
     },
     {
       "id": "5d61222f47adca709c15",
@@ -360,7 +361,7 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "在古巴军用无人机设施内 遭到美国空袭",
+      "title_zh": "探访遭美国空袭的古巴军用无人机设施",
       "summary_zh": "哈瓦那——炸弹打洞穿水泥墙,有些地方微小缺失,菲德尔和劳尔·卡斯特罗的宣传海报被淡化,标上革命口号。 美国本周空袭哈瓦那的军事设施,",
       "image_original": "https://ic-cdn.flipboard.com/cnn.com/ae5099a15de10af5c6d7210bec74c9a00c347085/_large.jpeg",
       "coverage": [
@@ -428,15 +429,16 @@
       "source": "西班牙 · elDiario",
       "category": "欧洲",
       "published": "2027-01-01T23:27:20+00:00",
-      "image": "https://static.eldiario.es/clip/8252020b-0683-4e80-8ceb-c3d22f37bb7c_16-9-discover-aspect-ratio_default_1158964.jpg",
-      "score": 7.6,
-      "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
-      "topic": "综合",
+      "image": "/images/daily/2027-01-02-4e598c6861d644a9.webp",
+      "score": 9.3,
+      "reason": "军事行动或外交关系重大变化；已报道军事行动；规则优先级估计，非事实可信度评级",
+      "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中东非洲",
-      "title_zh": "以色列反伊兰联盟(EEUU)",
+      "title_zh": "美国和以色列对伊朗发动新一轮轰炸",
       "summary_zh": "Los ataques, Or dedenados por el Presidente de EUU, Donald Trump, supunen la reanudación de los ataques a gran escala y reavion una guerra costosa e impoular, y están siendos por Irán con bombardeos de cionades israelíes, Como Telav ANALISIS- De EU a Israel: la ley del más fuerte se apodera de la esfera internacional, por Jesús Núez Estados Unidos e Israelian han lanzado e es anbado unna randa randa randa de ataques an.洛斯阿塔克,奥尔德纳",
-      "coverage": []
+      "coverage": [],
+      "image_original": "https://static.eldiario.es/clip/8252020b-0683-4e80-8ceb-c3d22f37bb7c_16-9-discover-aspect-ratio_default_1158964.jpg"
     },
     {
       "id": "387c1492eb74e8b7d853",
@@ -452,7 +454,7 @@
       "topic": "综合",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "美洲",
-      "title_zh": "反内华达山脉自卫军(Conquistadoras de la Sierra)",
+      "title_zh": "德拉埃斯普列利亚称，哥伦比亚在拉瓜希拉空袭准军事组织，至少31名被其称为“毒品恐怖分子”的人员死亡",
       "summary_zh": "总统(Colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero)",
       "image_original": "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd",
       "coverage": []
@@ -484,15 +486,16 @@
       "source": "欧洲 Euronews 西语",
       "category": "全球",
       "published": "2027-01-01T21:22:45+00:00",
-      "image": "",
+      "image": "/images/daily/2027-01-02-1583c05003fdee9a.webp",
       "score": 7.6,
       "reason": "军事行动或外交关系重大变化；规则优先级估计，非事实可信度评级",
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "哥伦比亚：德拉埃斯普里埃拉下令对一个准军事组织进行爆炸，造成至少 29 人死亡",
+      "title_zh": "哥伦比亚：德拉埃斯普列利亚下令空袭准军事组织，至少29人死亡",
       "summary_zh": "哥伦比亚总统阿韦拉多·德拉埃斯普里埃拉宣布，在针对内华达山脉自卫队的军事行动中，初步死亡人数为 29 人。这起爆炸事件正值该国暴力事件激增之际。",
-      "coverage": []
+      "coverage": [],
+      "image_original": ""
     },
     {
       "id": "41777d9953e253f26e2a",
@@ -638,7 +641,7 @@
       "topic": "安全",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "古巴的无人驾驶飞机方案反映了其统治者不断演变的游击队",
+      "title_zh": "古巴无人机计划折射出其领导层游击战思维的变化",
       "summary_zh": "古巴官员和军事专家说,无人驾驶武器是对抗入侵的非对称战争理论的一部分。",
       "image_original": "https://images.wsj.net/im-32960944",
       "coverage": []
@@ -791,7 +794,7 @@
             "url": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam?cid=external-feeds_iluminar_flipboard",
             "source": "CNN via Flipboard",
             "published": "2027-01-02T00:41:56+00:00",
-            "title_zh": "在古巴军用无人机设施内 遭到美国空袭"
+            "title_zh": "探访遭美国空袭的古巴军用无人机设施"
           }
         },
         {
@@ -914,7 +917,7 @@
       "topic": "商业",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "美洲",
-      "title_zh": "古巴关键矿物在美国之后开始受到审查。击球",
+      "title_zh": "美国发动打击后，古巴关键矿产受到关注",
       "summary_zh": "美国对古巴的打击使得古巴-中国的关键矿物和能源贸易变得十分突出,成为分析家质疑古巴的钴和镍矿藏是否在川普政府打击哈瓦那一家海军造船厂和军事设施的决定中起了作用.美国总统特朗普在星期一罢工后说,他希望看到“一个理想的,自由的古巴,而这正是它的目的。 ”据报道,特朗普政府是S.",
       "coverage": []
     },
@@ -950,8 +953,8 @@
       "topic": "综合",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "欧洲",
-      "title_zh": "2026 年，俄罗斯对 Naftogaz 设施的袭击数量将增加一倍，达到 506 起",
-      "summary_zh": "乌克兰国家能源公司 Naftogaz 代理首席执行官 Serhii Fedorenko 表示，俄罗斯在 2026 年对乌克兰国家能源公司 Naftogaz 的设施进行了 506 次攻击，比 2025 年的 229 次增加了 121%。应急人员响应超过 4,000 次，为超过 105,000 个家庭恢复了天然气。 2026年，Naftogaz进口了21亿立方米天然气。其中近4亿立方米是通过波兰、立陶宛和希腊的液化天然气接收站进口的。",
+      "title_zh": "2026年俄罗斯对乌克兰国家石油天然气公司设施的袭击增至506次，较上年翻了一倍多",
+      "summary_zh": "据该公司代理首席执行官介绍，俄罗斯对公司设施的袭击从2025年的229次增至2026年的506次，增幅约121%。",
       "image_original": "https://static.kyivpost.com/storage/2026/11/10/cbca03838ac0cb810f87a3897cc306cc.png?w=640&q=90&f=jpg",
       "coverage": []
     },
@@ -982,7 +985,7 @@
       "source": "NZ Herald",
       "category": "大洋洲",
       "published": "2027-01-02T03:20:43+00:00",
-      "image": "https://www.nzherald.co.nz/resizer/v2/HH3DHNNJEFDMRLTBRGUE3HZH3A.jpg?auth=3fda8dddea6af5907f43979d92d3ae4e2627fd844ee07c62bbb24e3ac66bcd85&smart=true&width=300&height=300",
+      "image": "/images/daily/2027-01-02-a2d093ad388642b4.webp",
       "score": 5.9,
       "reason": "公共政策或产业影响；规则优先级估计，非事实可信度评级",
       "topic": "娱乐",
@@ -990,7 +993,8 @@
       "region": "大洋洲",
       "title_zh": "AI Film Festival 新西兰为AI制作的电影提供5000美元奖金.",
       "summary_zh": "电影在4月17日和18日争夺5000美元奖金.",
-      "coverage": []
+      "coverage": [],
+      "image_original": "https://www.nzherald.co.nz/resizer/v2/HH3DHNNJEFDMRLTBRGUE3HZH3A.jpg?auth=3fda8dddea6af5907f43979d92d3ae4e2627fd844ee07c62bbb24e3ac66bcd85&smart=true&width=300&height=300"
     },
     {
       "id": "17696f92e93729cd96dd",
@@ -1043,7 +1047,7 @@
       "topic": "政治",
       "region_confidence": "来源栏目推断（低置信度）",
       "region": "亚洲",
-      "title_zh": "Comelec:Sara Dutterte可以申请2028年COC,但判决维持原状",
+      "title_zh": "菲律宾选举委员会：萨拉·杜特尔特可提交2028年参选资格文件，但定罪判决仍有效",
       "summary_zh": "选举委员会主席乔治·加西亚说,前副总统萨拉·杜特尔特(Sara Duterte)或任何其他人,因为此事——可以提交2028年选举的候选人资格证书(COC),但这并不自动意味着她被允许竞选公职。",
       "image_original": "https://images.gmanews.tv/webpics/2026/12/Sara_Duterte_in_The_Hague_2026_12_30_06_55_35.jpg",
       "coverage": []
@@ -1099,7 +1103,7 @@
       "topic": "政治",
       "region_confidence": "标题地点关键词（启发式）",
       "region": "中国",
-      "title_zh": "台湾副总统很少访问奥地利",
+      "title_zh": "台湾地区副领导人罕见访问奥地利",
       "summary_zh": "副总统萧双基在外交部长林佳龙的陪同下,台湾高官到欧洲的一次罕见之旅.",
       "image_original": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582045.JPG",
       "coverage": [

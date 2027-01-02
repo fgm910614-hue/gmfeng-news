@@ -38,3 +38,17 @@ globalThis.fetch=async()=>new Response('<html>not an image</html>',{headers:{'Co
 globalThis.fetch=async()=>{throw new Error('Upstream unavailable')};const fallback=await get('https://s.france24.com/photo.jpg');assert.equal(fallback.status,302);assert.equal(fallback.headers.get('Location'),'https://s.france24.com/photo.jpg');
 }finally{globalThis.fetch=oldFetch;globalThis.caches=oldCaches;}
 console.log(`PASS: ${raw.length} reports → ${events.length} events; all source links retained; geography, score, title fallback, deployment assets and image boundary verified.`);
+
+const row=(title,i)=>({title,id:String(i),source:'Outlet '+i,url:'https://example.com/'+i,published:'2027-01-01T22:0'+i+':00Z'});
+const examples=buildEvents([
+ 'UK withdraws diplomats from Iran as fears rise of new US military strikes',
+ 'UK withdraws embassy staff from Iran as Trump weighs major military strikes',
+ 'U.S. and Israel launch major strikes against Iran',
+ 'US, Israel Resume Large-Scale Airstrikes on Iran',
+ 'Los Lobos co-founder Louie Perez dead at 73',
+ 'Los Lobos co-founder Louie Pérez dies aged 73'
+].map(row));
+assert.equal(examples.length,3);
+assert.ok(examples.every(x=>x.sources.length===2));
+assert.match(examples[0].original,/Resume/);
+assert.equal(examples.find(x=>x.original.includes('Lobos')).topic,'娱乐');

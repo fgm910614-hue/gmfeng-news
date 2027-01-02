@@ -66,6 +66,7 @@ def permitted_image(parsed):
         parsed.hostname == "storage.googleapis.com" and parsed.path.startswith("/fmt-media-ecb9/v3/")
         and ".." not in parsed.path and "%" not in parsed.path and "\\" not in parsed.path)
 
+ARTICLE_HOSTS.update({'es.euronews.com','www.dw.com','www.nzherald.co.nz','www.eldiario.es','www.chinanews.com.cn'})
 def article_thumbnail(article, directory, day):
     """Try share metadata, then article photos and video posters from known publishers, without redirects."""
     try:

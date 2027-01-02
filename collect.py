@@ -496,6 +496,11 @@ def main():
             report=entry["report"]
             if report.get("title_zh"):
                 report["title_zh"]=correct_names(report.get("title"), report["title_zh"])
+    from editorial_checks import review
+    for item in final_items:
+        review(item)
+        for entry in item.get("coverage", []):
+            review(entry["report"])
     save_json(payload)
 
     print()
