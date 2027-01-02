@@ -254,3 +254,15 @@ main .edition { position:relative; isolation:isolate }
   0% { box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 42%,transparent) }
   60%,100% { box-shadow:0 0 0 7px transparent }
 }
+
+/* GMFENG Spring Festival */
+body .topbar .mini-brand{color:#ab3021;white-space:nowrap}
+html[data-theme=dark] body .topbar .mini-brand{color:#ffda90}
+body .topbar .mini-brand::after{content:"";display:inline-block;width:.78em;height:1.25em;margin-left:.23em;vertical-align:-.28em;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2064%22%3E%3Cpath%20stroke%3D%22%23bb802f%22%20stroke-width%3D%222%22%20d%3D%22M20%200v60m-3-13v15m6-15v15%22/%3E%3Crect%20x%3D%2211%22%20y%3D%227%22%20width%3D%2218%22%20height%3D%2238%22%20rx%3D%222%22%20fill%3D%22%23db9d3e%22/%3E%3Crect%20x%3D%221%22%20y%3D%2211%22%20width%3D%2238%22%20height%3D%2230%22%20rx%3D%2214%22%20fill%3D%22%23ac1e14%22/%3E%3Cellipse%20cx%3D%2220%22%20cy%3D%2226%22%20rx%3D%2214%22%20ry%3D%2215%22%20fill%3D%22%23de3720%22%20stroke%3D%22%23f8b948%22/%3E%3Cellipse%20cx%3D%2220%22%20cy%3D%2226%22%20rx%3D%226%22%20ry%3D%2215%22%20fill%3D%22%23ed4930%22%20stroke%3D%22%23ffda86%22/%3E%3Cpath%20d%3D%22M12%2011h16M12%2041h16%22%20stroke%3D%22%23ffe199%22%20stroke-width%3D%222%22/%3E%3C/svg%3E") center/contain no-repeat;transform-origin:50% 0}
+@media(prefers-reduced-motion:no-preference){
+ body .topbar .mini-brand::after{animation:gm-lantern 6.4s ease-in-out infinite}
+}
+@keyframes gm-lantern{0%,100%{transform:rotate(10deg)}25%{transform:rotate(-9deg)}50%{transform:rotate(7deg)}75%{transform:rotate(-6deg)}}
+body .topbar{position:relative;border-bottom:1px solid #c4864277}
+body .topbar::after{content:"";pointer-events:none;position:absolute;bottom:-9px;left:50%;transform:translateX(-50%);width:116px;height:17px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2042%2030%22%3E%3Cg%20transform%3D%22translate(21%2015)%22%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225%22%20ry%3D%226%22%20fill%3D%22%23ce402c%22%20transform%3D%22rotate(0)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225%22%20ry%3D%226%22%20fill%3D%22%23ce402c%22%20transform%3D%22rotate(72)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225%22%20ry%3D%226%22%20fill%3D%22%23ce402c%22%20transform%3D%22rotate(144)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225%22%20ry%3D%226%22%20fill%3D%22%23ce402c%22%20transform%3D%22rotate(216)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225%22%20ry%3D%226%22%20fill%3D%22%23ce402c%22%20transform%3D%22rotate(288)%22%2F%3E%3Ccircle%20r%3D%223%22%20fill%3D%22%23ffd675%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%23d59d48%22%20d%3D%22M3%2012l2%203-2%203-2-3zm36%200%202%203-2%203-2-3z%22%2F%3E%3C%2Fsvg%3E") center/24px 17px no-repeat,linear-gradient(90deg,transparent,#cc944a 35%,transparent 35% 65%,#cc944a 65%,transparent) center/100% 1px no-repeat}
+@media(max-width:480px){body .topbar .mini-brand::after{width:.68em;height:1.09em;margin-left:.16em}body .topbar::after{width:80px}}
